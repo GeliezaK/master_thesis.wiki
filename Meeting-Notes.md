@@ -1,5 +1,4 @@
-# Links to all meeting notes
 
-# Meeting Notes
+# Meeting Notes Links
 - [March 17, 2025](./March-17-2025)
 

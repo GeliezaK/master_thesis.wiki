@@ -1,16 +1,18 @@
 ## Progress Update
 - retrieve data from MOD09GA and extract cloud data using sample script
-- temporal resolution is daily per satellite (twice a day when combining Terra and Aqua)
-- timestamp of acquisition time is not provided in dataset on EE (only date is provided, time set to midnight for each observation)
+- temporal resolution is daily per satellite (twice a day when combining Terra and Aqua): MOD09GA is a daily product, and only one observation per day is kept (the one with the highest coverage, best quality and least cloudiness). See MOD09 User Guide: 
+[MOD09_User_Guide_V6.pdf](https://github.com/user-attachments/files/19665094/MOD09_User_Guide_V6.pdf)
+
+- timestamp of acquisition time is not provided in dataset on EE. Only the day of acquisition is indicated, the time is always set to midnight. It is not possible to reconstruct time of acquisition. 
  
 
 ## Challenges/Questions
-- is temporal resolution enough? 
+- Problem: there is no way to extract the time of acquisition for the observations. There is only one observation per satellite per day, so the data are not suitable for diurnal analyses.
 
 ## Next steps 
-- calculate satellie passing time over Bergen 
 - plot missing values
-- plot cloud coverage for each pixel averaged over seasons and diurnal cycle 
+- focus on seasonal analyses and day-to-day variation 
+- plot cloud coverage for each pixel averaged over seasons  
 
 
 # Notes

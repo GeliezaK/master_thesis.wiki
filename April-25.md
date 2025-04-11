@@ -12,7 +12,7 @@
 
 ## Next steps 
 
-- use bits 0-1 to detect clouds instead
+- use combination of bits 0-1 and bit 10 like in Ji, 2018 to get cloud mask
 - filter only data with num_observations > 0, because 0 indicates that the values are errorneous
 - focus on seasonal analyses and day-to-day variation 
 - plot total cloud cover over seasons over all years (Kortaba, 2016: Figure 2)

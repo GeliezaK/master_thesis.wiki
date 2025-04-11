@@ -12,9 +12,9 @@
 ## Next steps 
 - What is the difference between the calculation of MOD09GA internal cloud mask (1 bit) and MOD35 copied cloud mask (2 bits). Which one is better suited for this study? 
 - focus on seasonal analyses and day-to-day variation 
-- plot total cloud cover over seasons over all years
-- plot total cloud cover in the region over the course of a year (averaged over all years)
-- plot cloud coverage for each pixel averaged over seasons  
+- plot total cloud cover over seasons over all years (Kortaba, 2016: Figure 2)
+- plot total cloud cover in the region over the course of a year (averaged over all years)(Kortaba, 2016: Figure 3)
+- plot cloud coverage averaged over year for each pixel (Kortaba, 2016: Figure 6), the same for each season/month?
 - improve setup: make virtual environment start automatically each time I open the folder 
 
 

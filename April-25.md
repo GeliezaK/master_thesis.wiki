@@ -10,7 +10,10 @@
 - Problem: there is no way to extract the time of acquisition for the observations. There is only one observation per satellite per day, so the data are not suitable for diurnal analyses.
 
 ## Next steps 
+- What is the difference between the calculation of MOD09GA internal cloud mask (1 bit) and MOD35 copied cloud mask (2 bits). Which one is better suited for this study? 
 - focus on seasonal analyses and day-to-day variation 
+- plot total cloud cover over seasons over all years
+- plot total cloud cover in the region over the course of a year (averaged over all years)
 - plot cloud coverage for each pixel averaged over seasons  
 - improve setup: make virtual environment start automatically each time I open the folder 
 

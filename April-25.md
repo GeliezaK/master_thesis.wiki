@@ -12,6 +12,8 @@
 
 ## Next steps 
 
+- ask in earthdata forum where exactly is the relationship between MOD35 cloud mask bits 1-2 and MOD09GA cloud state bits 0-1
+- how to get the quality of data? Which data in the dataset are errorneous?
 - use combination of bits 0-1 and bit 10 like in Ji, 2018 to get cloud mask
 - filter only data with num_observations > 0, because 0 indicates that the values are errorneous
 - focus on seasonal analyses and day-to-day variation 

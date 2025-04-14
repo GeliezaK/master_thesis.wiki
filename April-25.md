@@ -16,11 +16,15 @@
 - how to get the quality of data? Which data in the dataset are errorneous?
 - use combination of bits 0-1 and bit 10 like in Ji, 2018 to get cloud mask
 - filter only data with num_observations > 0, because 0 indicates that the values are errorneous
+- plot missing values averaged over months, year, season and month of year 
+- plot missing values for each pixel (see Babar et al 2018, Figure 4) 
 - focus on seasonal analyses and day-to-day variation 
 - plot total cloud cover over seasons over all years (Kortaba, 2016: Figure 2)
 - plot total cloud cover in the region over the course of a year (averaged over all years)(Kortaba, 2016: Figure 3)
 - plot cloud coverage averaged over year for each pixel (Kortaba, 2016: Figure 6), the same for each season/month?
+- plot inter-annual stability (see Babar et al 2018, Figure 2 and 3) 
 - improve setup: make virtual environment start automatically each time I open the folder 
+- analyze annual energy potential: calculate solar irradiance based on cloud cover, estimate area of roofs useable for PV panels
 
 
 # Notes

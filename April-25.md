@@ -5,6 +5,7 @@
 - timestamp of acquisition time is not provided in dataset on EE. Only the day of acquisition is indicated, the time is always set to midnight. It is not possible to reconstruct time of acquisition. 
 - plotted missing values for whole period: good coverage for 2002-2024 (> 95%)
 - The bits 0-1 are better to detect cloud coverage as they are based on MOD35 cloud mask product. The internal algorithm (bit 10) uses fewer bands (only 2 instead of 22 for Cloud Mask algorithm) and has lower confidence.
+- apply new cloud mask: combination of internal cloud flag and cloud mask from MOD35 (see Ji, 2018), set observations to "cloudy", "clear" or "uncertain" (including missing values). 
  
 
 ## Challenges/Questions
@@ -13,10 +14,8 @@
 ## Next steps 
 
 - ask in earthdata forum where exactly is the relationship between MOD35 cloud mask bits 1-2 and MOD09GA cloud state bits 0-1
+- Analyze fraction of "uncertain" values for each pixel, year, month and season. 
 - write research proposal (get access to Canvas course to view template)
-- how to get the quality of data? Which data in the dataset are errorneous?
-- use combination of bits 0-1 and bit 10 like in Ji, 2018 to get cloud mask
-- filter only data with num_observations > 0, because 0 indicates that the values are errorneous
 - plot missing values averaged over months, year, season and month of year 
 - plot missing values for each pixel (see Babar et al 2018, Figure 4) 
 - focus on seasonal analyses and day-to-day variation 

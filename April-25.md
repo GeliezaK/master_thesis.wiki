@@ -25,19 +25,16 @@
 |USGS Landsat 8 L2C2T1-2|surface reflectance data|16 days|30 m|2013-present|
 |USGS Landsat 9 L2C2T1-2|surface reflectance data|16 days|30 m| 2021-present|
 
- 
+ - plotted missing values for each pixel over whole time range (see Babar et al 2018, Figure 4) 
+
 
 ## Challenges/Questions
 - Problem: there is no way to extract the time of acquisition for the observations. There is only one observation per satellite per day, so the data are not suitable for diurnal analyses.
 
 ## Next steps 
 
-- ask in earthdata forum where exactly is the relationship between MOD35 cloud mask bits 1-2 and MOD09GA cloud state bits 0-1
 - Analyze fraction of "uncertain" values for each pixel, year, month and season. 
 - write research proposal (get access to Canvas course to view template)
-- plot missing values averaged over months, year, season and month of year 
-- plot missing values for each pixel (see Babar et al 2018, Figure 4) 
-- focus on seasonal analyses and day-to-day variation 
 - plot total cloud cover over seasons over all years (Kortaba, 2016: Figure 2)
 - plot total cloud cover in the region over the course of a year (averaged over all years)(Kortaba, 2016: Figure 3)
 - plot cloud coverage averaged over year for each pixel (Kortaba, 2016: Figure 6), the same for each season/month?

@@ -6,6 +6,25 @@
 - plotted missing values for whole period: good coverage for 2002-2024 (> 95%)
 - The bits 0-1 are better to detect cloud coverage as they are based on MOD35 cloud mask product. The internal algorithm (bit 10) uses fewer bands (only 2 instead of 22 for Cloud Mask algorithm) and has lower confidence.
 - apply new cloud mask: combination of internal cloud flag and cloud mask from MOD35 (see Ji, 2018), set observations to "cloudy", "clear" or "uncertain" (including missing values). 
+- some notes on alternative satellite data: 
+
+|Dataset | description | temporal res. | spatial res.|time range| 
+|--|--|--- |---|---|
+|MOD35_L2|cloud mask, not available on GEE|6 hours (combine Terra + Aqua)| 1km | 2000/2002 - present|
+|MOD09GA |surface reflectance, has two cloud masks | twice daily without timestamp | 1 km| 2000/2002 - present|
+|Cloud Score + S2_Harmonized V1 |Sentinel 2 based, destinction between clear ("usable") and occuled pixels|10 days?|10 m| 2015-present|
+|GFS (Global Forecast System 384-hour predictions)|model outputs for weather forecasting|6 hours|27 km|2015-present|
+|NCEP-DOE | | 6 hours|278 km|1979-present|
+|NOAA CDR PATMOSX| Cloud properties, reflectance and brightness|daily|11km|1979-2022|
+|RTMA | total cloud cover variable | 1 hour| 2.5 km|2011-2025|
+|Sentinel-2 Cloud Probability | probability that pixel is cloudy |5 days|10 m|2015-present|
+|Sentinel-5P NRTI CLOUD (near real time/offline)|cloud properties|2 days|1.1km|2018-present|
+|USGS Landsat 4 L2C2T1-2|surface reflectance data | 16 days|30 m|1982-1993|
+|USGS Landsat 5 L2C2T1-2|surface reflectance data |16 days|30 m|1984-2012|
+|USGS Landsat 7 L2C2T1-2|surface reflectance data |16 days |30 m|1999-2024|
+|USGS Landsat 8 L2C2T1-2|surface reflectance data|16 days|30 m|2013-present|
+|USGS Landsat 9 L2C2T1-2|surface reflectance data|16 days|30 m| 2021-present|
+
  
 
 ## Challenges/Questions

@@ -30,6 +30,7 @@
 
 ## Challenges/Questions
 - Problem: there is no way to extract the time of acquisition for the observations. There is only one observation per satellite per day, so the data are not suitable for diurnal analyses.
+- Develop a research question and outline a project plan for the research proposal. Discuss draft research proposal. 
 
 ## Next steps 
 

@@ -5,7 +5,7 @@
 - timestamp of acquisition time is not provided in dataset on EE. Only the day of acquisition is indicated, the time is always set to midnight. It is not possible to reconstruct time of acquisition. 
 - plotted missing values for whole period: good coverage for 2002-2024 (> 95%)
 
-![image](https://github.com/user-attachments/assets/1da00790-75b3-4245-b33c-c5d897bf74bb)
+![image](https://github.com/user-attachments/assets/6c6b037a-8252-4a5d-84dc-7f8a7918438d)
 
 
 

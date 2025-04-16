@@ -4,8 +4,11 @@
 [MOD09_User_Guide_V6.pdf](https://github.com/user-attachments/files/19665094/MOD09_User_Guide_V6.pdf)
 - timestamp of acquisition time is not provided in dataset on EE. Only the day of acquisition is indicated, the time is always set to midnight. It is not possible to reconstruct time of acquisition. 
 - plotted missing values for whole period: good coverage for 2002-2024 (> 95%)
-- The bits 0-1 are better to detect cloud coverage as they are based on MOD35 cloud mask product. The internal algorithm (bit 10) uses fewer bands (only 2 instead of 22 for Cloud Mask algorithm) and has lower confidence.
-- apply new cloud mask: combination of internal cloud flag and cloud mask from MOD35 (see Ji, 2018), set observations to "cloudy", "clear" or "uncertain" (including missing values). 
+
+![image](https://github.com/user-attachments/assets/1da00790-75b3-4245-b33c-c5d897bf74bb)
+
+
+
 - some notes on alternative satellite data: 
 
 |Dataset | description | temporal res. | spatial res.|time range| 
@@ -25,7 +28,12 @@
 |USGS Landsat 8 L2C2T1-2|surface reflectance data|16 days|30 m|2013-present|
 |USGS Landsat 9 L2C2T1-2|surface reflectance data|16 days|30 m| 2021-present|
 
- - plotted missing values for each pixel over whole time range (see Babar et al 2018, Figure 4) 
+- MOD09GA cloud mask notes: The bits 0-1 are better to detect cloud coverage as they are based on MOD35 cloud mask product. The internal algorithm (bit 10) uses fewer bands (only 2 instead of 22 for Cloud Mask algorithm) and has lower confidence.
+- apply new combined cloud mask: combination of internal cloud flag (bit 10) and cloud mask from MOD35 (bits 0-1) (see Ji, 2018), set observations to "cloudy", "clear" or "uncertain" (if two cloud masks disagree + missing values). 
+ - plotted "uncertain" values for each pixel over whole time range (cmp. Babar et al 2018, Figure 4)
+
+![uncertain_values_bergen_roi](https://github.com/user-attachments/assets/28016806-5b9b-46b3-86d1-d7c11ba6cd2b)
+
 
 
 ## Challenges/Questions

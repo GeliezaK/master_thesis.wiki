@@ -47,6 +47,8 @@
 
 ## Challenges/Questions
 - Problem: there is no way to extract the time of acquisition for the observations. There is only one observation per satellite per day, so the data are not suitable for diurnal analyses.
+- Spatial resolution of MOD09GA is too low (1km) if I want to compare with rooftop PV potential. The Sentinel-2 based dataset with resolution 10-60m would be much better. However, its temporal resolution is only 5 days and historical coverage only since 2015. I could focus more on seasonal analyses and drop diurnal analyses. 
+- Will binary cloud mask be enough to reasonably estimate solar irradiance? Is this a meaningful model? 
 - Develop a research question and outline a project plan for the research proposal. Discuss draft research proposal. 
 
 ## Next steps 

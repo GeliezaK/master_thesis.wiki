@@ -7,7 +7,7 @@
 
 ![image](https://github.com/user-attachments/assets/6c6b037a-8252-4a5d-84dc-7f8a7918438d)
 
-
+----------
 
 - some notes on alternative satellite data: 
 
@@ -34,6 +34,8 @@
 
 ![uncertain_values_bergen_roi](https://github.com/user-attachments/assets/28016806-5b9b-46b3-86d1-d7c11ba6cd2b)
 
+-----------
+
 - Sources to compare model output with other models/real production data: 
 
 |Data source| Description | Area covered|Access method|
@@ -43,6 +45,13 @@
 |NASA Power|Online resource for prediction of worldwide energy resources, e.g. solar short term irradiance, aggregated daily, monthly, hourly or yearly|global|[website](https://power.larc.nasa.gov/data-access-viewer/)|
 |PVGIS dataset|European commission data for solar irradiance| up to 65° North - Bergen covered | [Website](https://joint-research-centre.ec.europa.eu/photovoltaic-geographical-information-system-pvgis/getting-started-pvgis/pvgis-data-sources-calculation-methods_en)|
 |Surface Solar Radiation Dataset - Heliosat (SARAH)|EU satellite based dataset | 65° North - 65° south| [Website](https://data.europa.eu/data/datasets/eo-eum-cm-mult-sarah_v002?locale=en)|
+
+-------- 
+
+- Example for climatology of cloud cover in Bergen with seasonal, monthly and yearly averages : Pardig et al (2014): Decadal variability of clouds, solar radiation and temperature at a high-latitude coastal site in Norway 
+- Example of regional cloud climatology over Poland: Kortaba (2016): Regional high-resolution cloud climatology based on MODIS cloud detection data
+- Explanation of Clear Sky index calculation and calculating solar irradiance from cloud cover (normalized by clear sky conditions): Lohmann et al (2016): Local short-term variability in solar irradiance 
+- Calculate clear sky with Ineichen-Perez model with e.g. [PVlib](https://pvlib-python.readthedocs.io/en/stable/reference/generated/pvlib.clearsky.ineichen.html) in Python
 
 
 ## Challenges/Questions
@@ -60,6 +69,7 @@
 - plot cloud coverage averaged over year for each pixel (Kortaba, 2016: Figure 6), the same for each season/month?
 - plot inter-annual stability (see Babar et al 2018, Figure 2 and 3) 
 - research: What are possible models to calculate solar irradiance based on cloud cover? 
+- research: Any datasets to get measured GHI in Norway, Bergen? To calculate the cloud attenuation factor.
 - research: What are suitable datasets to retrieve rooftop area for my ROI? How to extract usable surface area and rooftop angle for PV based on these data?
 
 

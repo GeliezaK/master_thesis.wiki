@@ -34,6 +34,13 @@
 
 ![uncertain_values_bergen_roi](https://github.com/user-attachments/assets/28016806-5b9b-46b3-86d1-d7c11ba6cd2b)
 
+- Sources to compare model output with other models/real production data: 
+
+|Data source| Description | Area covered|Access method|
+|-----------|-------------|--------------|-------|
+|Global Solar Atlas|solar resource and PV potential global| 60° north to 55°south (Bergen area not fully covered) | Global solar atlas webside, open access| |
+|GSEE Globa Solar Energy Estimator| Solar Energy simulation library in python | global| [Documentation](https://gsee.readthedocs.io/en/latest/) |
+|NASA Power|Online resource for prediction of worldwide energy resources, e.g. solar short term irradiance, aggregated daily, monthly, hourly or yearly|global|[website](https://power.larc.nasa.gov/data-access-viewer/)|
 
 
 ## Challenges/Questions

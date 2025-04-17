@@ -59,8 +59,8 @@
 - plot total cloud cover in the region over the course of a year (averaged over all years)(Kortaba, 2016: Figure 3)
 - plot cloud coverage averaged over year for each pixel (Kortaba, 2016: Figure 6), the same for each season/month?
 - plot inter-annual stability (see Babar et al 2018, Figure 2 and 3) 
-- improve setup: make virtual environment start automatically each time I open the folder 
-- analyze annual energy potential: calculate solar irradiance based on cloud cover, estimate area of roofs useable for PV panels
+- research: What are possible models to calculate solar irradiance based on cloud cover? 
+- research: What are suitable datasets to retrieve rooftop area for my ROI? How to extract usable surface area and rooftop angle for PV based on these data?
 
 
 # Notes

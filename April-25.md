@@ -41,6 +41,8 @@
 |Global Solar Atlas|solar resource and PV potential global| 60° north to 55°south (Bergen area not fully covered) | Global solar atlas webside, open access| |
 |GSEE Globa Solar Energy Estimator| Solar Energy simulation library in python | global| [Documentation](https://gsee.readthedocs.io/en/latest/) |
 |NASA Power|Online resource for prediction of worldwide energy resources, e.g. solar short term irradiance, aggregated daily, monthly, hourly or yearly|global|[website](https://power.larc.nasa.gov/data-access-viewer/)|
+|PVGIS dataset|European commission data for solar irradiance| up to 65° North - Bergen covered | [Website](https://joint-research-centre.ec.europa.eu/photovoltaic-geographical-information-system-pvgis/getting-started-pvgis/pvgis-data-sources-calculation-methods_en)|
+|Surface Solar Radiation Dataset - Heliosat (SARAH)|EU satellite based dataset | 65° North - 65° south| [Website](https://data.europa.eu/data/datasets/eo-eum-cm-mult-sarah_v002?locale=en)|
 
 
 ## Challenges/Questions

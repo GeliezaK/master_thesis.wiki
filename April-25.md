@@ -56,7 +56,7 @@
 
 
 ## Challenges/Questions
-- Problem: there is no way to extract the time of acquisition for the observations. There is only one observation per satellite per day, so the data are not suitable for diurnal analyses.
+- Problem: there is no way to extract the time of acquisition for the observations in MOD09GA dataset on GEE. There is only one observation per satellite per day, so the data are not suitable for diurnal analyses. 
 - Spatial resolution of MOD09GA is too low (1km) if I want to compare with rooftop PV potential. The Sentinel-2 based dataset with resolution 10-60m would be much better. However, its temporal resolution is only 5 days and historical coverage only since 2015. I could focus more on seasonal analyses and drop diurnal analyses. 
 - Where to get measured GHI data in Bergen to calculate cloud attenuation factor?
 - Discuss draft research proposal. 

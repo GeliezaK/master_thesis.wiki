@@ -52,7 +52,7 @@
 - Example of regional cloud climatology over Poland: Kortaba (2016): Regional high-resolution cloud climatology based on MODIS cloud detection data
 - Explanation of Clear Sky index calculation and calculating solar irradiance from cloud cover (normalized by clear sky conditions): Lohmann et al (2016): Local short-term variability in solar irradiance 
 - Calculate clear sky with Ineichen-Perez model with e.g. [PVlib](https://pvlib-python.readthedocs.io/en/stable/reference/generated/pvlib.clearsky.ineichen.html) in Python
-- source of Bergen GHI measurements (available until 2014 only): http://wrdc.mgo.rssi.ru/ 
+- source of Bergen GHI measurements (available until 2014 only): [World Radiation Data Center (Russia)](http://wrdc.mgo.rssi.ru/), [Meterological Institute MET, Frost API](https://frost.met.no/howto.html)
 
 
 ## Challenges/Questions

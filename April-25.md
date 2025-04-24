@@ -65,17 +65,19 @@
 
 ## Next steps 
 
+
 - pick a satellite dataset (see above) and start analyses 
+#### Administrative
 - submit research proposal to Lera and then on Canvas
 - find 2nd Assessor for examinations committee
-Analyses 
+#### Analyses 
 - plot total cloud cover over seasons and months over all years (Kortaba, 2016: Figure 2)
 - plot total cloud cover in the region over the course of a year (averaged over all years)(Kortaba, 2016: Figure 3)
 - plot cloud coverage averaged over year for each pixel (Kortaba, 2016: Figure 6), the same for each season/month?
-Clarify open questions
-- research: What are possible models to calculate solar irradiance based on cloud cover? Which model is best for this project?
-- research: Any datasets to get measured GHI in Norway, Bergen? To calculate the cloud attenuation factor.
-- research: What are suitable datasets to retrieve rooftop area for my ROI? How to convert total available rooftop area to usable rooftop area?
+#### Research open questions
+- What are possible models to calculate solar irradiance based on cloud cover? Which model is best for this project?
+- Any datasets to get measured GHI in Norway, Bergen? To calculate the cloud attenuation factor.
+- What are suitable datasets to retrieve rooftop area for my ROI? How to convert total available rooftop area to usable rooftop area?
 
 
 # Notes

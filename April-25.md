@@ -65,15 +65,17 @@
 
 ## Next steps 
 
-- Analyze fraction of "uncertain" values for each pixel, year, month and season. 
-- write research proposal (get access to Canvas course to view template)
-- plot total cloud cover over seasons over all years (Kortaba, 2016: Figure 2)
+- pick a satellite dataset (see above) and start analyses 
+- submit research proposal to Lera and then on Canvas
+- find 2nd Assessor for examinations committee
+Analyses 
+- plot total cloud cover over seasons and months over all years (Kortaba, 2016: Figure 2)
 - plot total cloud cover in the region over the course of a year (averaged over all years)(Kortaba, 2016: Figure 3)
 - plot cloud coverage averaged over year for each pixel (Kortaba, 2016: Figure 6), the same for each season/month?
-- plot inter-annual stability (see Babar et al 2018, Figure 2 and 3) 
-- research: What are possible models to calculate solar irradiance based on cloud cover? 
+Clarify open questions
+- research: What are possible models to calculate solar irradiance based on cloud cover? Which model is best for this project?
 - research: Any datasets to get measured GHI in Norway, Bergen? To calculate the cloud attenuation factor.
-- research: What are suitable datasets to retrieve rooftop area for my ROI? How to extract usable surface area and rooftop slope for PV based on these data?
+- research: What are suitable datasets to retrieve rooftop area for my ROI? How to convert total available rooftop area to usable rooftop area?
 
 
 # Notes

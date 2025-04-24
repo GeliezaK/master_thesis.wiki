@@ -54,6 +54,10 @@
 - Calculate clear sky with Ineichen-Perez model with e.g. [PVlib](https://pvlib-python.readthedocs.io/en/stable/reference/generated/pvlib.clearsky.ineichen.html) in Python
 - source of Bergen GHI measurements: [World Radiation Data Center (Russia)](http://wrdc.mgo.rssi.ru/) (available until 2014 only), [Meterological Institute MET, Frost API](https://frost.met.no/howto.html) (unclear if they have GHI data from Bergen), [Copernicus](https://ads.atmosphere.copernicus.eu/datasets/cams-solar-radiation-timeseries?tab=overview) (satellite-derived)
 
+| 80x80km | 20x20km|
+|---------|--------|
+|![roi_80x80km_Bergen](https://github.com/user-attachments/assets/68a5a597-dc0e-4bf7-ac09-f0b6bcef8514)|![roi_20x20km_Bergen](https://github.com/user-attachments/assets/ace50d67-3838-42e4-a5c2-78e2b9f73bd9)|
+
 
 
 ## Challenges/Questions
@@ -62,6 +66,7 @@
 - Where to get measured GHI data in Bergen to calculate cloud attenuation factor?
 - Discuss draft research proposal
 - Simplifying assumptions for rooftop PV modelling: no shade (?), flat horizontal roofs, orientation towards the sun, 100% availability of rooftop surface (or some constant factor), otherwise too much for the scope of this project
+- If I make this about rooftop PV potential, I might want to define a smaller area around Bergen than currently 80x80km. At least for rooftop analyses, I could instead take 10x10 km, so just arund the most densely populated Bergen area. 
 
 ## Next steps 
 

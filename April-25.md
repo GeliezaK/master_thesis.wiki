@@ -54,10 +54,9 @@
 - Calculate clear sky with Ineichen-Perez model with e.g. [PVlib](https://pvlib-python.readthedocs.io/en/stable/reference/generated/pvlib.clearsky.ineichen.html) in Python
 - source of Bergen GHI measurements: [World Radiation Data Center (Russia)](http://wrdc.mgo.rssi.ru/) (available until 2014 only), [Meterological Institute MET, Frost API](https://frost.met.no/howto.html) (unclear if they have GHI data from Bergen), [Copernicus](https://ads.atmosphere.copernicus.eu/datasets/cams-solar-radiation-timeseries?tab=overview) (satellite-derived)
 
-| 80x80km | 20x20km|
-|---------|--------|
-|![roi_80x80km_Bergen](https://github.com/user-attachments/assets/68a5a597-dc0e-4bf7-ac09-f0b6bcef8514)|![roi_20x20km_Bergen](https://github.com/user-attachments/assets/ace50d67-3838-42e4-a5c2-78e2b9f73bd9)|
-
+| 80x80km | 20x20km| 10x10km|
+|---------|--------|--------|
+|![roi_80x80km_Bergen](https://github.com/user-attachments/assets/68a5a597-dc0e-4bf7-ac09-f0b6bcef8514)|![roi_20x20km_Bergen](https://github.com/user-attachments/assets/ace50d67-3838-42e4-a5c2-78e2b9f73bd9)|![roi_10x10km_Bergen](https://github.com/user-attachments/assets/c29d3cee-d486-4f0d-8e39-e24dc3324e7d)|
 
 
 ## Challenges/Questions

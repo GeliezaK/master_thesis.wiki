@@ -66,7 +66,7 @@
 - Where to get measured GHI data in Bergen to calculate cloud attenuation factor?
 - Discuss draft research proposal
 - Simplifying assumptions for rooftop PV modelling: no shade (?), flat horizontal roofs, orientation towards the sun, 100% availability of rooftop surface (or some constant factor), otherwise too much for the scope of this project
-- If I make this about rooftop PV potential, I might want to define a smaller area around Bergen than currently 80x80km. At least for rooftop analyses, I could instead take 10x10 km, so just arund the most densely populated Bergen area. 
+- If I make this about rooftop PV potential, I might want to define a smaller area around Bergen than currently 80x80km. At least for rooftop analyses, I could instead take 10x10 - 20x20 km, so just arund the most densely populated Bergen area. 
 
 ## Next steps 
 

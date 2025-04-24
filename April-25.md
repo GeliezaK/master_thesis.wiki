@@ -55,11 +55,13 @@
 - source of Bergen GHI measurements: [World Radiation Data Center (Russia)](http://wrdc.mgo.rssi.ru/) (available until 2014 only), [Meterological Institute MET, Frost API](https://frost.met.no/howto.html) (unclear if they have GHI data from Bergen), [Copernicus](https://ads.atmosphere.copernicus.eu/datasets/cams-solar-radiation-timeseries?tab=overview) (satellite-derived)
 
 
+
 ## Challenges/Questions
 - Problem: there is no way to extract the time of acquisition for the observations in MOD09GA dataset on GEE. There is only one observation per satellite per day, so the data are not suitable for diurnal analyses. 
 - Spatial resolution of MOD09GA is too low (1km) if I want to compare with rooftop PV potential. The Sentinel-2 based dataset with resolution 10-60m would be much better. However, its temporal resolution is only 5 days and historical coverage only since 2015. I could focus more on seasonal analyses and drop diurnal analyses. 
 - Where to get measured GHI data in Bergen to calculate cloud attenuation factor?
-- Discuss draft research proposal. 
+- Discuss draft research proposal
+- Simplifying assumptions for rooftop PV modelling: no shade (?), flat horizontal roofs, orientation towards the sun, 100% availability of rooftop surface (or some constant factor), otherwise too much for the scope of this project
 
 ## Next steps 
 
@@ -71,7 +73,7 @@
 - plot inter-annual stability (see Babar et al 2018, Figure 2 and 3) 
 - research: What are possible models to calculate solar irradiance based on cloud cover? 
 - research: Any datasets to get measured GHI in Norway, Bergen? To calculate the cloud attenuation factor.
-- research: What are suitable datasets to retrieve rooftop area for my ROI? How to extract usable surface area and rooftop angle for PV based on these data?
+- research: What are suitable datasets to retrieve rooftop area for my ROI? How to extract usable surface area and rooftop slope for PV based on these data?
 
 
 # Notes

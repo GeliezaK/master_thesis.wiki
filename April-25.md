@@ -70,7 +70,7 @@
 ## Next steps 
 
 
-- pick a satellite dataset (see above) and start analyses 
+- pick a satellite dataset (see above) and start analyses. How suitable is Sentinel-2 based dataset?
 #### Administrative
 - submit research proposal to Lera and then on Canvas
 - find 2nd Assessor for examinations committee

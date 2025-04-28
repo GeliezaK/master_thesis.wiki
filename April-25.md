@@ -74,6 +74,7 @@
 #### Administrative
 - submit research proposal to Lera and then on Canvas
 - find 2nd Assessor for examinations committee
+- update h11 module in requirements.txt to version h11>=0.16.0 if it does not break things
 #### Analyses 
 - plot total cloud cover over seasons and months over all years (Kortaba, 2016: Figure 2)
 - plot total cloud cover in the region over the course of a year (averaged over all years)(Kortaba, 2016: Figure 3)

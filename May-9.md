@@ -5,7 +5,7 @@
 - landsat and sentinel both pass the Bergen area around 13:00 - 15 local time (summer vs. winter time) --> diurnal analyses do not make sense. 
 - elevation of cirrus clouds is 7000 - 9500 m above sea level [(Wikipedia)](https://en.wikipedia.org/wiki/Cirrus_cloud)
 ----------
-- Plot data availability for sentinel across different time ranges. Missing data in December (why?) and in some years. 
+- Plot data availability for sentinel across different time ranges. Missing data in December and January and in some years. 
 
 ![data_coverage_yearly_monthly_seasonally_daily](https://github.com/user-attachments/assets/9cecd73b-abf5-42ee-b026-879a76db27ce)
 
@@ -16,6 +16,11 @@
 | Time of acquisition Sentinel | Time of acquisition Landsat |
 | --------------------| -----------|
 |![acquisition_time_sentinel](https://github.com/user-attachments/assets/4b2c2388-9447-470f-9f23-f75c2ced30a9) |![acquisition_time_landsat](https://github.com/user-attachments/assets/b16f817f-7b55-4c23-a456-91ddd242f034)|
+
+- missing data in December and January is due to [poor illumination in high latitudes](https://gis.stackexchange.com/questions/419434/why-are-there-no-sentinel-2-images-in-northern-latitudes-from-november-to-januar#:~:text=Image%3A%20enter%20image%20description%20here) around that time. Sentinel-2 follows a sun-synchronous orbit to ensure the same local visit time. Around the winter months, there simply isn't enough light present to get high quality reflections. The “local constant viewing condition” requirement (similar sun angle in all scenes) breaks down when the sun moves rapidly each day, so nearby orbit tracks would have very different illumination​. According to [dataset documentation](https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S2_CLOUD_PROBABILITY#:~:text=probability%20estimates%20for%20Sentinel,offers%20cloud%20probability) "Areas missing any or all of the bands are masked out" - so probably there is just no Sentinel-2 image present to compute the cloud cover on. 
+- [weather in Bergen](https://weatherspark.com/s/52849/3/Average-Winter-Weather-in-Bergen-Norway)
+- instabilities in data coverage before March 2017: [Sentinel-2B started in March 2017](https://www.esa.int/Enabling_Support/Operations/Sentinel-2_operations#:~:text=Sentinel,2B), Sentinel-2A was launched in June 2015. During ramp-up phase, there were intensive test acquisitions, so maybe that's why there are more images in August 2015 ? There may be multiple images per day in high-latitude areas (e.g. Bergen) due to overlapping swaths.
+- more data in march/April 2025 due to [exceptional temporary extension campaign of Sentinel-2A](https://dataspace.copernicus.eu/news/2025-1-27-sentinel-2a-exceptional-temporary-extension-campaign-starting-march-2025?utm_source=chatgpt.com). In early 2025, the European Space Agency (ESA) and the European Commission initiated a one-year extension campaign for Sentinel-2A, starting in March 2025. This decision was made to enhance data availability and meet the growing demands of the user community. As part of this campaign, Sentinel-2A was maneuvered into a new orbital position, 36 degrees apart from Sentinel-2B, allowing for increased observation frequency. This configuration enabled Sentinel-2A to provide additional observations occurring two days apart from Sentinel-2B and one day apart from Sentinel-2C, effectively increasing the revisit frequency over Europe, including Norway.
 
 ## Challenges/Questions
 

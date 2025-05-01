@@ -21,8 +21,12 @@
 - [weather in Bergen](https://weatherspark.com/s/52849/3/Average-Winter-Weather-in-Bergen-Norway)
 - instabilities in data coverage before March 2017: [Sentinel-2B started in March 2017](https://www.esa.int/Enabling_Support/Operations/Sentinel-2_operations#:~:text=Sentinel,2B), Sentinel-2A was launched in June 2015. During ramp-up phase, there were intensive test acquisitions, so maybe that's why there are more images in August 2015 ? There may be multiple images per day in high-latitude areas (e.g. Bergen) due to overlapping swaths.
 - more data in march/April 2025 due to [exceptional temporary extension campaign of Sentinel-2A](https://dataspace.copernicus.eu/news/2025-1-27-sentinel-2a-exceptional-temporary-extension-campaign-starting-march-2025?utm_source=chatgpt.com). In early 2025, the European Space Agency (ESA) and the European Commission initiated a one-year extension campaign for Sentinel-2A, starting in March 2025. This decision was made to enhance data availability and meet the growing demands of the user community. As part of this campaign, Sentinel-2A was maneuvered into a new orbital position, 36 degrees apart from Sentinel-2B, allowing for increased observation frequency. This configuration enabled Sentinel-2A to provide additional observations occurring two days apart from Sentinel-2B and one day apart from Sentinel-2C, effectively increasing the revisit frequency over Europe, including Norway.
+- Sentinel-2B not fully operational until [June 2017](https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-2/First_Sentinel-2B_images_delivered_by_laser#:~:text=Following%20its%20launch%20on%207,Union%E2%80%99s%20Copernicus%20environmental%20monitoring%20programme)
+- Sentinel-2A comissioned in [October 2015](https://en.wikipedia.org/wiki/Sentinel-2A#:~:text=The%20satellite%20captured%20its%20first,7%20%5D%3A%208)
+
 
 ## Challenges/Questions
+- Why is coverage in Mar-Nov 2016 (one satellite) as high as in other years, when there were 2 satellites?
 
 ## Next Steps
 - use Sentinel-2 data to generate cloud mask. 

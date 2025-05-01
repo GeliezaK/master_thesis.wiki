@@ -6,7 +6,9 @@
 - elevation of cirrus clouds is 7000 - 9500 m above sea level [(Wikipedia)](https://en.wikipedia.org/wiki/Cirrus_cloud)
 ----------
 - Plot data availability for sentinel across different time ranges. Missing data in December (why?) and in some years. 
-![data_coverage_yearly_monthly_seasonally_daily](https://github.com/user-attachments/assets/6d4f11af-ed2f-4f36-8a78-d77cb7321b99)
+
+![data_coverage_yearly_monthly_seasonally_daily](https://github.com/user-attachments/assets/9cecd73b-abf5-42ee-b026-879a76db27ce)
+
 
 ![data_coverage_yearly_monthly_combined](https://github.com/user-attachments/assets/aadbd119-6ff9-4188-92f0-abd35dfe581a)
 

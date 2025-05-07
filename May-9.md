@@ -27,6 +27,7 @@
 
 ## Challenges/Questions
 - Why is coverage in Mar-Nov 2016 (one satellite) as high as in other years, when there were 2 satellites?
+- Dataset only contains cloud cover and timestamp as variables. To model solar irradiance, other data such as cloud height need to be fixed as a constant or taken depending on the time of year? 
 
 ## Next Steps
 - use Sentinel-2 data to generate cloud mask. 

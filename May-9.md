@@ -24,12 +24,23 @@
 - Sentinel-2B not fully operational until [June 2017](https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-2/First_Sentinel-2B_images_delivered_by_laser#:~:text=Following%20its%20launch%20on%207,Union%E2%80%99s%20Copernicus%20environmental%20monitoring%20programme)
 - Sentinel-2A comissioned in [October 2015](https://en.wikipedia.org/wiki/Sentinel-2A#:~:text=The%20satellite%20captured%20its%20first,7%20%5D%3A%208)
 
+------
+- Data exploration and cleaning: Downloaded aggregated data to analyze cloud cover over whole Bergen ROI for different temporal aggregates (daily, monthly, seasonally, yearly). Found that > 30% of data are missing due to Bergen area not actually being covered. Removed this data.
+- Found that some invalid data are present where total_pixels < cloudy_pixels. This is due to the different counting of pixels using ee.Reducer.sum (weighted reducer, includes more pixels) and ee.Reducer.count (unweighted reducer, includes less pixels). Refactored code to use weighted Reducers for both cloudy and total pixel count. 
+- all other values are within expected range. As expected, high correlation between average cloudiness and cloud cover (r= 0.9965) and no correlation between number of total pixels and overall cloud cover (r = -0.014). 
+
+
 
 ## Challenges/Questions
 - Why is coverage in Mar-Nov 2016 (one satellite) as high as in other years, when there were 2 satellites?
-- Dataset only contains cloud cover and timestamp as variables. To model solar irradiance, other data such as cloud height need to be fixed as a constant or taken depending on the time of year? 
+- Dataset only contains cloud probability and timestamp as variables. To model solar irradiance, other data such as cloud height need to be estimated as a constant, or depending on time of the year.
+- Sentinel-2 images are all recorded between 1pm and 3pm local time, so no diurnal analyses possible. 
+- 
 
 ## Next Steps
-- use Sentinel-2 data to generate cloud mask. 
+- analyze aggregated data, verify with ground measurements
+- if necessary combine MOD09GA data with this dataset
+- analyze cloud mask per pixel
+- 
 
 # Meeting Notes

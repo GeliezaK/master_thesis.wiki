@@ -32,6 +32,10 @@
 - Overall cloud cover across the months and years: 
 ![yearly_monthly_cloud_cover_avg_cloud_prob](https://github.com/user-attachments/assets/0f0aed86-67ba-472e-a047-2c5f411829e3)
 
+- aggregated cloud cover for each month: 
+
+![cloud_cover_monthly_avg](https://github.com/user-attachments/assets/e107918d-8c0b-4b94-ba46-8405374e96ff)
+
 
 ## Challenges/Questions
 - Why is coverage in Mar-Nov 2016 (one satellite) as high as in other years, when there were 2 satellites?

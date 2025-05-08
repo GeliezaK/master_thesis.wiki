@@ -29,6 +29,8 @@
 - Found that some invalid data are present where total_pixels < cloudy_pixels. This is due to the different counting of pixels using ee.Reducer.sum (weighted reducer, includes more pixels) and ee.Reducer.count (unweighted reducer, includes less pixels). Refactored code to use weighted Reducers for both cloudy and total pixel count. 
 - all other values are within expected range. As expected, high correlation between average cloudiness and cloud cover (r= 0.9965) and no correlation between number of total pixels and overall cloud cover (r = -0.014). 
 
+- Overall cloud cover across the months and years: 
+![yearly_monthly_cloud_cover_avg_cloud_prob](https://github.com/user-attachments/assets/0f0aed86-67ba-472e-a047-2c5f411829e3)
 
 
 ## Challenges/Questions

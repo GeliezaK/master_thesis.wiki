@@ -7,7 +7,8 @@
 ----------
 - Plot data availability for sentinel across different time ranges. Missing data in December and January and in some years. 
 
-![data_coverage_yearly_monthly_seasonally_daily](https://github.com/user-attachments/assets/9cecd73b-abf5-42ee-b026-879a76db27ce)
+![doy_monthly_seasonal_yearly_coverage](https://github.com/user-attachments/assets/0ffc2b5d-c3cd-44df-b71c-80ebab19199e)
+
 
 
 ![data_coverage_yearly_monthly_combined](https://github.com/user-attachments/assets/aadbd119-6ff9-4188-92f0-abd35dfe581a)

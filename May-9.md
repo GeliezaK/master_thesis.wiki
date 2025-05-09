@@ -41,7 +41,7 @@
 - Why is coverage in Mar-Nov 2016 (one satellite) as high as in other years, when there were 2 satellites?
 - Dataset only contains cloud probability and timestamp as variables. To model solar irradiance, other data such as cloud height need to be estimated as a constant, or depending on time of the year.
 - Sentinel-2 images are all recorded between 1pm and 3pm local time, so no diurnal analyses possible. 
-- 
+- cloud cover data seems improbable. Verify against ground measurements?
 
 ## Next Steps
 - analyze aggregated data, verify with ground measurements

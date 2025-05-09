@@ -51,3 +51,15 @@
 - 
 
 # Meeting Notes
+- if not enough data in winter, this may well be neglected because there is neglegible amount of sunshine in december ( only a few 100 W/day) 
+- if there is more data in 2016, this might be because of the processing algorithm which they might have adjusted later
+- Resources from Igor per mail: Landsat cloud mask algorithm example, papers for impact factors on surface solar irradiance, papers about weather/solar irradiance modelling specifically in Bergen 
+- focus on seasonal analyses first using Sentinel-2 based data, later add data from geostationary satellites (e.g. Geos, Meteosat,...) to add diurnal analyses (will have higher temporal resolution but worse spatial resolution, around 2-4 pixels in study area) 
+- peak in cloud cover in July probably not statistically significant, but the overall patten is recognizable and makes sense: lower cloud cover in April/May, more clouds in autumn and especially winter months
+- type of cloud cover differs in Bergen: more stratus in autumn, cumulus in spring
+- use seklima.no as main source for weather data in Bergen 
+- after aggregated analyses: combine with modis cloud mask data to get a more sophisticated cloud mask and to compare if they align well. Could also be used to detect possible artifacts due to snow. 
+- perform high resolution cloud climatology using Sentinel-2 based cloud data, maybe in combination with MODIS data
+- make simple model for solar irradiance first, then perhaps make it more complex using other datasets to get cloud height, cloud depth aso. But it is probable that the solar angle has most influence on surface irradiance because the optical depth will be large if the angle is small even through thin clouds. Biggest sensitivity to cloud depth and height is expected if the sun is high in the sky. 
+- Igor availability: first and second week of June, first and last week of July, last week of August
+- Next meeting 5th June 10 am 

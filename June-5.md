@@ -18,6 +18,7 @@
 ## Next Steps
 - add error bars to monthly aggregated plot 
 - compute statistical tests for each month: Hypothesis that the satellite cloud cover is from the same distribution as mean/middle ground measured cloud cover 
+- plot cloud cover from satellite data next to cloud cover according to ground measurements for each month for each year. 
 - start working on high res cloud map; does data seem plausible? Do I need to filter out snowy days? 
 - read literature
 - look for geostationary satellites for daily analyses

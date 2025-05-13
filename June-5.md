@@ -9,6 +9,7 @@
 - Compare Florida and Flesland cloud cover measurements with satellite data
 
 
+![mean_middle_cloud_cover_Florida_vs_Flesland_vs_Satellite_pct](https://github.com/user-attachments/assets/a13ecb9a-7655-478b-b279-2a3445c62908)
 
 
 

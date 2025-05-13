@@ -16,5 +16,8 @@
 ## Challenges/Questions
 
 ## Next Steps
+- add error bars to monthly aggregated plot 
+- compute statistical tests for each month: Hypothesis that the satellite cloud cover is from the same distribution as mean/middle ground measured cloud cover 
+- 
 
 # Meeting Notes

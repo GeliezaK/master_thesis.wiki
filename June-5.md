@@ -1,5 +1,15 @@
 ## Progress Update
 - use 25x25km as size of ROI to cover Flesland weather station at Bergen airport 
+- analyzed Florida and Flesland ground measurements for daily aggregated data 
+
+| Snow cover Florida | Cloud Cover Flesland + Florida |
+| -------------------|-------------|
+|![monthly_snow_cover_Florida](https://github.com/user-attachments/assets/37187d65-4493-4963-90c3-21a1dec6ec89)|![mean_middle_cloud_cover_Florida_vs_Flesland](https://github.com/user-attachments/assets/1e1ea61d-526b-41dc-8ece-102faf9544a8)|
+
+- Compare Florida and Flesland cloud cover measurements with satellite data
+
+
+
 
 
 ## Challenges/Questions

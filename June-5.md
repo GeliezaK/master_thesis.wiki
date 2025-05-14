@@ -20,6 +20,11 @@
 - more missing data in Florida than in Flesland
 - missing data roughly equally distributed, so analyses per doy and per monthly aggregate should be possible
 
+- Cloud cover S2 vs Flesland & Florida : 
+
+![yearly_monthly_cloud_cover_s2_vs_florida_flesland](https://github.com/user-attachments/assets/d817ca62-5952-48d8-98e1-d88a3f5a4f6d)
+
+![yearly_monthly_cloud_cover_s2_vs_florida_flesland](https://github.com/user-attachments/assets/02a72f46-b296-48e3-9cc1-b6d15323fda2)
 
 
 ## Challenges/Questions

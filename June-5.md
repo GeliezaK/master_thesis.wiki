@@ -32,7 +32,8 @@
 ## Next Steps
 - scatter plot Flesland vs Florida, Flesland vs S2, Florida vs s2 with diagonal line for skewness comparison + statistical correlation tests alpha = 0.01
 - Correlations between S2, Flesland, Florida including RSME and MBE in table to get a measure of uncertainty
-- optionally subset analyses by cloudy, overcast, sunny days (data from seklima.no), merge datasets and see if correlations are different depending on conditions, optionally color cloudy overcast and sunny days in scatter plot or color seasonally 
+- optionally subset analyses by cloudy, overcast, sunny days (data from seklima.no), merge datasets and see if correlations are different depending on conditions, optionally color cloudy overcast and sunny days in scatter plot or color seasonally
+- correlation if snow vs. no snow?
 - start working on high res cloud map; does data seem plausible? Do I need to filter out snowy days? 
 - read literature
 - look for geostationary satellites for daily analyses

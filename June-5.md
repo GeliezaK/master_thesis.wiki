@@ -11,6 +11,13 @@
 
 ![mean_middle_cloud_cover_Florida_vs_Flesland_vs_Satellite_pct](https://github.com/user-attachments/assets/a13ecb9a-7655-478b-b279-2a3445c62908)
 
+- missing values from ground measurements in variable "mean_cloud_cover"
+
+
+| Available data per DOY | Missing data per month per year |
+| -------------------|-------------|
+| ![seklima_mean_cloud_cover_data_coverage_doy](https://github.com/user-attachments/assets/d0d9d56e-87eb-4e61-b8c3-72d4e3ea8872) | ![seklima_mean_cloud_cover_NA](https://github.com/user-attachments/assets/99a5fc69-37e9-43c5-9cd5-09ef6a5d5b76)|
+
 
 
 ## Challenges/Questions

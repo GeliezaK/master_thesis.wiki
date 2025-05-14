@@ -30,9 +30,9 @@
 ## Challenges/Questions
 
 ## Next Steps
-- add error bars to monthly aggregated plot 
-- compute statistical tests for each month: Hypothesis that the satellite cloud cover is from the same distribution as mean/middle ground measured cloud cover 
-- plot cloud cover from satellite data next to cloud cover according to ground measurements for each month for each year. 
+- scatter plot Flesland vs Florida, Flesland vs S2, Florida vs s2 with diagonal line for skewness comparison + statistical correlation tests alpha = 0.01
+- Correlations between S2, Flesland, Florida including RSME and MBE in table to get a measure of uncertainty
+- optionally subset analyses by cloudy, overcast, sunny days (data from seklima.no), merge datasets and see if correlations are different depending on conditions, optionally color cloudy overcast and sunny days in scatter plot or color seasonally 
 - start working on high res cloud map; does data seem plausible? Do I need to filter out snowy days? 
 - read literature
 - look for geostationary satellites for daily analyses

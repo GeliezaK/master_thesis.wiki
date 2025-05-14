@@ -26,6 +26,9 @@
 
 ![yearly_monthly_cloud_cover_s2_vs_florida_flesland](https://github.com/user-attachments/assets/02a72f46-b296-48e3-9cc1-b6d15323fda2)
 
+- Caveats: daily aggregated data vs hourly (are hourly data available?) observations at 6 12 and 18 UTC  
+- Observations capture only small range of roi  
+
 
 ## Challenges/Questions
 

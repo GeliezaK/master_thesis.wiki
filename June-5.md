@@ -28,6 +28,8 @@
 
 - Caveats: daily aggregated data vs hourly (are hourly data available?) observations at 6 12 and 18 UTC  
 - Observations capture only small range of roi  
+- New analyses with better temporal resolution: PT3H data from Florida and PT1H data from Flesland (until 2020-05-05) and from 2020-05-05 PT10M data from Flesland
+![yearly_monthly_cloud_cover_s2_vs_florida_flesland_PT10M-PT1H](https://github.com/user-attachments/assets/cdbaf212-ec72-46ee-80de-69eff46f3f2c)
 
 
 ## Challenges/Questions

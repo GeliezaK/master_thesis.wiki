@@ -43,8 +43,8 @@
 ## Challenges/Questions
 
 ## Next Steps
-- do cloud cover plots again but this time with hourly or minute data - match ground observations with satellite snapshot timestamp
-- use minute/hourly seklima data to do scatter plot Flesland vs Florida, Flesland vs S2, Florida vs s2 with diagonal line for skewness comparison + statistical correlation tests alpha = 0.01
+- why are there some outliers with temporal distance of several days to years? What is going on here? Is it safe to just exclude them, at least from comparative analyses?
+- use minute/hourly seklima data combined with s2 to do scatter plot Flesland vs Florida, Flesland vs S2, Florida vs s2 with diagonal line for skewness comparison + statistical correlation tests alpha = 0.01
 - Correlations between S2, Flesland, Florida including RSME and MBE in table to get a measure of uncertainty
 - start working on high res cloud map; does data seem plausible? Do I need to filter out snowy days? 
 - read literature

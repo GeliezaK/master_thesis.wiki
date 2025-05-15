@@ -31,6 +31,9 @@
 - New analyses with better temporal resolution: PT3H data from Florida and PT1H data from Flesland (until 2020-05-05) and from 2020-05-05 PT10M data from Flesland
 ![yearly_monthly_cloud_cover_s2_vs_florida_flesland_PT10M-PT1H](https://github.com/user-attachments/assets/fffba486-f4ff-4a7b-8406-0dba9c81c860)
 
+- new monthly aggregated analyses for hourly/minute data: 
+![mean_middle_cloud_cover_Florida_vs_Flesland_vs_Satellite_pct_PT10M-PT1H](https://github.com/user-attachments/assets/a779c6a7-a008-44b4-bc30-33931b752f40)
+
 
 - time differences between paired florida, flesland and s2 measurements
 ![time_difference_between_s2_florida_flesland](https://github.com/user-attachments/assets/b951b716-455f-4e88-adfa-8b75bae5f9af)

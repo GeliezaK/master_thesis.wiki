@@ -51,8 +51,6 @@
 ## Challenges/Questions
 
 ## Next Steps
-- use minute/hourly seklima data combined with s2 to do scatter plot Flesland vs Florida, Flesland vs S2, Florida vs s2 with diagonal line for skewness comparison + statistical correlation tests alpha = 0.01
-- Correlations between S2, Flesland, Florida including RSME and MBE in table to get a measure of uncertainty
 - start working on high res cloud map; does data seem plausible? Do I need to filter out snowy days? 
 - read literature
 - look for geostationary satellites for daily analyses

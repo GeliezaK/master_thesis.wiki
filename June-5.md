@@ -49,9 +49,7 @@
 - read literature
 - look for geostationary satellites for daily analyses
 ### optional: 
-- subset correlations analyses by cloudy, overcast, sunny days (data from seklima.no), merge datasets and see if correlations are different depending on conditions, optionally color cloudy overcast and sunny days in scatter plot or color seasonally
-- subset by cloud type, cloud height to determine if s2 has weaknesses detecting clouds at certain heights or certain cloud types?
-- correlation if snow vs. no snow?
+- subset correlations analyses by cloudy, overcast, sunny days (data from seklima.no), by cloud type, cloud height or by snow and see if corerlations are affected. Plot correlation coefficients for different groups. Optionally perform Fisher's r to z transformation to test for significant difference between correlations
 
 
 # Meeting Notes

@@ -49,8 +49,10 @@
 
 
 ## Challenges/Questions
+- how to include uncertainty in monthly aggregated plots? 
 
 ## Next Steps
+- add standard deviation to yearly monthly aggregated plot and maybe also number of data available 
 - start working on high res cloud map; does data seem plausible? Do I need to filter out snowy days? 
 - read literature
 - look for geostationary satellites for daily analyses

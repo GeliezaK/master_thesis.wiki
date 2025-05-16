@@ -38,7 +38,7 @@
 - time differences between paired florida, flesland and s2 measurements
 ![time_difference_between_s2_florida_flesland](https://github.com/user-attachments/assets/b951b716-455f-4e88-adfa-8b75bae5f9af)
 
-- correlations and accuracy measures s2 vs ground measurements 
+- correlations and accuracy measures s2 vs ground measurements. Heavily skewed distribution, ground measurements don't provide as much distinction in cloud cover due to measurements in oktas. 
 
 
 ![correlation_hist_2D_s2_florida_flesland_cloud_cover](https://github.com/user-attachments/assets/b0662b60-9872-4dee-9e8b-e4ca00c0a3e0)

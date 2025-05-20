@@ -54,7 +54,12 @@
 
 ![correlation_hist_2D_s2_florida_flesland_cloud_cover](https://github.com/user-attachments/assets/b0662b60-9872-4dee-9e8b-e4ca00c0a3e0)
 
+- high resolution monthly aggregated cloud probability: 
+![cloud_mask_mean_months](https://github.com/user-attachments/assets/e21ed3c0-033d-4dd5-b389-9020baeea82f)
 
+- all time mean high res
+
+![Cloud_mask_mean_alltime](https://github.com/user-attachments/assets/ec21baab-a5bd-49db-9405-015f150fc9ff)
 
 
 

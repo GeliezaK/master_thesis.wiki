@@ -1,4 +1,5 @@
 ## Progress Update
+### Aggregated analyses
 - use 25x25km as size of ROI to cover Flesland weather station at Bergen airport 
 - analyzed Florida and Flesland ground measurements for daily aggregated data 
 
@@ -53,6 +54,8 @@
 
 
 ![correlation_hist_2D_s2_florida_flesland_cloud_cover](https://github.com/user-attachments/assets/b0662b60-9872-4dee-9e8b-e4ca00c0a3e0)
+
+### High resolution analyses
 
 - high resolution monthly aggregated cloud probability: 
 ![cloud_mask_mean_months](https://github.com/user-attachments/assets/e21ed3c0-033d-4dd5-b389-9020baeea82f)

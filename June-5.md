@@ -61,7 +61,12 @@
 
 ![Cloud_mask_mean_alltime](https://github.com/user-attachments/assets/ec21baab-a5bd-49db-9405-015f150fc9ff)
 
-
+------ 
+### Geostationary satellites 
+- EUMETSAT CM SAF data access (only able to download large files): https://wui.cmsaf.eu/safira/action/viewHome 
+- [CLAAS-3](https://data.europa.eu/data/datasets/eo-eum-dat-0820?locale=en) dataset available at CM SAF 
+- Tool to extract METEOSAT data by region (does not include Bergen): https://nsrdb.nrel.gov/data-viewer 
+- 
 
 
 ## Challenges/Questions

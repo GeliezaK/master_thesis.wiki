@@ -71,6 +71,16 @@
 - Tool to extract METEOSAT data by region (does not include Bergen): https://nsrdb.nrel.gov/data-viewer 
 - [Wekeo](https://wekeo.copernicus.eu/) Copernicus access to CLAAS-3 data? 
 
+### Solar Irradiance Model
+- combine cloud mask from Sentinel-2 with data about cloud height/cloud optical thickness/cloud type (cirrus/opaque) from different datasets 
+
+| Dataset | Parameters | Spatial resolution | Temporal resolution | Overpass time |
+| --------|------------|----------------|------------------|---------------|
+|[Sentinel-5P Offl Cloud](https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S5P_OFFL_L3_CLOUD#bands)| cloud_top_pressure, cloud_top_height, cloud_base_pressure, cloud_base_height, cloud_optical_depth | 1132 m | 2 days |  ?|
+| [Sentinel-2 Harmonized](https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S2_HARMONIZED) | binary opaque_cloud binary cirrus_cloud | 60 m | 5 days | S2-overpass time (13-15:00 local time)|
+| MOD09GA | snow mask, cirrus mask, cloud shadow | 1km | daily | ? | 
+|[GOES-16 MCMIPC Series](https://developers.google.com/earth-engine/datasets/catalog/NOAA_GOES_16_MCMIPC#description) | several bands that could be combined to get values such as cloud height, cloud optical thickness etc? | 2 km | 10 min | ? |
+|[Landsat 8/9](https://developers.google.com/earth-engine/datasets/catalog/LANDSAT_LC08_C02_T1_TOA#bands) | cloud dilation, cirrus cloud, cloud shadow, snow | 30 m | 16 days | similar to S2| 
 
 ## Challenges/Questions
 - how to include uncertainty in monthly aggregated plots? 

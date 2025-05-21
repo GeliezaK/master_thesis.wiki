@@ -86,10 +86,12 @@
 - how to include uncertainty in monthly aggregated plots? 
 
 ## Next Steps
-- add standard deviation to yearly monthly aggregated plot and maybe also number of data available 
 - start working on high res cloud map; does data seem plausible? Do I need to filter out snowy days? 
-- read literature
-- look for geostationary satellites for daily analyses
+- 
+- research: solar irradiance modelling; influence of cloud optical thickness, cloud height, cloud type, solar zentith angle on surface solar irradiance. 
+- research: geostationary satellites for daily analyses, how to get which datasets
+- research: which datasets to use to combine several cloud factors with S2 high res dataset: look into GEOS and Sentinel-5P and confirm overpass times 
+
 ### optional: 
 - subset correlations analyses by cloudy, overcast, sunny days (data from seklima.no), by cloud type, cloud height or by snow and see if corerlations are affected. Plot correlation coefficients for different groups. Optionally perform Fisher's r to z transformation to test for significant difference between correlations
 

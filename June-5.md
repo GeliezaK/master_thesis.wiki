@@ -87,7 +87,7 @@
 
 ## Challenges/Questions
 - how to include uncertainty in monthly aggregated plots? 
-- what is the value of adding high resolution cloud cover to PV potential estimation? Why is there an assumption that this will make a difference? It looks like there are some effects of local cloud climate, but they might average out and not result in different PV potential in different neighborhoods at all.
+- what is the value of adding high resolution cloud cover to PV potential estimation? Why is there an assumption that this will make a difference? It looks like there are some effects of local cloud climate, but they might average out and not result in different PV potential in different neighborhoods at all. The effects are small (20% local differences at best) and only present in some months, particularly winter months, when there is little sunlight and PV potential anyways. The changes in cloudiness are present where there are big changes in elevation. However, most houses are present in low-lying areas anyways. I expect that there will not be any effect of locality, and that the high resolution does not yield any insights on top of, say, a general cloudiness factor. I could compare several models (average cloud factor vs. high resolution cloud map vs. seasonal cloud factor), but still I wonder if the high-resolution approach is justified?
 
 ## Next Steps
 - make more plots with min, max, median statistics

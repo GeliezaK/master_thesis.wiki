@@ -86,8 +86,13 @@
 - how to include uncertainty in monthly aggregated plots? 
 
 ## Next Steps
-- start working on high res cloud map; does data seem plausible? Do I need to filter out snowy days? 
-- 
+- make more plots with min, max, median statistics
+- make more plots with different aggregates: years, seasons
+- plot OSM building data on high-res plots to show where the population is
+- Identify pixels with different profiles : plot the monthly min and max (and mean) cloudiness for selected pixels
+- look at relationship between pixels: to what extend are the profiles different from each other? 
+- Identify regions with high cloudiness per season? (Machine Learning?)
+- Plot relationships between different regions
 - research: solar irradiance modelling; influence of cloud optical thickness, cloud height, cloud type, solar zentith angle on surface solar irradiance. 
 - research: geostationary satellites for daily analyses, how to get which datasets
 - research: which datasets to use to combine several cloud factors with S2 high res dataset: look into GEOS and Sentinel-5P and confirm overpass times 

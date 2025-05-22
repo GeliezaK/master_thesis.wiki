@@ -60,9 +60,12 @@
 - high resolution monthly aggregated cloud probability: 
 ![cloud_mask_mean_months_landmarks](https://github.com/user-attachments/assets/03e4287f-ffe3-4963-b316-77154b572adb)
 
-- all time mean high res
+- all time mean high res: compare mean and median: extremely skewed distribution of cloudiness values (most of the time there is a complete cloud cover)
 
-![Cloud_mask_mean_alltime_EPSG32632](https://github.com/user-attachments/assets/e472d98f-8275-4348-a60e-f69a042fb3db)
+
+| Mean | Median|
+|----|--------|
+|![Cloud_mask_mean_alltime_EPSG32632](https://github.com/user-attachments/assets/e472d98f-8275-4348-a60e-f69a042fb3db)|![Cloud_mask_median_alltime](https://github.com/user-attachments/assets/cfad0702-c231-40f1-adfd-6d292e397a72)|
 
 ------ 
 ### Geostationary satellites 

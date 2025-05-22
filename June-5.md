@@ -87,6 +87,7 @@
 
 ## Challenges/Questions
 - how to include uncertainty in monthly aggregated plots? 
+- what is the value of adding high resolution cloud cover to PV potential estimation? Why is there an assumption that this will make a difference? It looks like there are some effects of local cloud climate, but they might average out and not result in different PV potential in different neighborhoods at all.
 
 ## Next Steps
 - make more plots with min, max, median statistics

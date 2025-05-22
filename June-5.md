@@ -58,7 +58,7 @@
 ### High resolution analyses
 
 - high resolution monthly aggregated cloud probability: 
-![cloud_mask_mean_months](https://github.com/user-attachments/assets/e21ed3c0-033d-4dd5-b389-9020baeea82f)
+![cloud_mask_mean_months_landmarks](https://github.com/user-attachments/assets/69b80cb8-6232-4886-9935-c7c45488fed0)
 
 - all time mean high res
 

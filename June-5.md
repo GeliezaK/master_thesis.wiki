@@ -71,6 +71,12 @@
 |----|--------|
 |![Cloud_mask_mean_alltime_EPSG32632](https://github.com/user-attachments/assets/c1aea7ea-6767-48f7-9e21-f215d7891913)|![Cloud_mask_median_alltime](https://github.com/user-attachments/assets/9c7525c0-c58b-4717-83e3-b8f4495325e0)|
 
+- Seasonal 
+| Cloud frequency | Pixel values |
+|-------------------|--------------|
+|![cloud_mask_mean_seasons_landmarks](https://github.com/user-attachments/assets/0d268226-6d48-4980-be65-a811554631d6)|   ![cloud_mask_histograms_seasons](https://github.com/user-attachments/assets/ec2bdc24-3f10-458e-a8c3-bb26651a10ac)|
+
+
 ------ 
 ### Geostationary satellites 
 - EUMETSAT CM SAF data access (only able to download large files): https://wui.cmsaf.eu/safira/action/viewHome 
@@ -95,8 +101,7 @@
 - data are heavily skewed - median pixel value is the same (100) accross seasons and the whole time range. Does it make sense to work with mean here?
 
 ## Next Steps
-- make more plots with min, max, median statistics
-- make more plots with different aggregates: years, seasons
+- plot high-res yearly aggregates
 - plot OSM building data on high-res plots to show where the population is
 - Identify pixels with different profiles : plot the monthly min and max (and mean) cloudiness for selected pixels
 - look at relationship between pixels: to what extend are the profiles different from each other? 

@@ -72,6 +72,8 @@
 |![Cloud_mask_mean_alltime_EPSG32632](https://github.com/user-attachments/assets/c1aea7ea-6767-48f7-9e21-f215d7891913)|![Cloud_mask_median_alltime](https://github.com/user-attachments/assets/9c7525c0-c58b-4717-83e3-b8f4495325e0)|
 
 - Seasonal 
+
+
 | Cloud frequency | Pixel values |
 |-------------------|--------------|
 |![cloud_mask_mean_seasons_landmarks](https://github.com/user-attachments/assets/0d268226-6d48-4980-be65-a811554631d6)|   ![cloud_mask_histograms_seasons](https://github.com/user-attachments/assets/ec2bdc24-3f10-458e-a8c3-bb26651a10ac)|

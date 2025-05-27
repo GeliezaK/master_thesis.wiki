@@ -112,12 +112,11 @@
 - data are heavily skewed - median pixel value is the same (100) accross seasons and the whole time range. Does it make sense to work with mean here?
 
 ## Next Steps
-- plot high-res yearly aggregates
-- plot measures of skewness and variability: 1st and 3rd Quartile
+- plot measures of skewness and variability: 1st and 3rd Quartile for each month, season
+- refactor code for plots
 - plot OSM building data on high-res plots to show where the population is
-- Identify pixels with different profiles : plot the monthly 1st, 2nd and 3rd quartiles cloudiness for selected pixels
 - Machine learning algorithm on pixel values: are there any clusters with high/low cloudiness or high/low cloud variability? What meaning do the clusters have?
-- Visualize clusters
+- Visualize clusters: plot the variables where they are different, e.g. for a sample pixel in each cluster, plot Q1 percentile across all months together with mean/median whatever makes them different from one another
 - research: solar irradiance modelling; influence of cloud optical thickness, cloud height, cloud type, solar zentith angle on surface solar irradiance. 
 - research: geostationary satellites for daily analyses, how to get which datasets
 - research: which datasets to use to combine several cloud factors with S2 high res dataset: look into GEOS and Sentinel-5P and confirm overpass times 

@@ -65,12 +65,13 @@
 ![cloud_mask_histograms_months](https://github.com/user-attachments/assets/266f9262-292f-42c6-b5e9-d51ee2d1d4e6)
 
 
-- all time mean high res: compare mean and median: extremely skewed distribution of cloudiness values (most of the time there is a complete cloud cover)
+#### All time aggregates
+- all time mean high res: Compare Q1, Median and Q3 quartile: extremely skewed distribution, more than 50% of the time there is a complete cloud cover
+
+![cloud_prob_percentiles_landmarks](https://github.com/user-attachments/assets/8f6805e4-6434-4e61-b795-2dc9bf69651e)
 
 
-| Mean | Median|
-|----|--------|
-|![Cloud_mask_mean_alltime_EPSG32632](https://github.com/user-attachments/assets/c1aea7ea-6767-48f7-9e21-f215d7891913)|![Cloud_mask_median_alltime](https://github.com/user-attachments/assets/9c7525c0-c58b-4717-83e3-b8f4495325e0)|
+
 
 #### Seasonal means
 

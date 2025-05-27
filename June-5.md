@@ -86,6 +86,9 @@
 |-------------------|--------------|
 |![cloud_mask_mean_years_landmarks](https://github.com/user-attachments/assets/7aaebdf0-174d-476f-9a6c-1a48bbea65f0)|![cloud_mask_histograms_years](https://github.com/user-attachments/assets/292ece33-6ed3-4257-8a9c-b3ecd4804218)|
 
+#### Spread
+![cloud_prob_monthly_percentiles_landmarks](https://github.com/user-attachments/assets/b832bf97-f2f1-475d-b650-6eff2a6af874)
+ 
 
 
 ------ 

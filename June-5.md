@@ -57,7 +57,8 @@
 
 ### High resolution analyses
 
--high resolution monthly aggregated cloud probability:
+### Monthly aggregates
+- per pixel mean of cloud mask (binary cloud 'yes' or 'no) ~ "Frequency (%)" of clouds in this pixel
 ![cloud_mask_mean_months_landmarks](https://github.com/user-attachments/assets/10019cdf-14fa-42cb-9bad-2652508d656d)
   
 - pixel count histograms : 
@@ -71,12 +72,19 @@
 |----|--------|
 |![Cloud_mask_mean_alltime_EPSG32632](https://github.com/user-attachments/assets/c1aea7ea-6767-48f7-9e21-f215d7891913)|![Cloud_mask_median_alltime](https://github.com/user-attachments/assets/9c7525c0-c58b-4717-83e3-b8f4495325e0)|
 
-- Seasonal 
+#### Seasonal means
 
 
 | Cloud frequency | Pixel values |
 |-------------------|--------------|
 |![cloud_mask_mean_seasons_landmarks](https://github.com/user-attachments/assets/0d268226-6d48-4980-be65-a811554631d6)|   ![cloud_mask_histograms_seasons](https://github.com/user-attachments/assets/ec2bdc24-3f10-458e-a8c3-bb26651a10ac)|
+
+#### yearly means 
+
+| Cloud frequency | Pixel values |
+|-------------------|--------------|
+|![cloud_mask_mean_years_landmarks](https://github.com/user-attachments/assets/7aaebdf0-174d-476f-9a6c-1a48bbea65f0)|![cloud_mask_histograms_years](https://github.com/user-attachments/assets/292ece33-6ed3-4257-8a9c-b3ecd4804218)|
+
 
 
 ------ 
@@ -104,11 +112,11 @@
 
 ## Next Steps
 - plot high-res yearly aggregates
+- plot measures of skewness and variability: 1st and 3rd Quartile
 - plot OSM building data on high-res plots to show where the population is
-- Identify pixels with different profiles : plot the monthly min and max (and mean) cloudiness for selected pixels
-- look at relationship between pixels: to what extend are the profiles different from each other? 
-- Identify regions with high cloudiness per season? (Machine Learning?)
-- Plot relationships between different regions
+- Identify pixels with different profiles : plot the monthly 1st, 2nd and 3rd quartiles cloudiness for selected pixels
+- Machine learning algorithm on pixel values: are there any clusters with high/low cloudiness or high/low cloud variability? What meaning do the clusters have?
+- Visualize clusters
 - research: solar irradiance modelling; influence of cloud optical thickness, cloud height, cloud type, solar zentith angle on surface solar irradiance. 
 - research: geostationary satellites for daily analyses, how to get which datasets
 - research: which datasets to use to combine several cloud factors with S2 high res dataset: look into GEOS and Sentinel-5P and confirm overpass times 

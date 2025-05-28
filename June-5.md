@@ -92,6 +92,18 @@
 - seasonal 
 ![cloud_prob_seasonal_percentiles_landmarks](https://github.com/user-attachments/assets/42f9939a-84da-4911-b10d-ee64db82f399)
 
+------
+### Clustering Analyses
+
+- Kmeans Clustering results 
+
+
+| params | cluster description | image |
+|--------|---------------------|-------|
+|K-Means, n=3, scale = 10, numPixels=40000| water, ?? |![clustering_n=3_kmeans](https://github.com/user-attachments/assets/66d6447d-0fa4-42ce-8e94-454a792a968b)|
+|K-Means, n=4, scale = 10, numPixels=40000| 1. water, 2. land low cloud, 3. land high cloud + high variability, 4. land high cloud + low variability |![clustering_n=4_kmeans](https://github.com/user-attachments/assets/a05efbb9-fafe-4b28-affb-30f2e014d91b)|
+
+
 
 ------ 
 ### Geostationary satellites 
@@ -117,11 +129,10 @@
 - data are heavily skewed - median pixel value is the same (100) accross seasons and the whole time range. Does it make sense to work with mean here?
 
 ## Next Steps
-- plot measures of skewness and variability: 1st and 3rd Quartile for each month, season
-- refactor code for plots
 - plot OSM building data on high-res plots to show where the population is
-- Machine learning algorithm on pixel values: are there any clusters with high/low cloudiness or high/low cloud variability? What meaning do the clusters have?
-- Visualize clusters: plot the variables where they are different, e.g. for a sample pixel in each cluster, plot Q1 percentile across all months together with mean/median whatever makes them different from one another
+- add inter-quartile range as a band to images or no?
+- export cluster images with 3,4,5 clusters. Find relevant statistics to compare clusters with one another. Choose best cluster result based on some criterion? 
+- visualize clusters: for each cluster, visualize the profile of relevant statistics
 - research: solar irradiance modelling; influence of cloud optical thickness, cloud height, cloud type, solar zentith angle on surface solar irradiance. 
 - research: geostationary satellites for daily analyses, how to get which datasets
 - research: which datasets to use to combine several cloud factors with S2 high res dataset: look into GEOS and Sentinel-5P and confirm overpass times 

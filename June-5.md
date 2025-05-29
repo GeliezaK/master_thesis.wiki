@@ -130,8 +130,7 @@
 
 ## Next Steps
 - plot OSM building data on high-res plots to show where the population is
-- add inter-quartile range as a band to images or no?
-- export cluster images with 3,4,5 clusters. Find relevant statistics to compare clusters with one another. Choose best cluster result based on some criterion? 
+- compute silhouette score, elbow method, other parameters to determine if 3 or 4 clusters?
 - visualize clusters: for each cluster, visualize the profile of relevant statistics
 - research: solar irradiance modelling; influence of cloud optical thickness, cloud height, cloud type, solar zentith angle on surface solar irradiance. 
 - research: geostationary satellites for daily analyses, how to get which datasets

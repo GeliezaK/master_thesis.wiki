@@ -100,8 +100,8 @@
 
 | params | cluster description | image |
 |--------|---------------------|-------|
-|K-Means, n=3, scale = 10, numPixels=40000| yellow = water (low cloud throughout), red = land 1 with high cloud in summer, low cloud in autumn (and winter), green = land 2 with high cloud in autumn (and winter), low cloud in summer (q1) |![clustering_n=3_kmeans](https://github.com/user-attachments/assets/66d6447d-0fa4-42ce-8e94-454a792a968b)|
-|K-Means, n=4, scale = 10, numPixels=40000| yellow = water, red = land, high cloud summer, low cloud autumn, green = land low cloud summer, high cloud autumn, blue = land, low cloud throughout |![clustering_n=4_kmeans](https://github.com/user-attachments/assets/a05efbb9-fafe-4b28-affb-30f2e014d91b)|
+|K-Means, n=3, scale = 10, numPixels=40000| yellow = water (low cloud throughout), red = land 1 with high cloud in summer, low cloud in autumn (and winter), green = land 2 with high cloud in autumn (and winter), low cloud in summer (q1) |![kmeans_clusters_k3](https://github.com/user-attachments/assets/81124a51-66b2-46a1-8a61-687f551cf462)|
+|K-Means, n=4, scale = 10, numPixels=40000| yellow = water, red = land, high cloud summer, low cloud autumn, green = land low cloud summer, high cloud autumn, blue = land, low cloud throughout |![kmeans_clusters_k4](https://github.com/user-attachments/assets/091d5f2b-514c-45cf-a870-eb7b17ac0b90)|
 
 - Elbow method, silhouette score 
 

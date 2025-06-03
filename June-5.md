@@ -100,7 +100,7 @@
 
 | params | cluster description | image |
 |--------|---------------------|-------|
-|K-Means, n=3, scale = 10, numPixels=40000| yellow = water (low cloud throughout), red = land 1 with high cloud in summer, low cloud in autumn, green = land 2 with high cloud in autumn, low cloud in summer (q1) |![clustering_n=3_kmeans](https://github.com/user-attachments/assets/66d6447d-0fa4-42ce-8e94-454a792a968b)|
+|K-Means, n=3, scale = 10, numPixels=40000| yellow = water (low cloud throughout), red = land 1 with high cloud in summer, low cloud in autumn (and winter), green = land 2 with high cloud in autumn (and winter), low cloud in summer (q1) |![clustering_n=3_kmeans](https://github.com/user-attachments/assets/66d6447d-0fa4-42ce-8e94-454a792a968b)|
 |K-Means, n=4, scale = 10, numPixels=40000| yellow = water, red = land, high cloud summer, low cloud autumn, green = land low cloud summer, high cloud autumn, blue = land, low cloud throughout |![clustering_n=4_kmeans](https://github.com/user-attachments/assets/a05efbb9-fafe-4b28-affb-30f2e014d91b)|
 
 - Elbow method, silhouette score 
@@ -117,6 +117,9 @@
 - top 5 discriminative features with boxplots 
 ![boxplot_top5_features_k3_k4](https://github.com/user-attachments/assets/8f81ab6d-d698-46d1-ad01-53b3cab9f9e4)
 
+- season features and alltime with boxplots per cluster 
+
+![boxplot_season_alltime_features_k3_k4](https://github.com/user-attachments/assets/9378a0d9-160f-4867-b775-e0cc3a8eaf27)
 
 
 ------ 

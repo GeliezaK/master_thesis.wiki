@@ -100,8 +100,8 @@
 
 | params | cluster description | image |
 |--------|---------------------|-------|
-|K-Means, n=3, scale = 10, numPixels=40000| water, ?? |![clustering_n=3_kmeans](https://github.com/user-attachments/assets/66d6447d-0fa4-42ce-8e94-454a792a968b)|
-|K-Means, n=4, scale = 10, numPixels=40000| 1. water, 2. land low cloud, 3. land high cloud + high variability, 4. land high cloud + low variability |![clustering_n=4_kmeans](https://github.com/user-attachments/assets/a05efbb9-fafe-4b28-affb-30f2e014d91b)|
+|K-Means, n=3, scale = 10, numPixels=40000| yellow = water (low cloud throughout), red = land 1 with high cloud in summer, low cloud in autumn, green = land 2 with high cloud in autumn, low cloud in summer (q1) |![clustering_n=3_kmeans](https://github.com/user-attachments/assets/66d6447d-0fa4-42ce-8e94-454a792a968b)|
+|K-Means, n=4, scale = 10, numPixels=40000| yellow = water, red = land, high cloud summer, low cloud autumn, green = land low cloud summer, high cloud autumn, blue = land, low cloud throughout |![clustering_n=4_kmeans](https://github.com/user-attachments/assets/a05efbb9-fafe-4b28-affb-30f2e014d91b)|
 
 - Elbow method, silhouette score 
 
@@ -113,6 +113,10 @@
 | Top 10 features k3 (std of mean) | Top 10 features k4 (std of mean) | 
 | -------------------|--------------------|
 |   q1_nov       19.133578 <br> q1_aug        18.213214 <br> q1_jul        17.158352 <br> q1_summer     15.896279 <br> q1_autumn     15.063576 <br> q1_alltime    13.424490 <br> q1_sep        13.374884 <br> q1_feb        13.198154 <br> q1_oct        12.791961 <br> q1_dec        11.167685  |     q1_aug        21.512855 <br> q1_jul        19.493129 <br> q1_summer     18.511489 <br> q1_nov        17.796754 <br> q1_autumn     14.786309 <br> q1_sep        14.601805 <br> q1_alltime    13.416573 <br> q1_oct        12.681661 <br> q1_feb        12.054789 <br> q1_mar        10.345168     |
+
+- top 5 discriminative features with boxplots 
+![boxplot_top5_features_k3_k4](https://github.com/user-attachments/assets/8f81ab6d-d698-46d1-ad01-53b3cab9f9e4)
+
 
 
 ------ 

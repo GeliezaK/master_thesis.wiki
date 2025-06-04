@@ -143,12 +143,41 @@
 ## Challenges/Questions
 - how to include uncertainty in monthly aggregated plots? 
 - what is the value of adding high resolution cloud cover to PV potential estimation? Why is there an assumption that this will make a difference? It looks like there are some effects of local cloud climate, but they might average out and not result in different PV potential in different neighborhoods at all. The effects are small (20% local differences at best) and only present in some months, particularly winter months, when there is little sunlight and PV potential anyways. The changes in cloudiness are present where there are big changes in elevation. However, most houses are present in low-lying areas anyways. I expect that there will not be any effect of locality, and that the high resolution does not yield any insights on top of, say, a general cloudiness factor. I could compare several models (average cloud factor vs. high resolution cloud map vs. seasonal cloud factor), but still I wonder if the high-resolution approach is justified?
-- data are heavily skewed - median pixel value is the same (100) accross seasons and the whole time range. Does it make sense to work with mean here?
+- data are heavily skewed - median pixel value is the same (100) accross seasons and the whole time range. High cloudiness in Bergen overall. Does it make sense to use mean as overview statistic?
+- How to deal with border pixels: how to determine the cloud shadow here if the sun is at a low angle? Increase radius of cloud data? 
+
 
 ## Next Steps
 - plot OSM building data on high-res plots to show where the population is
-- compute silhouette score, elbow method, other parameters to determine if 3 or 4 clusters?
-- visualize clusters: for each cluster, visualize the profile of relevant statistics
+### Workflow for solar irradiance modelling
+##### June 4
+- [ ] 1. choose a model to compute clear-sky GHI (e.g. PVlib Ineichen-Perez, ...). Calculate clear-sky GHI over course of year and plot. Make monthly aggregates, perhaps.
+##### June 10 
+- [ ] 2. Get GHI ground measurements and pair with s2 acquisition times. High temporal resolution is desirable, is +-1 minute enough? 
+- [ ] 3. Map cloud shadow onto pixels using solar angle, fixed cloud height. 
+##### June 13
+- [ ] 4. Make dataframe with variables is_shadow_Florida, is_shadow_Flesland (identify if Florida or Flesland pixel has cloud shadow), neighborhood_cloud_cover_florida and flesland (determine if the neighborhood is in shadow or not, and total cloud cover. 
+- [ ] 5. Determine CAF as CAF = f(is_shadow, neighborhood_shadow, month). 
+- [ ] 6. Calculate GHI using this CAF * GHI_clear depending on fixed cloud height, solar angle aso. 
+- [ ] 7. Compare calculated values with GHI ground measurements/Other simulated GHI data. How accurate is this approach? How much variance is explained with this CAF approximation?
+##### June 27
+- [ ] 8. Refine CAF estimation: a) get cloud height from different dataset. Aggregate for each month to see if there are seasonal effects. b) get cloud type or cloud thickness from different dataset. Aggregate for each month to see if there are seasonal effects. 
+- [ ] 9. Check if more variance is explained using this new CAF
+##### July 9
+- [ ] 10. Refine CAF estimation: get geostationary satellite data for hourly/... cloudiness values. Determine CAF as CAF = f(is_shadow, neighborhood_shadow, month, time_of_day). 
+- [ ] 11. Check if more variance is explained using this refined CAF. 
+##### July 18
+- [ ] 12. Choose best model for CAF. Compute GHI as GHI = GHI_clear * CAF(is_shadow, neighborhood_shadow, month, time_of_day). Plot predicted (mean, std, Q1, ...) GHI for whole area over different time intervals (months, seasons, time of day)
+- [ ] 13. Compute GHI with one cloudiness factor for Bergen (alltime aggregate). 
+- [ ] 14. Compute GHI with one cloudiness factor per season. 
+- [ ] 15. Compare GHI models with one another and check if there is any additional explained variance through high-resolution model. 
+##### August 1
+- [ ] Add OSM building data to calculate overall PV generation 
+##### August 9
+- Start writing methods 
+
+
+### Research topics
 - research: solar irradiance modelling; influence of cloud optical thickness, cloud height, cloud type, solar zentith angle on surface solar irradiance. 
 - research: geostationary satellites for daily analyses, how to get which datasets
 - research: which datasets to use to combine several cloud factors with S2 high res dataset: look into GEOS and Sentinel-5P and confirm overpass times 

@@ -187,3 +187,12 @@
 
 
 # Meeting Notes
+- periods with calm, clear or mixed sky weather contribute disproportionally to the energy production, so it does make sense to look at spatial patterns for those days. 
+- Most differences between water and land because water is cooler, so clouds move along the shoreline
+- divide the data into overcast and clear/mixed-sky days 
+- treat overcast days more simply than clear-sky days: simply multiply by some cloud attenuation factor, ignore spatial resolution because there will be no local differences
+- analyze spatial patterns for clear-sky days only. 
+- first draft of model: assume the same cloud cover over the whole day, analyze spatial patterns, maybe perform PCA or clustering analysis to find different regions 
+- ignore shadows at borders, make simple assumptions at first
+- Analyze the effect of clear sky on the overall solar energy production vs. overcast days 
+- 

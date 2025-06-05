@@ -21,14 +21,9 @@
 - more missing data in Florida than in Flesland
 - missing data roughly equally distributed, so analyses per doy and per monthly aggregate should be possible
 
-- Cloud cover S2 vs Flesland & Florida : 
-
-![yearly_monthly_cloud_cover_s2_vs_florida_flesland](https://github.com/user-attachments/assets/d817ca62-5952-48d8-98e1-d88a3f5a4f6d)
-
-![yearly_monthly_cloud_cover_s2_vs_florida_flesland](https://github.com/user-attachments/assets/02a72f46-b296-48e3-9cc1-b6d15323fda2)
-
+- Cloud cover S2 vs Flesland & Florida analysis
 - Caveats: daily aggregated data vs hourly (are hourly data available?) observations at 6 12 and 18 UTC  
-- Observations capture only small range of roi  
+- Observations capture only small part of roi  
 - New analyses with better temporal resolution: PT3H data from Florida and PT1H data from Flesland (until 2020-05-05) and from 2020-05-05 PT10M data from Flesland
 ![yearly_monthly_cloud_cover_s2_vs_florida_flesland_PT10M-PT1H](https://github.com/user-attachments/assets/fffba486-f4ff-4a7b-8406-0dba9c81c860)
 

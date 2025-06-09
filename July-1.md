@@ -22,11 +22,9 @@
 ## Challenges/Questions
 
 ## Next Steps
-- Build first model until 1st July: 
-- [ ] identify overcast and clear-sky days 
-- [ ] fix some cloud attenuation factor for overcast days 0.1 or so
-- [ ] get some CAF for clear days, 
-- [ ] calculate shadow, ground level GHI = GHI_clear * CAF 
-- [ ] analyze effect of overcast days/clear sky days on the whole solar energy production 
+- [ ] estimate CAF for overcast days according to GHI ground measurements 
+- [ ] estimate mixed day contribution according to high-resolution images 
+- [ ] repeat experiments several times and get a better estimate + variation for percentage of contribution
+- [ ] 
 
 # Meeting Notes 

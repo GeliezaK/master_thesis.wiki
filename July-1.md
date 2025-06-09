@@ -12,7 +12,7 @@
 |overcast | >= 90% | ~ 55%| ~ 20%|
 
 
-- * with constant CAF mixed = 0.3, overcast = 0.1, GHI = GHI_clear * CAF
+- (*) with constant CAF mixed = 0.3, overcast = 0.1, GHI = GHI_clear * CAF
 
 - Sky types per month: 
 ![sky_types_monthly](https://github.com/user-attachments/assets/64694243-8190-4afa-97e9-56b9a6a9b06f)

@@ -17,6 +17,16 @@
 - Sky types per month: 
 ![sky_types_monthly](https://github.com/user-attachments/assets/64694243-8190-4afa-97e9-56b9a6a9b06f)
 
+- high resolution mean of cloud mask for "mixed" weather type 
+- alltime
+![cloud_mask_mean_alltime_mixed](https://github.com/user-attachments/assets/b5f9b62c-0796-4762-8cbd-f284828c243f)
+
+- monthly 
+![cloud_mask_mean_monthly_mixed](https://github.com/user-attachments/assets/da497caa-d233-481a-8921-17e277c1d560)
+
+- seasonal
+
+![cloud_mask_mean_seasonal_mixed](https://github.com/user-attachments/assets/c053b75e-e269-4900-b206-7ac716964d70)
 
 
 ## Challenges/Questions

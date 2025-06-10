@@ -28,6 +28,10 @@
 
 ![cloud_mask_mean_seasonal_mixed](https://github.com/user-attachments/assets/c053b75e-e269-4900-b206-7ac716964d70)
 
+- simulation results with statistics (30 runs) : 
+![simulation_statistics](https://github.com/user-attachments/assets/97ef0432-2f67-4008-977e-0b52d2851ffa)
+
+
 
 ## Challenges/Questions
 

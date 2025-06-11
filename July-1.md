@@ -39,6 +39,6 @@
 - [ ] estimate CAF for overcast days according to GHI ground measurements 
 - [ ] estimate mixed day contribution according to high-resolution images 
 - [ ] repeat experiments several times and get a better estimate + variation for percentage of contribution
-- [ ] 
+- [ ] research similar studies to this project
 
 # Meeting Notes 

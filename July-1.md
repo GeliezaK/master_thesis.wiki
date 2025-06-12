@@ -46,28 +46,29 @@
 
 | Month | Mean CAF | Std  | Count obs |
 |-------|----------|------|-----------|
-| 1     | 0.30     | 0.25 | 19        |
-| 2     | 0.31     | 0.23 | 34        |
-| 3     | 0.31     | 0.17 | 37        |
-| 4     | 0.34     | 0.23 | 29        |
-| 5     | 0.38     | 0.17 | 29        |
-| 6     | 0.44     | 0.24 | 30        |
-| 7     | 0.40     | 0.21 | 45        |
-| 8     | 0.36     | 0.23 | 46        |
-| 9     | 0.33     | 0.20 | 43        |
-| 10    | 0.36     | 0.22 | 37        |
-| 11    | 0.28     | 0.16 | 34        |
-| 12    | 0.23     | 0.12 | 12        |
+| 1     | 0.31     | 0.26 | 17        |
+| 2     | 0.27     | 0.24 | 22        |
+| 3     | 0.26     | 0.16 | 25        |
+| 4     | 0.30     | 0.20 | 21        |
+| 5     | 0.39     | 0.17 | 12        |
+| 6     | 0.42     | 0.26 | 23        |
+| 7     | 0.37     | 0.21 | 32        |
+| 8     | 0.23     | 0.17 | 24        |
+| 9     | 0.29     | 0.18 | 34        |
+| 10    | 0.30     | 0.17 | 24        |
+| 11    | 0.27     | 0.16 | 24        |
+| 12    | 0.22     | 0.10 | 10        |
+
 
 - Comparison CAFs with vs without outliers 
 
 
-| Metric                   | Without Outliers | With Outliers |
-|--------------------------|------------------|----------------|
-| Mean of Monthly Means    | 0.337            | 0.372          |
-| Std of Monthly Means     | 0.057            | 0.069          |
-| Mean of Monthly STDs     | 0.202            | 0.259          |
-| Std of Monthly STDs      | 0.037            | 0.063          |
+| Metric                   | Without Outliers 90% | With Outliers 90% | Without Outliers 99% |
+|--------------------------|------------------|----------------| -----------------------|
+| Mean of Monthly Means    | 0.337            | 0.372          |0.303 |
+| Std of Monthly Means     | 0.057            | 0.069          |0.062|
+| Mean of Monthly STDs     | 0.202            | 0.259          |0.191|
+| Std of Monthly STDs      | 0.037            | 0.063          |0.045|
 
 - lower mean, less variability within months (smaller std) and accross months, smaller variability of STDs
 

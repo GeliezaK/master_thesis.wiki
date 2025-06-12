@@ -35,13 +35,41 @@
 ### CAF for overcast sky type
 
 - CAF calculation based on months for overcast days : there are some CAF values >= 1. This seems implausible given that only overcast days are analyzed. Possible explanations: the Flesland location is actually not cloudy, but sunny, which is possible if some images have e.g. 90% cloud coverage and Flesland is not cloudy. Reflecting surfaces, low solar angle, measurement errors, Sentinel detects thin cirrus as cloud which does not attenuate much GHI. Ideas to fix this: first, ignore CAF values of >= 1. Maybe compute again with different thresholds, e.g. 95% cloud cover or 100% cloud cover. Use other cloud data from other datasets to detect if cloud is cirrus or very high e.g. 
-- with outliers: 
-
+- with outliers :
 ![caf_by_month_boxplots](https://github.com/user-attachments/assets/66524262-0100-4253-a499-7371c4b03acd)
 
-- without outliers: 
+- without outliers :
+
+
 ![caf_by_month_boxplots](https://github.com/user-attachments/assets/597feaea-0ac2-4c57-b991-13895ee9553b)
 
+
+| Month | Mean CAF | Std  | Count obs |
+|-------|----------|------|-----------|
+| 1     | 0.30     | 0.25 | 19        |
+| 2     | 0.31     | 0.23 | 34        |
+| 3     | 0.31     | 0.17 | 37        |
+| 4     | 0.34     | 0.23 | 29        |
+| 5     | 0.38     | 0.17 | 29        |
+| 6     | 0.44     | 0.24 | 30        |
+| 7     | 0.40     | 0.21 | 45        |
+| 8     | 0.36     | 0.23 | 46        |
+| 9     | 0.33     | 0.20 | 43        |
+| 10    | 0.36     | 0.22 | 37        |
+| 11    | 0.28     | 0.16 | 34        |
+| 12    | 0.23     | 0.12 | 12        |
+
+- Comparison CAFs with vs without outliers 
+
+
+| Metric                   | Without Outliers | With Outliers |
+|--------------------------|------------------|----------------|
+| Mean of Monthly Means    | 0.337            | 0.372          |
+| Std of Monthly Means     | 0.057            | 0.069          |
+| Mean of Monthly STDs     | 0.202            | 0.259          |
+| Std of Monthly STDs      | 0.037            | 0.063          |
+
+- lower mean, less variability within months (smaller std) and accross months, smaller variability of STDs
 
 
 ## Challenges/Questions

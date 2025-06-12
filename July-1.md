@@ -2,6 +2,7 @@
 - Distribution of cloud cover values (whole region percentage of cloudy pixels) 
 ![total_cloud_cover_s2_histogram](https://github.com/user-attachments/assets/2b5ff3fe-7ed1-4ac4-93ea-34bea4faaf99)
 
+### Skytype classification
 - classification into sky types according to cloud cover: 
 
 
@@ -30,6 +31,16 @@
 
 - simulation results with statistics (30 runs) : 
 ![simulation_statistics](https://github.com/user-attachments/assets/97ef0432-2f67-4008-977e-0b52d2851ffa)
+
+### CAF for overcast sky type
+
+- CAF calculation based on months for overcast days : there are some CAF values >= 1. This seems implausible given that only overcast days are analyzed. Possible explanations: the Flesland location is actually not cloudy, but sunny, which is possible if some images have e.g. 90% cloud coverage and Flesland is not cloudy. Reflecting surfaces, low solar angle, measurement errors, Sentinel detects thin cirrus as cloud which does not attenuate much GHI. Ideas to fix this: first, ignore CAF values of >= 1. Maybe compute again with different thresholds, e.g. 95% cloud cover or 100% cloud cover. Use other cloud data from other datasets to detect if cloud is cirrus or very high e.g. 
+- with outliers: 
+
+![caf_by_month_boxplots](https://github.com/user-attachments/assets/66524262-0100-4253-a499-7371c4b03acd)
+
+- without outliers: 
+![caf_by_month_boxplots](https://github.com/user-attachments/assets/597feaea-0ac2-4c57-b991-13895ee9553b)
 
 
 

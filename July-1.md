@@ -44,6 +44,20 @@
 ![caf_by_month_boxplots](https://github.com/user-attachments/assets/597feaea-0ac2-4c57-b991-13895ee9553b)
 
 
+- Comparison CAFs with vs without outliers 
+
+
+| Metric                   | Without Outliers 90% | With Outliers 90% | Without Outliers 99% |
+|--------------------------|------------------|----------------| -----------------------|
+| Mean of Monthly Means    | 0.337            | 0.372          |0.303 |
+| Std of Monthly Means     | 0.057            | 0.069          |0.062|
+| Mean of Monthly STDs     | 0.202            | 0.259          |0.191|
+| Std of Monthly STDs      | 0.037            | 0.063          |0.045|
+
+- lower mean, less variability within months (smaller std) and accross months, smaller variability of STDs
+- CAF parameters with 99% cloud cover as overcast sky threshold
+
+
 | Month | Mean CAF | Std  | Count obs |
 |-------|----------|------|-----------|
 | 1     | 0.31     | 0.26 | 17        |
@@ -59,18 +73,6 @@
 | 11    | 0.27     | 0.16 | 24        |
 | 12    | 0.22     | 0.10 | 10        |
 
-
-- Comparison CAFs with vs without outliers 
-
-
-| Metric                   | Without Outliers 90% | With Outliers 90% | Without Outliers 99% |
-|--------------------------|------------------|----------------| -----------------------|
-| Mean of Monthly Means    | 0.337            | 0.372          |0.303 |
-| Std of Monthly Means     | 0.057            | 0.069          |0.062|
-| Mean of Monthly STDs     | 0.202            | 0.259          |0.191|
-| Std of Monthly STDs      | 0.037            | 0.063          |0.045|
-
-- lower mean, less variability within months (smaller std) and accross months, smaller variability of STDs
 
 
 ## Challenges/Questions

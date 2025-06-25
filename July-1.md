@@ -78,9 +78,14 @@
 ### Similar studies 
 - One study in Greece used geostationary satellite data to model surface solar irradiance based on cloudiness and other atmospheric parameters. They performed k-means clustering to find optimal number and location of measuring stations for solar irradiance observation/forecasting. They didn't use it to calculate the potential of solar energy however and resolution is much worse than in my study (0.05° ~ 5x5 km). 
 - One study used satellite data (geostationary GEOS) to estimate solar irradiance at surface level and compared satellite estimates with ground measurements and found good agreement. Again, 3km resolution and does not take into account the rooftop area. 
+- another study used empirically estimated CAF parameters (with randomness) for each okta and a Markov model with okta probability transitions matrix to simulate solar irradiance solely based on cloud cover - location independent, with no seasonal effects and no satellite imagery 
+- difference to other models that estimate surface solar irradiance based on cloud cover: there are data of albedo, cloud height aso from the same instrument (with Sentinel-2 I only have binary cloud information, but much higher resolution than geostationary satellites). 
+- 
 
 
 ## Challenges/Questions
+- how to model solar surface irradiance exactly: Other models use geostationary satellites (lower resolution, but more information on albedo, cloud optical thickness etc). I could combine my measurements with other satellites, but there will be different revisit intervals so I will not have the exact same values as for the cloud mask. Or, I could built a simple model based only on cloud cover and generate monthly/seasonal lookup tables to get albedo, cloud optical thickness etc. and thereby exploit the high resolution? Since I look at averages anyways. 
+
 
 ## Next Steps
 - [ ] estimate mixed day contribution according to high-resolution images 

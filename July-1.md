@@ -74,6 +74,10 @@
 | 11    | 0.27     | 0.16 | 24        |
 | 12    | 0.22     | 0.10 | 10        |
 
+-----
+### Similar studies 
+- One study in Greece used geostationary satellite data to model surface solar irradiance based on cloudiness and other atmospheric parameters. They performed k-means clustering to find optimal number and location of measuring stations for solar irradiance observation/forecasting. They didn't use it to calculate the potential of solar energy however and resolution is much worse than in my study (0.05° ~ 5x5 km). 
+- One study used satellite data (geostationary GEOS) to estimate solar irradiance at surface level and compared satellite estimates with ground measurements and found good agreement. Again, 3km resolution and does not take into account the rooftop area. 
 
 
 ## Challenges/Questions
@@ -81,5 +85,6 @@
 ## Next Steps
 - [ ] estimate mixed day contribution according to high-resolution images 
 - [ ] research similar studies to this project: summarize papers in overleaf table/document
+- [ ] instead of measuring CAF myself, use values from other studies? 
 
 # Meeting Notes 

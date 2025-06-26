@@ -81,14 +81,13 @@
 - another study used empirically estimated CAF parameters (with randomness) for each okta and a Markov model with okta probability transitions matrix to simulate solar irradiance solely based on cloud cover - location independent, with no seasonal effects and no satellite imagery 
 - difference to other models that estimate surface solar irradiance based on cloud cover: there are data of albedo, cloud height aso from the same instrument (with Sentinel-2 I only have binary cloud information, but much higher resolution than geostationary satellites). 
 - One study in Greece does the same with cloud properties from EUMETSAT, they don't take cloud shadow into account but instead calculate CAF values for each pixel and estimate the surface solar irradiance and the PV potential from these data. On a smaller scale and using rooftop data, the higher resolution will be important, as well as shade from neighboring mountains. 
-- Novelty of this project: smaller scale (25x25 km region with 10m resolution), combination with rooftop PV estimation (OSM data), clustering of neighboring regions to identify solar irradiance profiles 
+- Novelty of this project: smaller scale (25x25 km region with 10m resolution) vs. country-wide, combination with rooftop PV estimation (OSM data) vs. solar irradiance/power on a broad scale only, clustering of neighboring regions to identify solar irradiance profiles - this study is tailored to Bergen's unique topography for district-level planning
 - Sentinel-2 data: opaque and cirrus clouds 60m resolution, Modis data: albedo, monthly optical thickness, ... --> Create lookup-table of CAF values using libRadtran -> calculate the shadowy pixels using SZA, cloud height, cloud type. Get monthly/annual estimates of solar irradiance. Compare estimated values with measured Florida and Flesland values. If there is a good fit, model solar energy from the solar irradiance for the past 9 years. Derive annual, monthly aso. Cluster the solar irradiance/solar energy map for neighborhoods with different seasonal patterns. 
 - 
 
-
 ## Challenges/Questions
 - how to model solar surface irradiance exactly: Other models use geostationary satellites (lower resolution, but more information on albedo, cloud optical thickness etc). I could combine my measurements with other satellites, but there will be different revisit intervals so I will not have the exact same values as for the cloud mask. I can get some cloud properties from other satellites and generate a CAF lookup table using libRadtran. Then, I can estimate the surface solar irradiance using these CAF values. 
-- Should I map the GHI to the surface pixel exactly or calculate exact position of shadow? Does it make a big difference since all images are taken around noontime? However, I assume that clouds stay in place the whole day and the solar angle varies. 
+- Mapping the cloudy pixels to surface shadowy pixels seems irrelevant because I ignore cloud motion. I assume that clouds stay in place the whole day anyways. This is a physically non-sensical assumption, so calculating shadows does not seem to make sense. Also, observation times are 13-15 local time, so the sun is relatively high in the sky anyways?
 
 
 ## Next Steps

@@ -96,9 +96,26 @@
 
 ## Next Steps
 - [ ] research similar studies to this project: summarize papers in overleaf table/document
-- [ ] create LUT for CAF values OR estimate myself using ground measurements
-- [ ] perhaps combine Sentinel-2 with landsat images 
+- [ ] create LUT for CAF values 
+- [ ] combine Sentinel-2 with landsat images 
+- [ ] how to do uncertainty evaluation
 - [ ] get input parameters to libRadtran model from Sentinel-5P collection
+- [ ] research: impact of temperature on PV output
+- [ ] research: model-output correction, statistical downscaling papers from Igor
+- [ ] research: cloud function f in Tromso paper
+- [ ] research: paper from Lera for sequential training, statistical modeling
+- [ ] incorporate DEM into model: how to model shading? 
 
 
 # Meeting Notes 
+- use Landsat in addition, resolution is not a problem
+- don't optimize tilt angles, this is more of an engineering problem
+- include shade from DEM in the model 
+- uncertainty evaluation: statistical analysis, look at thesis from Lera: sequential training, use part of data and test if it is statistically different from the previous series of data
+- effect of temperature on PV generation
+- downscaling instead of forecasting -> problem in weather forecasting that resolution is not fine enough
+- downscale based on statistical properties: take low-resolution image from geostationary satellite and downscale to cloud image in high-resolution based on the data that I have from Sentinel and Landsat
+- assume equal probabilities for different times of day: set pixel values depending on seasonal values and sky type conditions
+- the target model takes as input the picture including the clouds and gives as output the solar energy map
+- make it compatible to the Tromso paper cloud function f
+- find papers that perform statistical downscaling to understand the relevance and methods, "model-output-correction"

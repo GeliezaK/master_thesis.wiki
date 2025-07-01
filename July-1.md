@@ -95,8 +95,10 @@
 
 
 ## Next Steps
-- [ ] estimate mixed day contribution according to high-resolution images 
 - [ ] research similar studies to this project: summarize papers in overleaf table/document
-- [ ] instead of measuring CAF myself, use values from other studies? 
+- [ ] create LUT for CAF values OR estimate myself using ground measurements
+- [ ] perhaps combine Sentinel-2 with landsat images 
+- [ ] get input parameters to libRadtran model from Sentinel-5P collection
+
 
 # Meeting Notes 

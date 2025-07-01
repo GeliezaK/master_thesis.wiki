@@ -76,15 +76,11 @@
 
 -----
 ### Similar studies 
-- One study in Greece used geostationary satellite data to model surface solar irradiance based on cloudiness and other atmospheric parameters. They performed k-means clustering to find optimal number and location of measuring stations for solar irradiance observation/forecasting. They didn't use it to calculate the potential of solar energy however and resolution is much worse than in my study (0.05° ~ 5x5 km). 
-- One study used satellite data (geostationary GEOS) to estimate solar irradiance at surface level and compared satellite estimates with ground measurements and found good agreement. Again, 3km resolution and does not take into account the rooftop area. 
-- another study used empirically estimated CAF parameters (with randomness) for each okta and a Markov model with okta probability transitions matrix to simulate solar irradiance solely based on cloud cover - location independent, with no seasonal effects and no satellite imagery 
-- difference to other models that estimate surface solar irradiance based on cloud cover: there are data of albedo, cloud height aso from the same instrument (with Sentinel-2 I only have binary cloud information, but much higher resolution than geostationary satellites). 
-- One study in Greece does the same with cloud properties from EUMETSAT, they don't take cloud shadow into account but instead calculate CAF values for each pixel and estimate the surface solar irradiance and the PV potential from these data. On a smaller scale and using rooftop data, the higher resolution will be important, as well as shade from neighboring mountains. 
-- one study in China converted Modis cloud data to sunshine duration to estimate high-resolution (1km) solar energy potential, with 10 day cloud product
+- One study in Greece used geostationary satellite data to model surface solar irradiance based on cloudiness and other atmospheric parameters. They performed k-means clustering to find optimal number and location of measuring stations for solar irradiance observation/forecasting. They didn't use it to calculate the potential of solar energy however and resolution is much worse than in my study (0.05° ~ 5x5 km). (Zagouras et al 2013)
+- One study used satellite data (geostationary GEOS) to estimate solar irradiance at surface level and compared satellite estimates with ground measurements and found good agreement. Again, 3km resolution and does not take into account the rooftop area. (Nikitidou et al 2015)
+- another study used empirically estimated CAF parameters (with randomness) for each okta and a Markov model with okta probability transitions matrix to simulate solar irradiance solely based on cloud cover - location independent, with no seasonal effects and no satellite imagery (Ehnberg and Bollen 2005)
+- one study in China converted Modis cloud data to sunshine duration to estimate high-resolution (1km) solar energy potential, with 10 day cloud product (Zhang et al 2022)
 - Novelty of this project: smaller scale (25x25 km region with 10m resolution) vs. country-wide, combination with rooftop PV estimation (OSM data) vs. solar irradiance/power on a broad scale only, clustering of neighboring regions to identify solar irradiance profiles 
-- Sentinel-2 data: opaque and cirrus clouds 60m resolution, Modis data: albedo, monthly optical thickness, ... --> Create lookup-table of CAF values using libRadtran -> calculate the shadowy pixels using SZA, cloud height, cloud type. Get monthly/annual estimates of solar irradiance. Compare estimated values with measured Florida and Flesland values. If there is a good fit, model solar energy from the solar irradiance for the past 9 years. Derive annual, monthly aso. Cluster the solar irradiance/solar energy map for neighborhoods with different seasonal patterns. 
-- 
 
 ### New project workflow 
 ![new_project_workflow](https://github.com/user-attachments/assets/e48c8d27-725e-4e51-8442-e61712b984b7)

@@ -100,7 +100,7 @@
 - [ ] combine Sentinel-2 with landsat images 
 - [ ] how to do uncertainty evaluation
 - [ ] get input parameters to libRadtran model from Sentinel-5P collection
-- [ ] research: impact of temperature on PV output
+- [x] research: impact of temperature on PV output
 - [ ] research: model-output correction, statistical downscaling papers from Igor
 - [ ] research: cloud function f in Tromso paper
 - [ ] research: paper from Lera for sequential training, statistical modeling

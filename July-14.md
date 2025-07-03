@@ -18,9 +18,9 @@
 
 | Model | Description | Pros | Cons |
 |-------|------------|------|-------|
-| SMARTS (Simple Model of the Atmospheric Radiative Transfer of Sunshine)| ?| | |
+| SMARTS (Simple Model of the Atmospheric Radiative Transfer of Sunshine)| | simple, fast| no cloud handling, large error at high SZA and high AOD |
 | MODTRAN| | | - not open source, licensed | 
-|6S (Second Simulation of a Satellite Signal in the Solar Spectrum)| | | |
+|6S (Second Simulation of a Satellite Signal in the Solar Spectrum)| | | not optimized for GHI modelling |
 | MCARaTS / MYSTIC| Monte-Carlo solver, includes cloud 3D data and surface 3D data|+ accurate, high-res 3D modelling | - unrealistically long runtimes with 6 million pixels| 
 | DISORT | | + was used in other studies similar to this, efficient to create lookup table | |
 

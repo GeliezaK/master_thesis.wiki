@@ -13,7 +13,20 @@
 
 - other ideas to reduce number of entries in LUT: monthly values for AOD, surface albedo, water vapor, combine COT, cloud height and cloud phase in one "cloud attenuation type" variable
 
+#### Cloudy Sky models
 
+
+| Model | Description | Pros | Cons |
+|-------|------------|------|-------|
+| SMARTS (Simple Model of the Atmospheric Radiative Transfer of Sunshine)| | | |
+| MODTRAN| | | - not open source, licensed | 
+|6S (Second Simulation of a Satellite Signal in the Solar Spectrum)| | | |
+| MCARaTS / MYSTIC| Monte-Carlo solver, includes cloud 3D data and surface 3D data|+ accurate, high-res 3D modelling | - unrealistically long runtimes with 6 million pixels| 
+| DISORT | | + was used in other studies similar to this, efficient to create lookup table | |
+
+
+#### Surface solar irradiance modelling
+- Workflow on hilly terrain: apply topographic correction afterwards
 
 ## Challenges/Questions
 

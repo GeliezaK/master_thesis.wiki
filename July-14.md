@@ -18,7 +18,7 @@
 
 | Model | Description | Pros | Cons |
 |-------|------------|------|-------|
-| SMARTS (Simple Model of the Atmospheric Radiative Transfer of Sunshine)| | | |
+| SMARTS (Simple Model of the Atmospheric Radiative Transfer of Sunshine)| ?| | |
 | MODTRAN| | | - not open source, licensed | 
 |6S (Second Simulation of a Satellite Signal in the Solar Spectrum)| | | |
 | MCARaTS / MYSTIC| Monte-Carlo solver, includes cloud 3D data and surface 3D data|+ accurate, high-res 3D modelling | - unrealistically long runtimes with 6 million pixels| 
@@ -26,7 +26,7 @@
 
 
 #### Surface solar irradiance modelling
-- Workflow on hilly terrain: apply topographic correction afterwards
+- Workflow on hilly terrain: apply topographic correction afterwards?
 
 ## Challenges/Questions
 

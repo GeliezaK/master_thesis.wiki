@@ -27,12 +27,12 @@
 
 #### Surface solar irradiance modelling
 - Workflow on hilly terrain: apply topographic correction afterwards
-- 1. get diffuse and direct components of solar irradiance, add to LUT
-- 2. calculate CAF_diffuse and CAF_direct (and CAF_total), add to LUT
-- 3. Now model direct_cloudy = direct_clear * CAF_direct and diffuse_cloudy = diffuse_clear * CAF_diffuse 
-- 4. For each pixel, determine if it is shaded usind DEM. If so, set direct = 0 
-- 5. Else, direct = direct * cos(theta_i)
-- 6. diffuse = diffuse # assumed isotropic
+1.  get diffuse and direct components of solar irradiance, add to LUT
+1.  calculate CAF_diffuse and CAF_direct (and CAF_total), add to LUT
+1.  Now model direct_cloudy = direct_clear * CAF_direct and diffuse_cloudy = diffuse_clear * CAF_diffuse 
+1.  For each pixel, determine if it is shaded usind DEM. If so, set direct = 0 
+1.  Else, direct = direct * cos(theta_i)
+1.  diffuse = diffuse # assumed isotropic
 
 
 ## Challenges/Questions

@@ -34,9 +34,19 @@
 1.  Else, direct = direct * cos(theta_i)
 1.  diffuse = diffuse # assumed isotropic
 
+#### Target model 
+- Inputs: DEM, satellite images with cloud mask, satellite images with cloud properties (or monthly averages) 
+- Output: solar energy map
+- Dependencies: libRadtran, python
 
 ## Challenges/Questions
 
 ## Next Steps
+- [ ] get diffuse and direct irradiance and CAF using sample values in libRadtran
+- [ ] what are meaningful values for this LUT? Look at previous studies, get satellite data from Sentinel-5P
+- [ ] generate LUT 
+- [ ] calculate CAFs for ground measurements and validate against satellite-based CAFs (correlation)
+- [ ] get DEM : which resolution? 
+- [ ] combine DEM and LUT to get surface solar irradiance
 
 # Meeting Notes

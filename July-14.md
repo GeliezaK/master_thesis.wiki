@@ -42,7 +42,7 @@
 ## Challenges/Questions
 
 ## Next Steps
-- [ ] correctly install uvspec, get minimum working example to work. Read [this page](https://www.libradtran.org/doku.php?id=basic_usage), then perform installation again, check for correct GNU make and Fortran compiler installation.
+- [ ] correctly install uvspec, get minimum working example to work. Read [this page](https://www.libradtran.org/doku.php?id=basic_usage), then perform installation again, check for correct GNU make and Fortran compiler installation. Check README and INSTALL files for more information
 - [ ] get diffuse and direct irradiance and CAF using sample values in libRadtran
 - [ ] what are meaningful values for this LUT? Look at previous studies, get satellite data from Sentinel-5P
 - [ ] generate LUT 

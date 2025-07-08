@@ -43,9 +43,10 @@
 
 ## Next Steps
 - [x] correctly install uvspec, get minimum working example to work. Read [this page](https://www.libradtran.org/doku.php?id=basic_usage), then perform installation again, check for correct GNU make and Fortran compiler installation. Check README and INSTALL files for more information
-- [ ] get diffuse and direct irradiance and CAF using sample values in libRadtran
+- [ ] get good parameters for clear sky model: SZA from satellite data, albedo values, altidues from DEM 
+- [ ] get diffuse, direct and global irradiance for cloudy skies using sample values
 - [ ] what are meaningful values for this LUT? Look at previous studies, get satellite data from Sentinel-5P
-- [ ] generate LUT 
+- [ ] generate cloudy LUT 
 - [ ] calculate CAFs for ground measurements and validate against satellite-based CAFs (correlation)
 - [ ] get DEM : which resolution? 
 - [ ] combine DEM and LUT to get surface solar irradiance

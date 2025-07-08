@@ -43,9 +43,8 @@
 
 ## Next Steps
 - [x] correctly install uvspec, get minimum working example to work. Read [this page](https://www.libradtran.org/doku.php?id=basic_usage), then perform installation again, check for correct GNU make and Fortran compiler installation. Check README and INSTALL files for more information
-- [ ] get good parameters for clear sky model: SZA from satellite data, albedo values, altidues from DEM 
-- [ ] get diffuse, direct and global irradiance for cloudy skies using sample values
-- [ ] what are meaningful values for this LUT? Look at previous studies, get satellite data from Sentinel-5P
+- [ ] create simple working example with cloud files for different cloud heights, use one layer and take standard values for effective radius (different types for cirrus and opaque) and for LWC (liquid water content). Then re-scale these values using the wc_modify parameter set tau to the satellite-obtained value for cloud optical depth.
+- [ ] get good parameters for clear sky model: SZA from satellite data, albedo values, altidues from DEM, COD, standard values for water/ice cloud LWC and effective radius, cloud height and thickness for opaque and cirrus clouds
 - [ ] generate cloudy LUT 
 - [ ] calculate CAFs for ground measurements and validate against satellite-based CAFs (correlation)
 - [ ] get DEM : which resolution? 

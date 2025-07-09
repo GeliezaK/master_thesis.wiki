@@ -43,9 +43,10 @@
 
 ## Next Steps
 - [x] correctly install uvspec, get minimum working example to work. Read [this page](https://www.libradtran.org/doku.php?id=basic_usage), then perform installation again, check for correct GNU make and Fortran compiler installation. Check README and INSTALL files for more information
-- [ ] create simple working example with cloud files for different cloud heights, use one layer and take standard values for effective radius (different types for cirrus and opaque) and for LWC (liquid water content). Then re-scale these values using the wc_modify parameter set tau to the satellite-obtained value for cloud optical depth.
-- [ ] get good parameters for clear sky model: SZA from satellite data, albedo values, altidues from DEM, COD, standard values for water/ice cloud LWC and effective radius, cloud height and thickness for opaque and cirrus clouds
-- [ ] generate cloudy LUT 
+- [x] create simple working example with cloud files for different cloud heights, use one layer and take standard values for effective radius (different types for cirrus and opaque) and for LWC (liquid water content). Then re-scale these values using the wc_modify parameter set tau to the satellite-obtained value for cloud optical depth.
+- [ ] get good parameters for clear sky model: histogramm of albedo values, altidues from DEM, COD, cloud height and thickness for opaque and cirrus clouds, perhaps cloud clustering (cod, cloud height and thickness, generate 8 classes and take class center as value instead of 3*3*7=63 values with lots of parameter-combinations which don't make sense)
+- [ ] get citation for standard values for water/ice cloud LWC (libRadtran examples, references) and effective radius, 
+- [ ] generate cloudy LUT (~14 h runtime)
 - [ ] calculate CAFs for ground measurements and validate against satellite-based CAFs (correlation)
 - [ ] get DEM : which resolution? 
 - [ ] combine DEM and LUT to get surface solar irradiance

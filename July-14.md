@@ -49,6 +49,10 @@
 | 2       | 3820.32               | 995.51               | 177.49         | 647            | High, very thick (deep cumulonimbus) |
 | 3       | 5103.59               | 998.11               | 25.60          | 2614           | Very high clouds, moderate thickness |
 
+- cluster visualization k=4
+<img width="1000" height="800" alt="s5p_cloud_properties_visualize_clusters_k=4_3D" src="https://github.com/user-attachments/assets/5f5efadf-5363-4a77-a38a-4b8d19249b7e" />
+
+
 
 
 #### Target model 

@@ -34,6 +34,10 @@
 1.  Else, direct = direct * cos(theta_i)
 1.  diffuse = diffuse # assumed isotropic
 
+#### Cloud properties in Bergen 
+![s5p_cloud_properties_descriptive_stats](https://github.com/user-attachments/assets/e713917e-4ead-4ef3-badd-fe4fb1dc8900)
+
+
 #### Target model 
 - Inputs: DEM, satellite images with cloud mask, satellite images with cloud properties (or monthly averages) 
 - Output: solar energy map

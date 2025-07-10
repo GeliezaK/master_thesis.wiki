@@ -37,6 +37,19 @@
 #### Cloud properties in Bergen 
 ![s5p_cloud_properties_descriptive_stats](https://github.com/user-attachments/assets/e713917e-4ead-4ef3-badd-fe4fb1dc8900)
 
+- clustering cloud properties for LUT cloud profile generation: 
+![s5p_cloud_properties_evaluate_num_clusters](https://github.com/user-attachments/assets/8ab103be-6474-4be9-aa1f-7840f24aed87)
+
+- cluster description for k = 4
+
+| Cluster | Cloud Base Height (m) | Vertical Extent (m) | Optical Depth | Size (points) | Description                          |
+|---------|------------------------|----------------------|----------------|----------------|--------------------------------------|
+| 0       | 1331.60               | 982.40               | 19.90          | 6195           | Mid-level, moderately thick clouds   |
+| 1       | 256.26                | 426.99               | 12.41          | 544            | Low clouds, optically thin           |
+| 2       | 3820.32               | 995.51               | 177.49         | 647            | High, very thick (deep cumulonimbus) |
+| 3       | 5103.59               | 998.11               | 25.60          | 2614           | Very high clouds, moderate thickness |
+
+
 
 #### Target model 
 - Inputs: DEM, satellite images with cloud mask, satellite images with cloud properties (or monthly averages) 

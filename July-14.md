@@ -57,13 +57,13 @@
 
 | Cluster | Cloud Base Height (m) | Vertical Extent (m) | Optical Depth | Size (points) | Description                                 |
 |---------|------------------------|----------------------|----------------|----------------|---------------------------------------------|
-| 0       | 926.75                | 988.13               | 13.74          | 3769           | Mid-level, thin to moderately thick clouds  |
-| 1       | 264.27                | 124.50               | 7.80           | 193            | Very low, shallow and optically thin clouds |
-| 2       | 7838.80               | 998.32               | 20.14          | 427            | Very high clouds, moderate thickness        |
-| 3       | 4018.34               | 997.20               | 221.20         | 343            | High, extremely optically thick clouds      |
+| 0       | 926.75                | 988.13               | 13.74          | 3769           | Very Low, thick clouds, low-moderate optical depth  (average clouds) |
+| 1       | 264.27                | 124.50               | 7.80           | 193            | Low, very shallow and optically thin clouds |
+| 2       | 7838.80               | 998.32               | 20.14          | 427            | Very high clouds, moderate thickness (cirrus?)       |
+| 3       | 4018.34               | 997.20               | 221.20         | 343            | High, extremely optically thick clouds  (deep nimbocumulus)   |
 | 4       | 2791.31               | 998.28               | 16.68          | 2018           | Mid-high clouds, moderate thickness         |
-| 5       | 1477.60               | 992.31               | 70.04          | 827            | Mid-level clouds, very thick (stratiform)   |
-| 6       | 299.23                | 666.21               | 13.95          | 599            | Low clouds, thick base layer                |
+| 5       | 1477.60               | 992.31               | 70.04          | 827            | Low to mid-level clouds, thick   |
+| 6       | 299.23                | 666.21               | 13.95          | 599            | Low clouds, medium thickness, low optical depth               |
 | 7       | 4775.09               | 999.53               | 102.61         | 481            | High clouds, very optically thick           |
 | 8       | 4930.43               | 997.65               | 18.53          | 1343           | High clouds, moderate optical depth         |
 

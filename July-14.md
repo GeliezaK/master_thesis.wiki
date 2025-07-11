@@ -71,6 +71,8 @@
 
 <img width="1000" height="800" alt="s5p_cloud_properties_visualize_clusters_k=9_3D" src="https://github.com/user-attachments/assets/4419d616-fc67-4838-a0e9-e61a2882a65d" />
 
+- do not use clustering but use cloud properties instead because classes are too coarse 
+- 
 
 #### Target model 
 - Inputs: DEM, satellite images with cloud mask, satellite images with cloud properties (or monthly averages) 

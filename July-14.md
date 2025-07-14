@@ -118,11 +118,9 @@
 - [x] is day of year necessary as input to libradtran? If so, provide 15th of each month
 - [ ] from Modis get monthly averaged AOD at 550nm and monthly averaged Angström coefficients, input this to the model (82*6 ~ 500h ~ 20 Tage Laufzeit)
 - [ ] reduce number of iterations further: Get the solar zenith angle range per month, maybe set only one constant albedo value = 0.2
-- [ ] from Sentinel-2 get number of cirrus clouds. If the number of cirrus clouds is negligible in comparison with water clouds, only model water clouds in uvspec. Otherwise pair this with SEntinel-5P data and see how to determine cirrus/opaque clouds from the features cloud_base_height, cloud_vertical_extent, cloud_optical_thickness. 
-- [ ] get citation for standard values for water/ice cloud LWC (libRadtran examples, references) and effective radius, 
 - [ ] generate cloudy LUT (~14 h runtime)
 - [ ] calculate CAFs for ground measurements and validate against satellite-based CAFs (correlation)
-- [ ] get DEM : which resolution? 
+- [ ] get DEM from Hoydedata: DSM/DTM, which resolution? 
 - [ ] combine DEM and LUT to get surface solar irradiance
 
 # Meeting Notes

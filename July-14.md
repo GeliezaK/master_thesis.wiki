@@ -126,3 +126,8 @@
 - [ ] combine DEM and LUT to get surface solar irradiance
 
 # Meeting Notes
+- wavelength influences optical depth variability more if the droplets are small and low level clouds, e.g. fog. Usually, droplet size is much larger than wavelength so it matters less. It's okay to take 760nm measured cloud optical depth for 550nm input parameter. 
+- Book by Ronald Stull: [Practical Meteorology: An Algebra-based Survey of Atmospheric Science](https://www.eoas.ubc.ca/books/Practical_Meteorology/). Read chapter on clouds and refer to it for effective droplet size radius aso. 
+- Get results first, then think about modelling. 
+- Ehnberg and Bollen (2005) Interesting and well-recognized approach about how the largest impact on surface solar irradiance is from cloud cover (in oktas). Devise Markov model to simulate cloud patterns. I could use this approach to downscale from daily images to diurnal cloud patterns. E.g. derive transitions matrix for Markov model from weather stations in Bergen to reconstruct diurnal cycle. This will also have implications for practitioners as many high-resolution models struggle with the temporal availability of the data: how to go from one picture per day to full simulation of diurnal cycle?
+- From [kartverket](https://hoydedata.no/LaserInnsyn2/) get Hoydedata DSM/DTM models. Download coarse resolution first, then finer resolution. 

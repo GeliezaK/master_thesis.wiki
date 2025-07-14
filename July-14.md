@@ -113,8 +113,8 @@
 - [x] correctly install uvspec, get minimum working example to work. Read [this page](https://www.libradtran.org/doku.php?id=basic_usage), then perform installation again, check for correct GNU make and Fortran compiler installation. Check README and INSTALL files for more information
 - [x] create simple working example with cloud files for different cloud heights, use one layer and take standard values for effective radius (different types for cirrus and opaque) and for LWC (liquid water content). Then re-scale these values using the wc_modify parameter set tau to the satellite-obtained value for cloud optical depth.
 - [x] get good parameters for clear sky model: histogramm of albedo values, altidues from DEM, COD, cloud height and thickness for opaque and cirrus clouds, perhaps cloud clustering (cod, cloud height and thickness, generate x classes and take class center as value instead of 3*3*7=63 values with lots of parameter-combinations which don't make sense)
-- [ ] get from literature average values for LWC and effective radius of droplet size for water clouds
-- [ ] get atmospheric profile
+- [x] get from literature average values for LWC and effective radius of droplet size for water clouds
+- [x] get atmospheric profile
 - [x] is day of year necessary as input to libradtran? If so, provide 15th of each month
 - [ ] from Modis get monthly averaged AOD at 550nm and monthly averaged Angström coefficients, input this to the model (82*6 ~ 500h ~ 20 Tage Laufzeit)
 - [ ] reduce number of iterations further: Get the solar zenith angle range per month, maybe set only one constant albedo value = 0.2

@@ -74,6 +74,32 @@
 - do not use clustering but use cloud properties instead because classes are too coarse 
 - 
 
+#### Input parameters to LUT
+
+| Input parameter |  Values | Calculation| Data source| 
+|------------|--------|-------------------|----------|
+| Solar zenith angle (SZA) | [35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85]  | yearly daily min SZA - max SZA, linearly spaced with intervals of 5 degrees | SZA for latitudes of ~60 : https://en.wikipedia.org/wiki/Solar_zenith_angle  |
+| | | | |
+
+# Solar Radiative Transfer Input Parameters
+
+| Input parameter              | Values                                                                 | Calculation/Description                                                                                 | Data source                                                                                             |
+|-----------------------------|------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------|
+| **Solar zenith angle (SZA)** | [35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85]                            | Yearly daily min to max SZA in Bergen, linearly spaced in 5° steps                                       | https://en.wikipedia.org/wiki/Solar_zenith_angle                                                         |
+| **Surface albedo**           | [0.081, 0.129, 0.174, 0.224, 0.354]                                     | Percentiles 5, 25, 50, 75, 95 from S5P albedo data                                                       | Sentinel-5P empirical values                                                                             |
+| **Altitude (km)**            | [0.08, 0.226, 0.521]                                                    | 50%, 75%, 95% percentiles from DEM at 30m resolution in Bergen                                           | Copernicus DEM                                                                                           |
+| **Effective droplet radius** | WC: 10 μm<br>IC: 50 μm                                                 | Water clouds from libRadtran example; ice clouds from Hong & Liu (2015): typical effective radius for ice cluods in Bergen latitude                               | libRadtran, Hong & Liu (2015)                                                                            |
+| **Liquid/Ice water content** | LWC: 0.1 g/m³<br>IWC: 0.015 g/m³                                       | LWC from libRadtran; IWC from Hong & Liu (2015) and libRadtran                                           | libRadtran, Hong & Liu (2015)                                                                            |
+| **Cloud optical depth (COD) at 760 nm** | [1.0, 3.41, 5.50, 7.68, 10.18, 13.67, 19.34, 27.79, 42.03, 73.23, 125.42, 250.0] | Percentiles 1, 10, 20, 30, 40, 50, 60, 70, 80, 90, 95, 99 from Sentinel-5P                                                                         | Sentinel-5P COD statistics                                                                               |
+| **Cloud base height (km)**   | [0.167, 0.285, 0.571, 0.915, 1.286, 1.753, 2.370, 3.171, 4.165, 5.451, 6.543, 8.498] | Percentiles 5, 10, 20, 30, 40, 50, 60, 70, 80, 90, 95, 99 from Sentinel-5P                                                                         | Sentinel-5P cloud base height                                                                            |
+| **Cloud thickness (km)**     | 1.0                                                                    | Fixed for majority of clouds based on S5P                                                                 | Sentinel-5P                                                                                              |
+| **Atmospheric profiles**     | ['subarctic_winter', 'subarctic_summer']                               | Use subarctic_summer for Apr–Sep, subarctic_winter otherwise, suggested for latitudes of around 60, summer profile measured on 15th July, winter profile measured on 15th Jan in latitude 60                                            | libRadtran standard atmospheres                                                                          |
+| **Cloud phase**              | ['ice', 'water']                                                       | Used to set effective radius and IWC/LWC                                                                 | libRadtran input                                                                                         |
+| **COD scaling factor**       | 1.0                                                                    | Tau is nearly wavelength-independent (~2% variation); use tau₇₆₀ ≈ tau₅₅₀                                | Serrano et al. (2015)                                                                                    |
+| **Aerosol optical depth (AOD)** | *TODO*                                                                 | Monthly average AOD + Ångström exponent from MODIS                                                        | Nikitidou et al. (2015), MODIS                                                                         |
+
+
+
 #### Target model 
 - Inputs: DEM, satellite images with cloud mask, satellite images with cloud properties (or monthly averages) 
 - Output: solar energy map

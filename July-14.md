@@ -109,8 +109,8 @@
 
 ### AOD from MODIS 550nm 
 - monthly averaged Aerosol optical depth values from modis (2016-2024 in Bergen)
+<img width="1000" height="500" alt="aod_550nm_monthly" src="https://github.com/user-attachments/assets/e2863a38-63f3-48bd-9b9c-c841b8164c85" />
 
-<img width="1000" height="500" alt="aod_550nm_monthly" src="https://github.com/user-attachments/assets/1194d312-e285-4c94-b608-38edad48bef6" />
 
 - quite high variability within months. Select mean value as representative.
 

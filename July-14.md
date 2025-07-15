@@ -13,7 +13,7 @@
 
 - other ideas to reduce number of entries in LUT: monthly values for AOD, surface albedo, water vapor, combine COT, cloud height and cloud phase in one "cloud attenuation type" variable
 
-#### Cloudy Sky models
+### Cloudy Sky models
 
 
 | Model | Description | Pros | Cons |
@@ -25,7 +25,7 @@
 | DISORT | | + was used in other studies similar to this, efficient to create lookup table | |
 
 
-#### Surface solar irradiance modelling
+### Surface solar irradiance modelling
 - Workflow on hilly terrain: apply topographic correction afterwards
 1.  get diffuse and direct components of solar irradiance, add to LUT
 1.  calculate CAF_diffuse and CAF_direct (and CAF_total), add to LUT
@@ -34,7 +34,7 @@
 1.  Else, direct = direct * cos(theta_i)
 1.  diffuse = diffuse # assumed isotropic
 
-#### Cloud properties in Bergen 
+### Cloud properties in Bergen 
 ![s5p_cloud_properties_descriptive_stats](https://github.com/user-attachments/assets/e713917e-4ead-4ef3-badd-fe4fb1dc8900)
 
 - clustering cloud properties for LUT cloud profile generation: 
@@ -74,14 +74,8 @@
 - do not use clustering but use cloud properties instead because classes are too coarse 
 - 
 
-#### Input parameters to LUT
 
-| Input parameter |  Values | Calculation| Data source| 
-|------------|--------|-------------------|----------|
-| Solar zenith angle (SZA) | [35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85]  | yearly daily min SZA - max SZA, linearly spaced with intervals of 5 degrees | SZA for latitudes of ~60 : https://en.wikipedia.org/wiki/Solar_zenith_angle  |
-| | | | |
-
-# Solar Radiative Transfer Input Parameters
+### Solar Radiative Transfer Input Parameters
 
 | Input parameter              | Values                                                                 | Calculation/Description                                                                                 | Data source                                                                                             |
 |-----------------------------|------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------|
@@ -101,19 +95,19 @@
 | **Aerosol optical depth (AOD)** | *TODO*                                                                 | Monthly average AOD + Ångström exponent from MODIS                                                        | Nikitidou et al. (2015), MODIS                                                                         |
 
 
-#### Effect of albedo on GHI 
+### Effect of albedo on GHI 
 <img width="1200" height="600" alt="GHI_diff_vs_hour_albedo" src="https://github.com/user-attachments/assets/d50844a6-8fab-48e6-9e0e-aaada16bb793" />
 
 - albedo has effects of +- 75 W/m² on GHI, the effect is more pronounced on cloudy days
 
-#### Effect of altitude on GHI 
+### Effect of altitude on GHI 
 <img width="1200" height="600" alt="GHI_diff_vs_hour_altitude" src="https://github.com/user-attachments/assets/b4b251ee-e313-4daa-9543-9021ff1d5d52" />
 
 - altitude has effect +- 12, effect is more pronounced on clear days 
 
 --> since there are more cloudy days than clear days and the magnitude of the effect is larger, remove variability for altitude and just model for altitude = 0.08 (median)
 
-#### Target model 
+### Target model 
 - Inputs: DEM, satellite images with cloud mask, satellite images with cloud properties (or monthly averages) 
 - Output: solar energy map
 - Dependencies: libRadtran, python

@@ -107,6 +107,20 @@
 
 --> since there are more cloudy days than clear days and the magnitude of the effect is larger, remove variability for altitude and just model for altitude = 0.08 (median)
 
+### Effect of AOD on GHI 
+These plots were generated for doy = 105
+
+
+|DOY = 105 | DOY = 166| 
+|-------|-----------|
+|<img width="500" height="300" alt="GHI_vs_AOD" src="https://github.com/user-attachments/assets/e833d84d-7137-4c50-b94f-1fd6f8428aa2" /> | <img width="500" height="300" alt="GHI_vs_AOD_doy166" src="https://github.com/user-attachments/assets/6e71deca-120c-4e2f-a22f-1ba573beb9c5" />|
+|<img width="500" height="300" alt="GHI_vs_AOD_diff" src="https://github.com/user-attachments/assets/9b7d6020-b231-4ff2-b0d7-9d8bb3630abe" /> | <img width="500" height="300" alt="GHI_vs_AOD_diff_doy166" src="https://github.com/user-attachments/assets/e516177a-4c28-4e6f-a919-fb49c0496536" />
+|
+
+
+
+- differences have magnitude of up to -15 W/m² when including custom Aerosol profiles instead of no aerosol profiles. The default aerosol profile overestimates the attenuation through aerosols.  
+
 ### Target model 
 - Inputs: DEM, satellite images with cloud mask, satellite images with cloud properties (or monthly averages) 
 - Output: solar energy map

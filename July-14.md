@@ -83,7 +83,7 @@
 | **Day of year** | [15, 46, 74, 105, 135, 166, 196, 227, 258, 288, 319, 349] | 15th of each month of the year | | 
 |**Latitude/Longitude** |  N 60.39, E 5.33 | Latitude and longitude of Bergen city center, also used in GEE code | |
 | **Surface albedo**           | [0.081, 0.129, 0.174, 0.224, 0.354]                                     | Percentiles 5, 25, 50, 75, 95 from S5P albedo data                                                       | Sentinel-5P empirical values                                                                             |
-| **Altitude (km)**            | [0.08, 0.226, 0.521]                                                    | 50%, 75%, 95% percentiles from DEM at 30m resolution in Bergen                                           | Copernicus DEM                                                                                           |
+| **Altitude (km)**            | 0.08                                                   | 50%, 75%, 95% percentiles from DEM at 30m resolution in Bergen: [0.08, 0.226, 0.521]. Only compute for 50% percentile because the differences in data are not that big and runtime improvements are large                                | Copernicus DEM                                                                                           |
 | **Effective droplet radius** | WC: 10 μm<br>IC: 50 μm                                                 | Water clouds from libRadtran example and from Han (1994); ice clouds from Hong & Liu (2015): typical effective radius for ice cluods in Bergen latitude                               | libRadtran, Han (1994), Hong & Liu (2015)                                                                            |
 | **Liquid/Ice water content** | LWC: 0.1 g/m³<br>IWC: 0.015 g/m³                                       | LWC from libRadtran example and Lee et al. (2010); IWC from Hong & Liu (2015) and libRadtran                                           | libRadtran, Lee et al. (2010), Hong & Liu (2015)                                                                            |
 | **Cloud optical depth (COD) at 760 nm** | [1.0, 3.41, 5.50, 7.68, 10.18, 13.67, 19.34, 27.79, 42.03, 73.23, 125.42, 250.0] | Percentiles 1, 10, 20, 30, 40, 50, 60, 70, 80, 90, 95, 99 from Sentinel-5P                                                                         | Sentinel-5P COD statistics                                                                               |
@@ -142,8 +142,7 @@ These plots were generated for doy = 105
 - [x] get from literature average values for LWC and effective radius of droplet size for water clouds
 - [x] get atmospheric profile
 - [x] is day of year necessary as input to libradtran? If so, provide 15th of each month
-- [ ] from Modis get monthly averaged AOD at 550nm and monthly averaged Angström coefficients, input this to the model (82*6 ~ 500h ~ 20 Tage Laufzeit)
-- [ ] reduce number of iterations further: Get the solar zenith angle range per month, maybe set only one constant albedo value = 0.2
+- [x] from Modis get monthly averaged AOD at 550nm and monthly averaged Angström coefficients, input this to the model (82*6 ~ 500h ~ 20 Tage Laufzeit)
 - [ ] generate cloudy LUT (~14 h runtime)
 - [ ] calculate CAFs for ground measurements and validate against satellite-based CAFs (correlation)
 - [ ] get DEM from Hoydedata: DSM/DTM, which resolution? 

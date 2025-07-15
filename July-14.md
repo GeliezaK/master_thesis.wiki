@@ -107,6 +107,14 @@
 
 --> since there are more cloudy days than clear days and the magnitude of the effect is larger, remove variability for altitude and just model for altitude = 0.08 (median)
 
+### AOD from MODIS 550nm 
+- monthly averaged Aerosol optical depth values from modis (2016-2024 in Bergen)
+
+<img width="1000" height="500" alt="aod_550nm_monthly" src="https://github.com/user-attachments/assets/1194d312-e285-4c94-b608-38edad48bef6" />
+
+- quite high variability within months. Select mean value as representative.
+
+
 ### Effect of AOD on GHI 
 These plots were generated for doy = 105
 

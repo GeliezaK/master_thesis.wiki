@@ -92,7 +92,7 @@
 | **Atmospheric profiles**     | ['midlatitude_winter', 'midlatitude_summer']                               | Use midlatitude_summer for Apr–Sep, midlatitude_winter otherwise, suggested for latitudes of around 45, summer profile measured on 15th July, winter profile measured on 15th Jan in latitude 45 | libRadtran standard atmospheres                                                                          |
 | **Cloud phase**              | ['ice', 'water']                                                       | Used to set effective radius and IWC/LWC                                                                 | libRadtran input                                                                                         |
 | **COD scaling factor**       | 1.0                                                                    | Tau is nearly wavelength-independent (~2% variation); use tau₇₆₀ ≈ tau₅₅₀                                | Serrano et al. (2015)                                                                                    |
-| **Aerosol optical depth (AOD)** | *TODO*                                                                 | Monthly average AOD + Ångström exponent from MODIS                                                        | Nikitidou et al. (2015), MODIS                                                                         |
+| **Aerosol optical depth (AOD)** | {1: 0.077, 2:0.081, 3:0.075, 4:0.087, 5: 0.110, 6:0.103, 7:0.104, 8:0.109, 9: 0.094, 10:0.061, 11:0.067, 12:0.072}                                                                | Monthly average AOD (Angström coefficients not available from Modis for the selected dates and region)                                                       | Nikitidou et al. (2014), MODIS                                                                         |
 
 
 ### Effect of albedo on GHI 
@@ -114,8 +114,7 @@ These plots were generated for doy = 105
 |DOY = 105 | DOY = 166| 
 |-------|-----------|
 |<img width="500" height="300" alt="GHI_vs_AOD" src="https://github.com/user-attachments/assets/e833d84d-7137-4c50-b94f-1fd6f8428aa2" /> | <img width="500" height="300" alt="GHI_vs_AOD_doy166" src="https://github.com/user-attachments/assets/6e71deca-120c-4e2f-a22f-1ba573beb9c5" />|
-|<img width="500" height="300" alt="GHI_vs_AOD_diff" src="https://github.com/user-attachments/assets/9b7d6020-b231-4ff2-b0d7-9d8bb3630abe" /> | <img width="500" height="300" alt="GHI_vs_AOD_diff_doy166" src="https://github.com/user-attachments/assets/e516177a-4c28-4e6f-a919-fb49c0496536" />
-|
+|<img width="500" height="300" alt="GHI_vs_AOD_diff" src="https://github.com/user-attachments/assets/9b7d6020-b231-4ff2-b0d7-9d8bb3630abe" /> | <img width="500" height="300" alt="GHI_vs_AOD_diff_doy166" src="https://github.com/user-attachments/assets/e516177a-4c28-4e6f-a919-fb49c0496536" />|
 
 
 

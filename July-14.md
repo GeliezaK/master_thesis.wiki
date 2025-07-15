@@ -101,6 +101,13 @@
 | **Aerosol optical depth (AOD)** | *TODO*                                                                 | Monthly average AOD + Ångström exponent from MODIS                                                        | Nikitidou et al. (2015), MODIS                                                                         |
 
 
+#### Effect of albedo on GHI 
+<img width="500" height="300" alt="GHI_diff_vs_hour_albedo" src="https://github.com/user-attachments/assets/19257e47-846a-4f50-83f0-d3d179760d74" />
+
+
+#### Effect of altitude on GHI 
+<img width="500" height="300" alt="GHI_diff_vs_hour_altitude" src="https://github.com/user-attachments/assets/05904aba-a459-4235-9d86-bc2e2512e098" />
+
 
 #### Target model 
 - Inputs: DEM, satellite images with cloud mask, satellite images with cloud properties (or monthly averages) 

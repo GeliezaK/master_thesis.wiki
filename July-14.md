@@ -102,12 +102,16 @@
 
 
 #### Effect of albedo on GHI 
-<img width="500" height="300" alt="GHI_diff_vs_hour_albedo" src="https://github.com/user-attachments/assets/19257e47-846a-4f50-83f0-d3d179760d74" />
+<img width="1200" height="600" alt="GHI_diff_vs_hour_albedo" src="https://github.com/user-attachments/assets/d50844a6-8fab-48e6-9e0e-aaada16bb793" />
 
+- albedo has effects of +- 75 W/m² on GHI, the effect is more pronounced on cloudy days
 
 #### Effect of altitude on GHI 
-<img width="500" height="300" alt="GHI_diff_vs_hour_altitude" src="https://github.com/user-attachments/assets/05904aba-a459-4235-9d86-bc2e2512e098" />
+<img width="1200" height="600" alt="GHI_diff_vs_hour_altitude" src="https://github.com/user-attachments/assets/b4b251ee-e313-4daa-9543-9021ff1d5d52" />
 
+- altitude has effect +- 12, effect is more pronounced on clear days 
+
+--> since there are more cloudy days than clear days and the magnitude of the effect is larger, remove variability for altitude and just model for altitude = 0.08 (median)
 
 #### Target model 
 - Inputs: DEM, satellite images with cloud mask, satellite images with cloud properties (or monthly averages) 

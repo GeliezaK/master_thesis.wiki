@@ -22,6 +22,11 @@
 
 
 ## Next Steps
+- [ ] merge Landsat, S5P and S2 and S2 harm images 
+- [ ] upload DSM to GEE as asset 
+- [ ] calculate shaded pixels with GEE
+- [ ] upload LUT to GEE as feature collection OR download regions of pixels to python and perform shadow computation locally
+
 
 
 # Meeting Notes

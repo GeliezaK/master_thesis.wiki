@@ -24,9 +24,9 @@
 ## Next Steps
 - [ ] merge Landsat, S5P and S2 and S2 harm images : 5-15 min interval 
 - [ ] how much do cloud properties vary within 5-15 min interval (COD, cloud height)?
-- [ ] upload DSM to GEE as asset 
-- [ ] calculate shaded pixels with GEE
-- [ ] upload LUT to GEE as feature collection OR download regions of pixels to python and perform shadow computation locally
+- [ ] upload DSM to GEE as asset: 1m resolution
+- [ ] calculate shaded pixels with GEE: `zenith = ee.Image.constant(XX); azimuth = ee.Image.constant(YY); ee.Terrain.hillshade(dem, azimuth, zenith)`
+- [ ] upload LUT to GEE as feature collection 
 
 
 

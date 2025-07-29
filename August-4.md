@@ -20,7 +20,24 @@
 - merge s2 cloud and s2 harm with 10 min interval achieves a maximum merge of all s2 harm images (the acquisition times should be the same because it's the same satellite but there might be a delay in the recording of the data - 10 minutes are needed to get the full collections to join) 
 - Merge s2 and s5p collections based on 10, 15, 30 minute intervals gives the following number of combined observations: 10 min: 192, 15 min: 281 (7-28 per month), 30 min: 542 (15-55 per month) 
 - average wind speed in Bergen is 6.5 m/s throughout the year, according to [Wikipedia](https://de.wikipedia.org/wiki/Windgeschwindigkeit) -> clouds travel on average 4, 6, 12 km at 10, 15, 30 minutes (with high variability)
-- 
+- Final merged collection based on 15 min interval with 413 observations (376 unique dates), 
+
+| Month     | Observations |
+|-----------|--------------|
+| January   | 20           |
+| February  | 29           |
+| March     | 37           |
+| April     | 39           |
+| May       | 38           |
+| June      | 37           |
+| July      | 35           |
+| August    | 39           |
+| September | 33           |
+| October   | 37           |
+| November  | 25           |
+| December  | 7            |
+| **Total** | **376**      |
+
 
 ## Challenges/Questions
 

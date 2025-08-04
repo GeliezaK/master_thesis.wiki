@@ -56,3 +56,17 @@
 
 
 # Meeting Notes
+- Clouds have the same base height across multiple kilometers, so it is fair to assume that the base height is the same as those from surrounding pixels 
+- taking COD as mean of adjacent pixels is also fair in a 15 min gap, it is a good enough guess
+- paper for cloud size distribution: https://journals.ametsoc.org/view/journals/clim/24/18/2011jcli4056.1.xml 
+- no Markov modelling - does not make sense for this approach 
+- classify what geostationary satellite is seeing at local point, infer from this the high-resolution cloud at local scale
+- The goal is to derive the diurnal cycle from geostationary satellites and downscale this to local high-resolution
+- if geostationary data are not available, look at Copernicus data, download small area of 0.25° resolution 
+- alternatively take CARRA data, reanalysis data for Scandinavia 10 km - does it contain cloud cover? 
+- alternatively NORA re-analysis data 3km resolution but large dataset download 
+- Tromso paper: we provide function f as function of panel orientation and time
+- first step: generate potential for annual/seasonal average
+- second step: get data from geostationary/re-analysis data and analyze time-series: how does cloud cover change for ocean/land for each season?, 3hr data is enough
+- third step: interpolate from diurnal data to high-resolution satellite data, correct for what I am actually seeing at noontime 
+- Kriging with external drive - python package gsstat

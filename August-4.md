@@ -46,10 +46,11 @@
 - [x] merge Landsat, S5P and S2 and S2 harm images : 5-15 min interval 
 - [x] how much do cloud properties vary within 5-15 min interval (COD, cloud height)?
 - [x] upload DSM to GEE as asset: 1m resolution
-- [ ] calculate shaded pixels with GEE: `zenith = ee.Image.constant(XX); azimuth = ee.Image.constant(YY); ee.Terrain.hillshade(dem, azimuth, zenith)`
+- [x] calculate shaded pixels with GEE: `zenith = ee.Image.constant(XX); azimuth = ee.Image.constant(YY); ee.Terrain.hillshade(dem, azimuth, zenith)`
 - [ ] upload LUT to GEE as feature collection 
 - [ ] input satellite image, LUT, DSM, get surface GHI 1m resolution 
 - [ ] calculate monthly/seasonal averages
+- [ ] downscaling analysis: read papers, devise method to downscale using the information available from high-resolution statistics
 
 
 

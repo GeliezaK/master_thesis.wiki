@@ -12,8 +12,9 @@
 
 ## Next Steps 
 - [ ] monthly/seasonal/yearly aggregated surface GHI map using LUT
+- [ ] possibly improve runtime of surface GHI calculations
 - [ ] Get re-analysis data from website https://cds.climate.copernicus.eu/datasets/reanalysis-carra-single-levels?tab=overview or geostationary satellite
-- [ ] time-series analysis diurnal cycle
+- [ ] time-series analysis diurnal cycle: make land/ocean regions and compare the pixel output across months and daytime with NOAA NCEP DOE RE2
 
 ## Meeting Notes 
 

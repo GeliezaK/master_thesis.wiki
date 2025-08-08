@@ -6,13 +6,18 @@
 4. Compute cloudiness factor depending on solar panel orientation: for different orientations for each time-location configuration, calculate the cloudiness factor f(orientation, time_of_day, season)
 5. Fit a function to this 
 
+### GHI Simulation results for one sample month 
+- April 2020, 122 (partial) images, 5 unique observation days
+
+<img width="1000" height="600" alt="surface_ghi_mean_April2020_scale_10" src="https://github.com/user-attachments/assets/787671ff-c984-443b-8dca-8b14addd8e60" />
+
 
 ## Challenges/Questions
 
 
 ## Next Steps 
-- [ ] monthly/seasonal/yearly aggregated surface GHI map using LUT
-- [ ] possibly improve runtime of surface GHI calculations
+- [x] monthly/seasonal/yearly aggregated surface GHI map using LUT
+- [x] possibly improve runtime of surface GHI calculations
 - [ ] Get re-analysis data from website https://cds.climate.copernicus.eu/datasets/reanalysis-carra-single-levels?tab=overview or geostationary satellite
 - [ ] time-series analysis diurnal cycle: make land/ocean regions and compare the pixel output across months and daytime with NOAA NCEP DOE RE2
 

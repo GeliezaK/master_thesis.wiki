@@ -11,6 +11,9 @@
 
 <img width="1000" height="600" alt="surface_ghi_mean_April2020_scale_10" src="https://github.com/user-attachments/assets/787671ff-c984-443b-8dca-8b14addd8e60" />
 
+### Merging datasets 
+-  Max temporal difference should be 15 min. Average wind speed in Bergen is 6.5 m/s throughout the year (https://de.wikipedia.org/wiki/Windgeschwindigkeit).  That means clouds can travel ~ 6 km in 15 minutes, 12 in 30 minutes
+
 
 ## Challenges/Questions
 

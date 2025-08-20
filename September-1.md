@@ -31,6 +31,7 @@
 - [x] possibly improve runtime of surface GHI calculations
 - [ ] Get re-analysis data from website https://cds.climate.copernicus.eu/datasets/reanalysis-carra-single-levels?tab=overview or geostationary satellite
 - [ ] time-series analysis diurnal cycle: make land/ocean regions and compare the pixel output across months and daytime with NOAA NCEP DOE RE2
+- [ ] look at other satellite sources: [ISCCP](https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc%3AC00956&utm_source=chatgpt.com), [ISCCP description](https://essd.copernicus.org/articles/10/583/2018/?utm_source=chatgpt.com), [WUI CM SAF](https://wui.cmsaf.eu/safira/action/viewHome?utm_source=chatgpt.com), watch youtube video that explains how to select area, Himawari-8/9 AHI Level-2 Clouds
 
 ## Meeting Notes 
 

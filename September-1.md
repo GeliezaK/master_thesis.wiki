@@ -20,7 +20,7 @@
 |----------|--------|--------------|------------------|-----------|----------|-------|
 |COMET-2 | Meteosat | Hourly, mean | 0.05° ~ 2-5 km | fractional cloud cover | Meteosat disk (Bergen included) | Data size 180GB for one year, no pre-selection of area available, only available until 2020-12-31| 
 | CLAAS-3 | Meteosat | 15 min | 0.05° ~ 2-5 km | Cloud cover, cloud optical depth, cloud mask | " | Data size several 400 GB per year, too large for download | 
-|MERRA-2 Radiation Diagnostics | GEOS| hourly | 69375 m x 55000 m | Cloud fraction at different altitudes, cloud optical depth, etc. | Global | Available via GEE | 
+|MERRA-2 Radiation Diagnostics | GEOS| hourly, mean | 69375 m x 55000 m | Cloud fraction at different altitudes, cloud optical depth, etc. | Global | Available via GEE | 
 | NOAA/NCEP_DOE_RE2 | GEOS | 6 hours | 120 km | Cloud fraction per pixel | Global | Available via GEE | 
 
 

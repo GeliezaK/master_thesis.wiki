@@ -6,10 +6,10 @@
 4. Compute cloudiness factor depending on solar panel orientation: for different orientations for each time-location configuration, calculate the cloudiness factor f(orientation, time_of_day, season)
 5. Fit a function to this 
 
-### GHI Simulation results for one sample month 
-- April 2020, 122 (partial) images, 5 unique observation days
+### GHI Simulation results 
+- 2020
+<img width="1000" height="1000" alt="surface_ghi_2020_seasonal_scale_10" src="https://github.com/user-attachments/assets/0181fa86-0951-461b-992c-41f1ab842d9b" />
 
-<img width="1000" height="600" alt="surface_ghi_mean_April2020_scale_10" src="https://github.com/user-attachments/assets/787671ff-c984-443b-8dca-8b14addd8e60" />
 
 ### Merging datasets 
 -  Max temporal difference should be 15 min. Average wind speed in Bergen is 6.5 m/s throughout the year (https://de.wikipedia.org/wiki/Windgeschwindigkeit).  That means clouds can travel ~ 6 km in 15 minutes, 12 in 30 minutes
@@ -22,6 +22,8 @@
 | CLAAS-3 | Meteosat | 15 min | ? | Cloud cover, cloud optical depth, cloud mask | " | Data size several 400 GB per year, too large for download | 
 |MERRA-2 Radiation Diagnostics | GEOS| hourly | 69375 m x 55000 m | Cloud fraction at different altitudes, cloud optical depth, etc. | Global | Available via GEE | 
 | NOAA/NCEP_DOE_RE2 | GEOS | 6 hours | 120 km | Cloud fraction per pixel | Global | Available via GEE | 
+
+
 
 ## Challenges/Questions
 

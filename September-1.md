@@ -14,6 +14,14 @@
 ### Merging datasets 
 -  Max temporal difference should be 15 min. Average wind speed in Bergen is 6.5 m/s throughout the year (https://de.wikipedia.org/wiki/Windgeschwindigkeit).  That means clouds can travel ~ 6 km in 15 minutes, 12 in 30 minutes
 
+### Diurnal analyses options 
+
+| Product name | Satellite | Temporal res. | Spatial res. | Variables | Area | Notes |
+|----------|--------|--------------|------------------|-----------|----------|-------|
+|COMET-2 | Meteosat | Hourly, mean | ? | fractional cloud cover | Meteosat disk (Bergen included) | Data size 180GB for one year, no pre-selection of area available, only available until 2020-12-31| 
+| CLAAS-3 | Meteosat | 15 min | ? | Cloud cover, cloud optical depth, cloud mask | " | Data size several 400 GB per year, too large for download | 
+|MERRA-2 Radiation Diagnostics | GEOS| hourly | 69375 m x 55000 m | Cloud fraction at different altitudes, cloud optical depth, etc. | Global | Available via GEE | 
+| NOAA/NCEP_DOE_RE2 | GEOS | 6 hours | 120 km | Cloud fraction per pixel | Global | Available via GEE | 
 
 ## Challenges/Questions
 

@@ -7,8 +7,16 @@
 5. Fit a function to this 
 
 ### GHI Simulation results 
-- 2020
-<img width="1000" height="1000" alt="surface_ghi_2020_seasonal_scale_10" src="https://github.com/user-attachments/assets/0181fa86-0951-461b-992c-41f1ab842d9b" />
+- 2018-2025
+
+<img width="1000" height="600" alt="surface_ghi_mean_scale_10" src="https://github.com/user-attachments/assets/b5bf2a49-52b2-4664-88f7-9e4984a064a1" />
+
+- seasonal 
+<img width="1015" height="910" alt="surface_ghi_seasonal_scale_10" src="https://github.com/user-attachments/assets/01b42bfa-9973-4433-bf77-50c3ba7f9da3" />
+
+
+- monthly 
+<img width="1400" height="1400" alt="surface_ghi_monthly_scale_10" src="https://github.com/user-attachments/assets/e873e74d-281e-4c8b-9381-cc5955d796c6" />
 
 
 ### Merging datasets 

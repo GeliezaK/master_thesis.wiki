@@ -9,14 +9,15 @@
 ### GHI Simulation results 
 - 2018-2025
 
-<img width="1200" height="600" alt="surface_ghi_mean_scale_10" src="https://github.com/user-attachments/assets/5b89883b-edd1-4506-9dfc-fbf0e918fa29" />
+<img width="1400" height="600" alt="surface_ghi_mean_scale_10" src="https://github.com/user-attachments/assets/5b89883b-edd1-4506-9dfc-fbf0e918fa29" />
 
 
 - seasonal 
-
+<img width="2742" height="2711" alt="surface_ghi_seasonal_scale_10" src="https://github.com/user-attachments/assets/3c00be15-817e-4989-b26c-f2a87de6fbf0" />
 
 
 - monthly 
+<img width="4200" height="4200" alt="surface_ghi_monthly_scale_10" src="https://github.com/user-attachments/assets/c77a8b5a-2129-48c5-be7c-19a219a3f6f1" />
 
 
 ### Merging datasets 

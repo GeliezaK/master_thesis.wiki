@@ -23,7 +23,7 @@
 ### Merging datasets 
 -  Max temporal difference should be 15 min. Average wind speed in Bergen is 6.5 m/s throughout the year (https://de.wikipedia.org/wiki/Windgeschwindigkeit).  That means clouds can travel ~ 6 km in 15 minutes, 12 in 30 minutes
 
-### Diurnal analyses options 
+### Diurnal analyses datasets
 
 | Product name | Satellite | Temporal res. | Spatial res. | Variables | Area | Notes |
 |----------|--------|--------------|------------------|-----------|----------|-------|
@@ -32,6 +32,30 @@
 |MERRA-2 Radiation Diagnostics | GEOS| hourly, mean | 69375 m x 55000 m | Cloud fraction at different altitudes, cloud optical depth, etc. | Global | Available via GEE | 
 | NOAA/NCEP_DOE_RE2 | GEOS | 6 hours | 120 km | Cloud fraction per pixel | Global | Available via GEE | 
 
+### Diurnal analysis workflow
+1. Download COMET-2 hourly mean cloud fraction data at 0.05° resolution (5x3km) for 1-3 years (large datafiles). Import to Earth Engine.
+2. Create a table that stores values for function f(x,y,h,m), which gives the cloud fraction for each pixel (x,y), hour of day h and month m.
+3. Analyze the effect of distance to coast and time of day on cloud distribution (Is there a switch of peak cloud coverage from water to 
+land?)
+4. Downscale the cloud images to higher spatial resolution using Area-to-point Kriging with one or more external covariates (monthly aggregated
+cloud probability at 10m, from noon-time Sentinel-2 images, and, distance to coast at 10 m resolution)
+5. From the existing look up table (LUT) for GHI values created from libRadtran, retrieve the DNI and DHI at surface level for each pixel in the 
+downscaled images. 
+6. Transpose DNI, DHI to total irradiance in plane of array POA(b, g, h) where b is the tilt, g is the azimuth and h is hour of day, using 
+standard models (Perez or Hay-Davies). 
+7. Use Digital Surface Model (DSM) to calculate shade for each hour and month. Set DNI to 0 if in shade. 
+8. For each pixel, generate the function of solar irradiance f(b, g, h, m) where b is tilt, g is azimuth, 
+h is time of day (hour) and m is the month. 
+9. Simulate for the whole year, e.g. calculate exact GHI for a certain number of days of year and hours and interpolate the gaps. 
+10. Validate model outputs against ground measurements in Florida and Flesland. (Perhaps compare to model with just one climatological cloud factor.)
+
+What this project contributes to existing research: 
+1. Multi scale data fusion: Combination of high-spatial low-temporal resolution satellite images with low-spatial high-temporal resolution satellite images. This 
+helps increase the accuracy of estimating solar energy potential. Other studies work either at a higher spatial resolution (1km+) and at national scale
+(e.g. Yang et al. 2022, Zagouras et al. 2013, Nikitidou et al. 2015, Zhang et al. 2022) or 
+don't take detailed cloud information into account (e.g. Rees et al. 2025)
+2. City-scale solar resource mapping: Generation of a fine-scale (10 m) cloud-informed solar irradiance climatology for Bergen, validated against ground measurements.
+3. Rooftop-relevant POA irradiance modeling: Extension from GHI to plane-of-array irradiance, can be used in further analyses to identify optimal tilt and orientation of PV plants.
 
 
 

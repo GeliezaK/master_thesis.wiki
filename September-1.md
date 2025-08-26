@@ -39,7 +39,8 @@
 3. Analyze the effect of distance to coast and time of day on cloud distribution (Is there a switch of peak cloud coverage from water to 
 land?) (1 day)
 
-<img width="1000" height="1000" alt="hour_max_cloud_cover_month_7" src="https://github.com/user-attachments/assets/0efc2112-7424-4cbe-9cc0-31f1caccc62f" />
+<img width="800" height="600" alt="hour_max_cloud_cover_month_7" src="https://github.com/user-attachments/assets/85aacf42-bb87-4ab5-9100-edf6d366bfb4" />
+
 
 
 4. Downscale the cloud images to higher spatial resolution using Area-to-point Kriging with one or more external covariates (monthly aggregated

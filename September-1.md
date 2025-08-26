@@ -67,7 +67,7 @@ don't take detailed cloud information into account (e.g. Rees et al. 2025)
 
 
 ## Challenges/Questions
-- What is feasible in this master thesis? 
+- What is feasible in this master thesis? Ideas to make it shorter: 1. Leave out step 5 - do not model POA but pretend the sunrays fall directly on each pixel, without determining 3D cloud attenuation. 
 - Caveat to downscaling: I will not have the time and the data to validate the downscaling with "ground truth". Just applying downscaling without testing, is it a good practice?
 - 
 

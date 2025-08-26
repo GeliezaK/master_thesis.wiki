@@ -68,6 +68,9 @@ don't take detailed cloud information into account (e.g. Rees et al. 2025)
 
 
 ## Challenges/Questions
+- What is feasible in this master thesis? 
+- Caveat to downscaling: I will not have the time and the data to validate the downscaling with "ground truth". Just applying downscaling without testing, is it a good practice?
+- 
 
 
 ## Next Steps 

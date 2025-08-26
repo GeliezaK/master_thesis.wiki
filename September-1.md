@@ -33,21 +33,23 @@
 | NOAA/NCEP_DOE_RE2 | GEOS | 6 hours | 120 km | Cloud fraction per pixel | Global | Available via GEE | 
 
 ### Diurnal analysis workflow
-1. Download COMET-2 hourly mean cloud fraction data at 0.05° resolution (5x3km) for 1-3 years (large datafiles). Import to Earth Engine.
-2. Create a table that stores values for function f(x,y,h,m), which gives the cloud fraction for each pixel (x,y), hour of day h and month m.
+1. Download COMET-2 hourly mean cloud fraction data at 0.05° resolution (5x3km) for 1-3 years (large datafiles). Import to Earth Engine. (2 days)
+2. Create a table that stores values for function f(x,y,h,m), which gives the cloud fraction for each pixel (x,y), hour of day h and month m. (2 days)
 3. Analyze the effect of distance to coast and time of day on cloud distribution (Is there a switch of peak cloud coverage from water to 
-land?)
+land?) (2 days)
 4. Downscale the cloud images to higher spatial resolution using Area-to-point Kriging with one or more external covariates (monthly aggregated
-cloud probability at 10m, from noon-time Sentinel-2 images, and, distance to coast at 10 m resolution)
+cloud probability at 10m, from noon-time Sentinel-2 images, and, distance to coast at 10 m resolution) (5 days)
 5. From the existing look up table (LUT) for GHI values created from libRadtran, retrieve the DNI and DHI at surface level for each pixel in the 
-downscaled images. 
+downscaled images. (1 day)
 6. Transpose DNI, DHI to total irradiance in plane of array POA(b, g, h) where b is the tilt, g is the azimuth and h is hour of day, using 
-standard models (Perez or Hay-Davies). 
-7. Use Digital Surface Model (DSM) to calculate shade for each hour and month. Set DNI to 0 if in shade. 
+standard models (Perez or Hay-Davies). (4 days)
+7. Use Digital Surface Model (DSM) to calculate shade for each hour and month. Set DNI to 0 if in shade. (1 day)
 8. For each pixel, generate the function of solar irradiance f(b, g, h, m) where b is tilt, g is azimuth, 
-h is time of day (hour) and m is the month. 
-9. Simulate for the whole year, e.g. calculate exact GHI for a certain number of days of year and hours and interpolate the gaps. 
-10. Validate model outputs against ground measurements in Florida and Flesland. (Perhaps compare to model with just one climatological cloud factor.)
+h is time of day (hour) and m is the month. (2 days)
+9. Simulate for the whole year, e.g. calculate exact GHI for a certain number of days of year and hours and interpolate the gaps. (4 days)
+10. Validate model outputs against ground measurements in Florida and Flesland. (Perhaps compare to model with just one climatological cloud factor.) (4 days, 4 days)
+
+total 31 work days
 
 What this project contributes to existing research: 
 1. Multi scale data fusion: Combination of high-spatial low-temporal resolution satellite images with low-spatial high-temporal resolution satellite images. This 

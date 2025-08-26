@@ -55,7 +55,7 @@ h is time of day (hour) and m is the month. (2 days)
 9. Simulate for the whole year, e.g. calculate exact GHI for a certain number of days of year and hours and interpolate the gaps. (4 days)
 10. Validate model outputs against ground measurements in Florida and Flesland. (Perhaps compare to model with just one climatological cloud factor.) (4 days, 4 days)
 
-total 31 work days
+total 29 work days
 
 What this project contributes to existing research: 
 1. Multi scale data fusion: Combination of high-spatial low-temporal resolution satellite images with low-spatial high-temporal resolution satellite images. This 

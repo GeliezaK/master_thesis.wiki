@@ -35,9 +35,13 @@
 ### Diurnal analysis workflow
 1. Download COMET-2 hourly mean cloud fraction/CLAAS-3 15-min cloud mask + cloud property data at 0.05° resolution (5x3km) for 1-3 years (large datafiles). ~~Import to Earth Engine.~~ (2 days)
 ---> CLAAS-3 Download size is 229MB * 12 * 2, so 1-2 hours download time + 1 hour processing time for cropping to Bergen roi (for 2 years of data)
-2. Create a table that stores values for function f(x,y,h,m), which gives the cloud fraction for each pixel (x,y), hour of day h and month m. (2 days)
+2. Create a table that stores values for function f(x,y,h,m), which gives the cloud fraction for each pixel (x,y), hour of day h and month m. (1 day)
 3. Analyze the effect of distance to coast and time of day on cloud distribution (Is there a switch of peak cloud coverage from water to 
-land?) (2 days)
+land?) (1 day)
+
+<img width="1000" height="1000" alt="hour_max_cloud_cover_month_7" src="https://github.com/user-attachments/assets/0efc2112-7424-4cbe-9cc0-31f1caccc62f" />
+
+
 4. Downscale the cloud images to higher spatial resolution using Area-to-point Kriging with one or more external covariates (monthly aggregated
 cloud probability at 10m, from noon-time Sentinel-2 images, and, distance to coast at 10 m resolution) (5 days)
 5. From the existing look up table (LUT) for GHI values created from libRadtran, retrieve the DNI and DHI at surface level for each pixel in the 

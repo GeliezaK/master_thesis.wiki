@@ -45,10 +45,9 @@ land?) (1 day)
 
 4. Downscale the cloud images to higher spatial resolution using Area-to-point Kriging with one or more external covariates (monthly aggregated
 cloud probability at 10m, from noon-time Sentinel-2 images, and, distance to coast at 10 m resolution) (5 days)
-5. From the existing look up table (LUT) for GHI values created from libRadtran, retrieve the DNI and DHI at surface level for each pixel in the 
-downscaled images. (1 day)
-6. Transpose DNI, DHI to total irradiance in plane of array POA(b, g, h) where b is the tilt, g is the azimuth and h is hour of day, using 
-standard models (Perez or Hay-Davies). (4 days)
+5. Calculate in 3D model where sunbeam travels through clouds in downscaled images: find for each pixel x,y the solar zenith and azimuth angles depending on time, then find the neighboring pixels and their cloud property information (cloud optical thickness, cloud height, cloud phase, cloud mask). (5 days)
+6. From the existing look up table (LUT) for GHI values created from libRadtran, retrieve the DNI and DHI at surface level for each pixel in the 
+downscaled images. Transpose DNI, DHI to total irradiance in plane of array POA(b, g, h) where b is the tilt, g is the azimuth and h is hour of day, using standard models (Perez or Hay-Davies). (3 days) 
 7. Use Digital Surface Model (DSM) to calculate shade for each hour and month. Set DNI to 0 if in shade. (1 day)
 8. For each pixel, generate the function of solar irradiance f(b, g, h, m) where b is tilt, g is azimuth, 
 h is time of day (hour) and m is the month. (2 days)

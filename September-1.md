@@ -33,8 +33,8 @@
 | NOAA/NCEP_DOE_RE2 | GEOS | 6 hours | 120 km | Cloud fraction per pixel | Global | Available via GEE | 
 
 ### Diurnal analysis workflow
-1. Download COMET-2 hourly mean cloud fraction/CLAAS-3 15-min cloud mask + cloud property data at 0.05° resolution (5x3km) for 1-3 years (large datafiles). Import to Earth Engine. (2 days)
----> CLAAS-3 Download size is 835GB * 3, so 7.5 days download time + 7 days processing time
+1. Download COMET-2 hourly mean cloud fraction/CLAAS-3 15-min cloud mask + cloud property data at 0.05° resolution (5x3km) for 1-3 years (large datafiles). ~~Import to Earth Engine.~~ (2 days)
+---> CLAAS-3 Download size is 229MB * 12 * 2, so 1-2 hours download time + 1 hour processing time for cropping to Bergen roi (for 2 years of data)
 2. Create a table that stores values for function f(x,y,h,m), which gives the cloud fraction for each pixel (x,y), hour of day h and month m. (2 days)
 3. Analyze the effect of distance to coast and time of day on cloud distribution (Is there a switch of peak cloud coverage from water to 
 land?) (2 days)

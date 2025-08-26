@@ -39,7 +39,7 @@
 3. Analyze the effect of distance to coast and time of day on cloud distribution (Is there a switch of peak cloud coverage from water to 
 land?) (1 day)
 
-<img width="800" height="600" alt="hour_max_cloud_cover_month_7" src="https://github.com/user-attachments/assets/85aacf42-bb87-4ab5-9100-edf6d366bfb4" />
+<img width="937" height="263" alt="hour_max_cloud_cover_month_7" src="https://github.com/user-attachments/assets/da4ced1d-7c82-4633-89e1-8c9005a5f224" />
 
 
 

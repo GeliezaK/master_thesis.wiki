@@ -38,11 +38,6 @@
 2. Create a table that stores values for function f(x,y,h,m), which gives the cloud fraction for each pixel (x,y), hour of day h and month m. (1 day)
 3. Analyze the effect of distance to coast and time of day on cloud distribution (Is there a switch of peak cloud coverage from water to 
 land?) (1 day)
-
-<img width="937" height="263" alt="hour_max_cloud_cover_month_7" src="https://github.com/user-attachments/assets/da4ced1d-7c82-4633-89e1-8c9005a5f224" />
-
-
-
 4. Downscale the cloud images to higher spatial resolution using Area-to-point Kriging with one or more external covariates (monthly aggregated
 cloud probability at 10m, from noon-time Sentinel-2 images, and, distance to coast at 10 m resolution) (5 days)
 5. Calculate in 3D model where sunbeam travels through clouds in downscaled images: find for each pixel x,y the solar zenith and azimuth angles depending on time, then find the neighboring pixels and their cloud property information (cloud optical thickness, cloud height, cloud phase, cloud mask). (5 days)
@@ -63,6 +58,11 @@ helps increase the accuracy of estimating solar energy potential. Other studies 
 don't take detailed cloud information into account (e.g. Rees et al. 2025)
 2. City-scale solar resource mapping: Generation of a fine-scale (10 m) cloud-informed solar irradiance climatology for Bergen, validated against ground measurements.
 3. Rooftop-relevant POA irradiance modeling: Extension from GHI to plane-of-array irradiance, can be used in further analyses to identify optimal tilt and orientation of PV plants.
+
+### Diurnal analyses cloud land/ocean
+
+<img width="937" height="263" alt="hour_max_cloud_cover_month_7" src="https://github.com/user-attachments/assets/da4ced1d-7c82-4633-89e1-8c9005a5f224" />
+
 
 #### Order checklist CM SAF
 

@@ -100,9 +100,7 @@ don't take detailed cloud information into account (e.g. Rees et al. 2025)
 
 
 ## Challenges/Questions
-- What is feasible in this master thesis? Ideas to make it shorter: 1. Leave out step 5 - do not model POA but pretend the sunrays fall directly on each pixel, without determining 3D cloud attenuation. 
-- Caveat to downscaling: I will not have the time and the data to validate the downscaling with "ground truth". Just applying downscaling without testing, is it a good practice?
-- 
+- What is feasible in this master thesis? I think I won't have the time to start diurnal analyses and analyze tilt angle dependency. It is a very nice idea but I noticed downscaling is a whole new research field with many studies that already did something similar. I think it will make my thesis too broad and the rest of the analyses will suffer. I prefer to focus on the high-resolution model. I still need to validate its outputs and simulate the GHI for a whole year; this takes time and I prefer to do few analyses with high quality than hurry to do too many analyses. 
 
 
 ## Next Steps 

@@ -4,7 +4,6 @@
 2. For different seasons, look at how the cloudiness pattern changes over the course of a day. Compare land with ocean pixels. Can we observe a switch in patterns around noon time when clouds go from land to sea or vice versa? 
 3. Use kriging with external drift to interpolate from coarse to fine cloudiness (use cloudiness in high-res image as external drift)
 4. Compute cloudiness factor depending on solar panel orientation: for different orientations for each time-location configuration, calculate the cloudiness factor f(orientation, time_of_day, season)
-5. Fit a function to this 
 
 ### GHI Simulation results 
 - 2018-2025
@@ -96,6 +95,7 @@ don't take detailed cloud information into account (e.g. Rees et al. 2025)
 3. Comparison to model with one climatological cloud factor. 
 4. Plot difference between models (substract one model from the other, showing where are the main differences that would not have been detected by the model with climatological factor). 
 5. Validate both models against ground measurements (annual and monthly averages as well as single data points with my model). 
+6. Neighborhood analyses: differences in solar energy potential of one neighborhood vs. another throughout the months. 
 
 
 ## Challenges/Questions

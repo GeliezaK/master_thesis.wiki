@@ -90,6 +90,7 @@ don't take detailed cloud information into account (e.g. Rees et al. 2025)
 
 #### Project outline without diurnal analyses 
 - Following steps and analyses to build on the modelled surface solar irradiance: 
+0. Map the clouds to cloud shadow pixels. 
 1. Add OSM data : calculate how much solar energy may be produced 
 2. Analyze variance: How much variance is attributed to cloud position, solar angle, terrain shading? --> How important is it to take spatial variability of clouds into account? 
 3. Comparison to model with one climatological cloud factor. 

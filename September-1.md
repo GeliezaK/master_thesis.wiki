@@ -112,3 +112,9 @@ don't take detailed cloud information into account (e.g. Rees et al. 2025)
 
 ## Meeting Notes 
 
+Lera meeting: 
+- it's possible to hand in thesis in journal paper format; look up journal format, write 20 pages and extend to min 50 pages by adding appendix with extended literature, model parameters, additional analyses aso. 
+- thesis length is 50 pages minimum, try to stay concise.
+- 500€ refund for publication, possible to apply at UvA once paper is published (within 1 year of graduation)
+- CLS conference in July "International conference on computational science", deadline to hand in paper is end of january
+- use SURF if I need more computational power. 

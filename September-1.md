@@ -89,6 +89,14 @@ don't take detailed cloud information into account (e.g. Rees et al. 2025)
 |CTX| 2021-08-01 - 2022-01-31 | TBD |
 |CTX| 2022-02-01 - 2022-07-31 | TBD |
 
+#### Project outline without diurnal analyses 
+- Following steps and analyses to build on the modelled surface solar irradiance: 
+1. Add OSM data : calculate how much solar energy may be produced 
+2. Analyze variance: How much variance is attributed to cloud position, solar angle, terrain shading? --> How important is it to take spatial variability of clouds into account? 
+3. Comparison to model with one climatological cloud factor. 
+4. Plot difference between models (substract one model from the other, showing where are the main differences that would not have been detected by the model with climatological factor). 
+5. Validate both models against ground measurements (annual and monthly averages as well as single data points with my model). 
+
 
 ## Challenges/Questions
 - What is feasible in this master thesis? Ideas to make it shorter: 1. Leave out step 5 - do not model POA but pretend the sunrays fall directly on each pixel, without determining 3D cloud attenuation. 

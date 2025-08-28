@@ -88,7 +88,7 @@ don't take detailed cloud information into account (e.g. Rees et al. 2025)
 |CTX| 2021-08-01 - 2022-01-31 | TBD |
 |CTX| 2022-02-01 - 2022-07-31 | TBD |
 
-#### Project outline without diurnal analyses 
+### Project outline without diurnal analyses 
 - Following steps and analyses to build on the modelled surface solar irradiance: 
 0. Map the clouds to cloud shadow pixels. 
 1. Add OSM data : calculate how much solar energy may be produced 

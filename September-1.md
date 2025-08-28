@@ -39,17 +39,18 @@
 3. Analyze the effect of distance to coast and time of day on cloud distribution (Is there a switch of peak cloud coverage from water to 
 land?) (1 day)
 4. Downscale the cloud images to higher spatial resolution using Area-to-point Kriging with one or more external covariates (monthly aggregated
-cloud probability at 10m, from noon-time Sentinel-2 images, and, distance to coast at 10 m resolution) (5 days)
-5. Calculate in 3D model where sunbeam travels through clouds in downscaled images: find for each pixel x,y the solar zenith and azimuth angles depending on time, then find the neighboring pixels and their cloud property information (cloud optical thickness, cloud height, cloud phase, cloud mask). (5 days)
+cloud probability at 10m, from noon-time Sentinel-2 images, and, distance to coast at 10 m resolution) (~~5~~ 10 days) Problems: kriging is slow, instead use regression first, then kriging using nearest neighbor window on residuals only?
+~~5. Calculate in 3D model where sunbeam travels through clouds in downscaled images: find for each pixel x,y the solar zenith and azimuth angles depending on time, then find the neighboring pixels and their cloud property information (cloud optical thickness, cloud height, cloud phase, cloud mask). (5 days)~~
 6. From the existing look up table (LUT) for GHI values created from libRadtran, retrieve the DNI and DHI at surface level for each pixel in the 
-downscaled images. Transpose DNI, DHI to total irradiance in plane of array POA(b, g, h) where b is the tilt, g is the azimuth and h is hour of day, using standard models (Perez or Hay-Davies). (3 days) 
+downscaled images. ~~Transpose DNI, DHI to total irradiance in plane of array POA(b, g, h) where b is the tilt, g is the azimuth and h is hour of day, using standard models (Perez or Hay-Davies).~~ (3 days) 
 7. Use Digital Surface Model (DSM) to calculate shade for each hour and month. Set DNI to 0 if in shade. (1 day)
-8. For each pixel, generate the function of solar irradiance f(b, g, h, m) where b is tilt, g is azimuth, 
-h is time of day (hour) and m is the month. (2 days)
-9. Simulate for the whole year, e.g. calculate exact GHI for a certain number of days of year and hours and interpolate the gaps. (4 days)
-10. Validate model outputs against ground measurements in Florida and Flesland. (Perhaps compare to model with just one climatological cloud factor.) (4 days, 4 days)
+~~8. For each pixel, generate the function of solar irradiance f(b, g, h, m) where b is tilt, g is azimuth, 
+h is time of day (hour) and m is the month. (2 days)~~
+9. Simulate for the whole year, e.g. calculate exact GHI for a certain number of days of year and hours and interpolate the gaps. (5 days)
+10. Validate model outputs against ground measurements in Florida and Flesland. (5 days)
+11. Compare to model with just one climatological cloud factor, especially monthly solar energy productions. (5 days)
 
-total 29 work days
+total 33 work days
 
 What this project contributes to existing research: 
 1. Multi scale data fusion: Combination of high-spatial low-temporal resolution satellite images with low-spatial high-temporal resolution satellite images. This 

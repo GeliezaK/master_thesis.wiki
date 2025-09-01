@@ -10,6 +10,16 @@ Workflow:
 6. Add OSM data : calculate how much solar energy may be produced
 7. Neighborhood analyses: differences in solar energy potential of one neighborhood vs. another throughout the months.
 
+### Order data 
+
+|Parameter | Source |  Resolution | Batches | Status |
+|---------|-------|---------|----------|------------|
+|Cloud mask| Sentinel-2 | 5 days  | GEE one batch | to be downloaded |
+|Cloud phase | Clara 3.0 | CM SAF WUI | one batch 2015-06-01-2025-08-01 | ordered |
+|Cloud base height | Flesland station | 10 min | seklima.no 1.5 year batches : 7 batches, 2018-2025 | to be downloaded |
+|Cloud optical thickness/Cloud water path | Clara-3.0 | 15 min | CM SAF Web user interface: one batch | ordered |
+|Surface albedo | Clara 3.0 | pentad mean | CM SAF user interface: one batch | ordered |
+
 ## Challenges/Questions 
 
 ## Next Steps 

@@ -123,3 +123,12 @@ Lera meeting:
 - 500€ refund for publication, possible to apply at UvA once paper is published (within 1 year of graduation)
 - CLS conference in July "International conference on computational science", deadline to hand in paper is end of january
 - use SURF if I need more computational power. 
+
+Igor meeting: 
+- focus on thesis is high spatial resolution, even with one snapshot a day we will still find locations where there are more clouds due to different cloud speeds 
+- most interesting are cloud formations under mixed sky conditions (not total cloud cover, not clear sky)
+- sombine s2 images with other sources: find COD, CBH from geostationary or ground measurements, so there will be a higher coverage and lower time-lag to s2 images 
+- Common meeting with Lera 3rd October?
+- Journals to publish: Remote sensing (/Remote sensing of environment). Q1 journal. Look at website for publishing process
+- save supporting figures and supplementary material to depository 
+- Write 10 pages paper for Remote sensing in parallel with master thesis. Start by writing long text for thesis, then cut irrelevant parts and make it shorter for paper 

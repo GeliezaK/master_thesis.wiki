@@ -1,6 +1,7 @@
 ## Progress Update 
 Workflow: 
-1. Download satellite images locally to work with python for LUT lookup ?
+1. Download satellite images locally to work with python for LUT lookup. Download FROST/seklima data and Geostationary satellite data. 
+1b. Calculate hillshade in python. 
 2. Map the clouds to cloud shadow pixels depending on solar zenith angle. 
 3. Map satellite images with ground measurements of COD, CBH aso. Run model again, this time with COD, CBH, surface albedo etc. data from ground measurements 
 4. Validate GHI with ground measurements

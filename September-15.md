@@ -16,10 +16,10 @@ Workflow:
 |Parameter | Source |  Resolution | Batches | Status |
 |---------|-------|---------|----------|------------|
 |Cloud mask| Sentinel-2 | 5 days  | GEE one batch | to be downloaded |
-|Cloud phase | Clara 3.0 | CM SAF WUI | one batch 2015-06-01-2025-08-01 | ordered |
+|Cloud phase | Clara 3.0 | CM SAF WUI | one batch 2015-06-01-2025-08-01 | downloaded|
 |Cloud base height | Flesland station | 10 min | seklima.no 1.5 year batches : 7 batches, 2018-2025 | to be downloaded |
-|Cloud optical thickness/Cloud water path | Clara-3.0 | 15 min | CM SAF Web user interface: one batch | ordered |
-|Surface albedo | Clara 3.0 | pentad mean | CM SAF user interface: one batch | ordered |
+|Cloud optical thickness/Cloud water path | Clara-3.0 | 15 min | CM SAF Web user interface: one batch | downloaded|
+|Surface albedo | Clara 3.0 | pentad mean | CM SAF user interface: one batch | downloaded|
 
 ## Challenges/Questions 
 
@@ -29,7 +29,7 @@ Workflow:
 - [ ] if applicable, implement one of the above with python 
 - [ ] calculate [cloud shadow](https://medium.com/sentinel-hub/projecting-cloud-shadows-from-clouds-c2fd2263139d): add satellite zenith angle: get S2 zenith angle when it passes over Bergen 
 - [ ] test cloud shadow calculation with sample file
-- [ ] download geostationary satellite data 
+- [x] download geostationary satellite data 
 - [ ] download full s2 dataset 
 
 # Meeting Notes

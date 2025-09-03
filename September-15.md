@@ -24,5 +24,7 @@ Workflow:
 ## Challenges/Questions 
 
 ## Next Steps 
+- [ ] read paper by [Müller and Scherer (2005)](https://journals.ametsoc.org/view/journals/mwre/133/6/mwr2927.1.xml?alreadyAuthRedirecting). Is this correction factor applicable to my thesis project? How does libradtran simulate GHI? 
+- [ ] if applicable, implement with python 
 
 # Meeting Notes

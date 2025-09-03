@@ -25,7 +25,8 @@ Workflow:
 
 ## Next Steps 
 - [ ] read paper by [Müller and Scherer (2005)](https://journals.ametsoc.org/view/journals/mwre/133/6/mwr2927.1.xml?alreadyAuthRedirecting). Is this correction factor applicable to my thesis project? How does libradtran simulate GHI? 
-- [ ] if applicable, implement above with python 
+- [ ] read [tutorial about hillshadow computation](https://desktop.arcgis.com/en/arcmap/latest/tools/spatial-analyst-toolbox/how-hillshade-works.htm) in python 
+- [ ] if applicable, implement one of the above with python 
 - [ ] calculate [cloud shadow](https://medium.com/sentinel-hub/projecting-cloud-shadows-from-clouds-c2fd2263139d): add satellite zenith angle: get S2 zenith angle when it passes over Bergen 
 - [ ] test cloud shadow calculation with sample file
 - [ ] download geostationary satellite data 

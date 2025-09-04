@@ -1,6 +1,7 @@
 ## Progress Update 
 Workflow: 
 1. Download satellite images locally to work with python for LUT lookup: Download only mixed sky type data, download +15 km east, +5 km west, + 100 km south. Download FROST/seklima data and Geostationary satellite data. 
+1a. For each s2 image, export table with information: cloud cover (0-100%) from s2 cloud probability, viewing zenith angle (from s2 harm), viewing azimuth angle (from s2 harm).  
 1b. Calculate hillshade in python. 
 2. Map the clouds to cloud shadow pixels depending on solar zenith angle. 
 3. Map satellite images with ground measurements of COD, CBH aso. Run model again, this time with COD, CBH, surface albedo etc. data from ground measurements 

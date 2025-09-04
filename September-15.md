@@ -1,6 +1,6 @@
 ## Progress Update 
 Workflow: 
-1. Download satellite images locally to work with python for LUT lookup. Download FROST/seklima data and Geostationary satellite data. 
+1. Download satellite images locally to work with python for LUT lookup: Download only mixed sky type data, download +15 km east, +5 km west, + 100 km south. Download FROST/seklima data and Geostationary satellite data. 
 1b. Calculate hillshade in python. 
 2. Map the clouds to cloud shadow pixels depending on solar zenith angle. 
 3. Map satellite images with ground measurements of COD, CBH aso. Run model again, this time with COD, CBH, surface albedo etc. data from ground measurements 
@@ -20,6 +20,20 @@ Workflow:
 |Cloud base height | Flesland station | 10 min | seklima.no 1.5 year batches : 7 batches, 2018-2025 | to be downloaded |
 |Cloud optical thickness/Cloud water path | Clara-3.0 | 15 min | CM SAF Web user interface: one batch | downloaded|
 |Surface albedo | Clara 3.0 | pentad mean | CM SAF user interface: one batch | downloaded|
+
+### Model outline: 
+0. Sky type classification: clear (<= 1% cloud cover), mixed (1-99%), overcast (>= 99%) 
+0. DEM --> shortwave_direct_correction or hillshade for given solar angle
+#### Clear
+1. combine with SAL from geostationary satellites, get from LUT Direct_clear, Diffuse_clear
+2. GHI = Direct_clear * sw_dir_cor + Diffuse_clear 
+#### Overcast
+1. combine with COT, CP, CBH, SAL from ground measurements/geostationary satellites. Get from LUT Direct_cloudy, Diffuse_cloudy
+2. GHI = Direct_cloudy * sw_dir_cor + diffuse_cloudy 
+#### Mixed
+1. combine with COT, CP, CBH, SAL from ground measurements/geostationary satellites. Get from LUT Direct_cloudy, Diffuse_cloudy, Direct clear, Diffuse clear. 
+2. Calculate cloud shadow 
+3. For each pixel: if clear: GHI = Direct_clear * sw_dir_cor + Diffuse_clear. Else if cloudy (cloud shadow): GHI = Direct_cloudy * sw_dir_cor + diffuse_cloudy 
 
 ## Challenges/Questions 
 

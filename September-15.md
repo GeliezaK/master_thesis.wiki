@@ -40,6 +40,7 @@ Workflow:
 
 ## Next Steps 
 - [ ] read paper by [Müller and Scherer (2005)](https://journals.ametsoc.org/view/journals/mwre/133/6/mwr2927.1.xml?alreadyAuthRedirecting). Is this correction factor applicable to my thesis project? How does libradtran simulate GHI? 
+- [ ] read [Horayzon paper](https://gmd.copernicus.org/articles/15/6817/2022/gmd-15-6817-2022.html) and learn about Horayzon package
 - [x] read [tutorial about hillshadow computation](https://desktop.arcgis.com/en/arcmap/latest/tools/spatial-analyst-toolbox/how-hillshade-works.htm) in python --> only takes neighboring cells into account, does not cast shadow of mountains over longer areas
 - [ ] if applicable, implement one of the above with python 
 - [x] calculate [cloud shadow](https://medium.com/sentinel-hub/projecting-cloud-shadows-from-clouds-c2fd2263139d): add satellite zenith angle: get S2 zenith angle when it passes over Bergen 

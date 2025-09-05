@@ -16,25 +16,33 @@ Workflow:
 
 |Parameter | Source |  Resolution | Batches | Status |
 |---------|-------|---------|----------|------------|
-|Cloud mask| Sentinel-2 | 5 days  | GEE one batch | to be downloaded |
-|Cloud phase | Clara 3.0 | CM SAF WUI | one batch 2015-06-01-2025-08-01 | downloaded|
-|Cloud base height | Flesland station | 10 min | seklima.no 1.5 year batches : 7 batches, 2018-2025 | to be downloaded |
-|Cloud optical thickness/Cloud water path | Clara-3.0 | 15 min | CM SAF Web user interface: one batch | downloaded|
-|Surface albedo | Clara 3.0 | pentad mean | CM SAF user interface: one batch | downloaded|
+|Cloud mask Large roi| Sentinel-2 | 5 days  | GEE one batch | to be downloaded |
+|Cloud phase small roi| Clara 3.0 | CM SAF WUI | one batch 2015-06-01-2025-08-01 | downloaded |
+|Cloud phase large roi| Clara 3.0 | CM SAF WUI | one batch 2015-06-01-2025-08-01 | to be ordered |
+|Cloud base height small roi| Clara 3.0 | 15 min | CM SAF Web user interface one batch 2015-2025 | to be ordered|
+|Cloud optical thickness/Cloud water path small roi | Clara-3.0 | 15 min | CM SAF Web user interface: one batch | downloaded |
+|Cloud optical thickness/Cloud water path large roi | Clara-3.0 | 15 min | CM SAF Web user interface: one batch | to be ordered|
+|Surface albedo Small roi | Clara 3.0 | pentad mean | CM SAF user interface: one batch | downloaded|
 
 ### Model outline: 
-0. Sky type classification: clear (<= 1% cloud cover), mixed (1-99%), overcast (>= 99%) 
-0. DEM --> shortwave_direct_correction or hillshade for given solar angle
+0. Sky type classification: clear (<= 1% cloud cover), mixed (1-99%), overcast (>= 99%) (LARGE ROI)
+0. DEM --> shortwave_direct_correction or hillshade for given solar angle (SMALL ROI)
 #### Clear
-1. combine with SAL from geostationary satellites, get from LUT Direct_clear, Diffuse_clear
+1. combine with SAL from geostationary satellites, get from LUT Direct_clear, Diffuse_clear (SMALL ROI Mean)
 2. GHI = Direct_clear * sw_dir_cor + Diffuse_clear 
 #### Overcast
-1. combine with COT, CP, CBH, SAL from ground measurements/geostationary satellites. Get from LUT Direct_cloudy, Diffuse_cloudy
+1. combine with COT and CP (LARGE ROI Mean); CBH, SAL (SMALL ROI) from ground measurements/geostationary satellites. Get from LUT Direct_cloudy, Diffuse_cloudy
 2. GHI = Direct_cloudy * sw_dir_cor + diffuse_cloudy 
 #### Mixed
-1. combine with COT, CP, CBH, SAL from ground measurements/geostationary satellites. Get from LUT Direct_cloudy, Diffuse_cloudy, Direct clear, Diffuse clear. 
-2. Calculate cloud shadow 
-3. For each pixel: if clear: GHI = Direct_clear * sw_dir_cor + Diffuse_clear. Else if cloudy (cloud shadow): GHI = Direct_cloudy * sw_dir_cor + diffuse_cloudy 
+1. Calculate cloud shadow: get window in LARGE ROI. 
+2. First draft: just take mean of small roi. Improvement: Cut COT, CP from LARGE ROI according to cloud shadow window. Downscale to fine resolution using linear interpolation.
+3. Combine cloud mask with COT, CP, CBH, SAL from ground measurements/geostationary satellites. Get from LUT Direct_cloudy, Diffuse_cloudy, Direct clear, Diffuse clear. 
+4. For each pixel: if clear: GHI = Direct_clear * sw_dir_cor + Diffuse_clear. Else if cloudy (cloud shadow): GHI = Direct_cloudy * sw_dir_cor + diffuse_cloudy 
+
+### Enlarge ROI 
+- For shadow computations, a larger ROI is needed because shadows are cast up to 90 km (extremely high clouds, extremely low sun) north and up to 10 km east/west 
+<img width="928" height="683" alt="Bergen_roi_plus_shadow_region" src="https://github.com/user-attachments/assets/bb37d7cd-f242-4893-976e-01b1ebe88c48" />
+
 
 ## Challenges/Questions 
 

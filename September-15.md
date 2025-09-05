@@ -2,7 +2,7 @@
 Workflow: 
 1. Download satellite images locally to work with python for LUT lookup: Download only mixed sky type data, download +15 km east, +5 km west, + 100 km south. Download FROST/seklima data and Geostationary satellite data. 
 1a. For each s2 image, export table with information: cloud cover (0-100%) from s2 cloud probability, viewing zenith angle (from s2 harm), viewing azimuth angle (from s2 harm).  
-1b. Calculate hillshade in python. 
+~~1b. Calculate hillshade in python. ~~
 2. Map the clouds to cloud shadow pixels depending on solar zenith angle. 
 3. Map satellite images with ground measurements of COD, CBH aso. Run model again, this time with COD, CBH, surface albedo etc. data from ground measurements 
 4. Validate GHI with ground measurements
@@ -42,7 +42,7 @@ Workflow:
 ### Enlarge ROI 
 - For shadow computations, a larger ROI is needed because shadows are cast up to 90 km (extremely high clouds, extremely low sun) north and up to 10 km east/west 
 <img width="928" height="683" alt="Bergen_roi_plus_shadow_region" src="https://github.com/user-attachments/assets/bb37d7cd-f242-4893-976e-01b1ebe88c48" />
-
+- Notes on satellite imaging: Satellite takes multiple pictures over Bergen roi that have to be mosaiced into one image. The shots are taken within seconds of each other, so it is safe to assume that the satellite viewing angle between different shots within the roi does not differ a lot, since the satellite only moves a few seconds. Therefore, satellite viewing angles are assumed to be equal across the whole roi (even though it consists of several separate images that I stick together)
 
 ## Challenges/Questions 
 

@@ -4,7 +4,7 @@ Workflow:
 1a. For each s2 image, export table with information: cloud cover (0-100%) from s2 cloud probability, viewing zenith angle (from s2 harm), viewing azimuth angle (from s2 harm).  
 1b. Calculate hillshade in python.
 2. ~~Map the clouds to cloud shadow pixels depending on solar zenith angle.~~ 
-3. Map satellite images with ground measurements of COD, CBH aso. Run model again, this time with COD, CBH, surface albedo etc. data from ground measurements 
+3. Map satellite images with geostationary measurements of COD, CBH aso. Perform lookups in LUT with COD, CBH, surface albedo etc. data from geostationary satellites
 4. Validate GHI with ground measurements
 5. Analyze variance: How much variance is attributed to cloud position, solar angle, terrain shading? --> How important is it to take spatial variability of clouds into account?
 6. Comparison to model with one climatological cloud factor: Plot difference between models (substract one model from the other, showing where are the main differences that would not have been detected by the model with climatological factor).
@@ -17,8 +17,8 @@ Workflow:
 |Parameter | Source |  Resolution | Batches | Status |
 |---------|-------|---------|----------|------------|
 |Cloud mask Large roi| Sentinel-2 | 5 days  | GEE one batch | to be downloaded |
-|Cloud phase small roi| Clara 3.0 | CM SAF WUI | one batch 2015-06-01-2025-08-01 | downloaded |
-|Cloud phase large roi| Clara 3.0 | CM SAF WUI | one batch 2015-06-01-2025-08-01 | to be ordered |
+|Cloud phase small roi| Clara 3.0 | CM SAF WUI | one batch 2015-06-01-2025-05-31 | downloaded |
+|Cloud phase large roi| Clara 3.0 | CM SAF WUI | one batch 2015-06-01-2025-05-31 | to be ordered |
 |Cloud base height small roi| Clara 3.0 | 15 min | CM SAF Web user interface one batch 2015-2025 | to be ordered|
 |Cloud optical thickness/Cloud water path small roi | Clara-3.0 | 15 min | CM SAF Web user interface: one batch | downloaded |
 |Cloud optical thickness/Cloud water path large roi | Clara-3.0 | 15 min | CM SAF Web user interface: one batch | to be ordered|

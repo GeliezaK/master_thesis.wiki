@@ -50,7 +50,7 @@ Workflow:
 ### Correlation  
 - Correlation between `cloud_cover_small` and `cloud_cover_large`: **0.898**
 
-<img width="1000" height="1000" alt="cloud_cover_scatter" src="https://github.com/user-attachments/assets/a9520469-57b2-46e2-a14e-f6365dd4d8ce" />
+<img width="600" height="600" alt="cloud_cover_scatter" src="https://github.com/user-attachments/assets/a9520469-57b2-46e2-a14e-f6365dd4d8ce" />
 
 
 ---

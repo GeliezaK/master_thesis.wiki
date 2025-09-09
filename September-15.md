@@ -42,7 +42,48 @@ Workflow:
 ### Enlarge ROI 
 - For shadow computations, a larger ROI is needed because shadows are cast up to 90 km (extremely high clouds, extremely low sun) north and up to 10 km east/west 
 <img width="928" height="683" alt="Bergen_roi_plus_shadow_region" src="https://github.com/user-attachments/assets/bb37d7cd-f242-4893-976e-01b1ebe88c48" />
+
 - Notes on satellite imaging: Satellite takes multiple pictures over Bergen roi that have to be mosaiced into one image. The shots are taken within seconds of each other, so it is safe to assume that the satellite viewing angle between different shots within the roi does not differ a lot, since the satellite only moves a few seconds. Therefore, satellite viewing angles are assumed to be equal across the whole roi (even though it consists of several separate images that I stick together)
+
+- Comparison of small and large ROI cloud cover: 
+
+### Correlation  
+- Correlation between `cloud_cover_small` and `cloud_cover_large`: **0.898**
+
+---
+
+### Cloud Cover Statistics
+
+| Metric                  | cloud_cover_small | cloud_cover_large |
+|--------------------------|------------------:|------------------:|
+| Count                   | 1141             | 1141             |
+| Mean                    | 70.36            | 66.81            |
+| Std                     | 36.18            | 34.58            |
+| Min                     | 0.00             | 0.00             |
+| 25%                     | 42.00            | 39.00            |
+| 50% (Median)            | 91.00            | 80.00            |
+| 75%                     | 100.00           | 98.00            |
+| Max                     | 100.00           | 100.00           |
+
+---
+
+### Sky Type Classification
+
+| Category     | Thresholds (Overcast ≤1.0, Mixed ≤99.0) | Small ROI | % Small | Large ROI | % Large |
+|--------------|------------------------------------------|----------:|--------:|----------:|--------:|
+| Overcast     | ≤ 1.0                                    | 403       | 35.32%  | 274       | 24.01%  |
+| Mixed        | 1.0 < x ≤ 99.0                           | 678       | 59.42%  | 827       | 72.48%  |
+| Clear        | > 99.0                                   | 60        | 5.26%   | 40        | 3.51%   |
+| **Total**    |                                          | 1141      | 100%    | 1141      | 100%    |
+
+---
+
+| Small ROI Cloud Cover  | Large ROI Cloud Cover |
+|--------------------------|---------------------|
+|<img width="1000" height="600" alt="s2_cloud_cover_small_roi_hist" src="https://github.com/user-attachments/assets/93a54c58-807f-438a-919a-35bdcd55ebef" /> | <img width="1000" height="600" alt="s2_cloud_cover_large_roi_hist" src="https://github.com/user-attachments/assets/87208d66-1b74-4278-b567-764ec3706870" /> |
+
+
+
 
 ## Challenges/Questions 
 

@@ -86,7 +86,10 @@ Workflow:
 |<img width="1000" height="600" alt="s2_cloud_cover_small_roi_hist" src="https://github.com/user-attachments/assets/93a54c58-807f-438a-919a-35bdcd55ebef" /> | <img width="1000" height="600" alt="s2_cloud_cover_large_roi_hist" src="https://github.com/user-attachments/assets/87208d66-1b74-4278-b567-764ec3706870" /> |
 
 
-
+#### Satellite viewing angles 
+- decided to use mean satellite viewing angles (mean over whole granule) from S2 Harmonized collection in GEE
+- Reasons: easy to access (pixel-wise access needs download of full s2 granules which are 1 GB per piece?), time limitations, offset to real location in expected case is +-200 m and in worst case +- 500m
+- 
 
 ## Challenges/Questions 
 

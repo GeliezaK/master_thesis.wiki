@@ -72,11 +72,11 @@ Workflow:
 
 ### Sky Type Classification
 
-| Category     | Thresholds (Overcast ≤1.0, Mixed ≤99.0) | Small ROI | % Small | Large ROI | % Large |
+| Category     | Thresholds (Overcast >= 99.0, Clear <= 1) | Small ROI | % Small | Large ROI | % Large |
 |--------------|------------------------------------------|----------:|--------:|----------:|--------:|
-| Overcast     | ≤ 1.0                                    | 403       | 35.32%  | 274       | 24.01%  |
-| Mixed        | 1.0 < x ≤ 99.0                           | 678       | 59.42%  | 827       | 72.48%  |
-| Clear        | > 99.0                                   | 60        | 5.26%   | 40        | 3.51%   |
+| Overcast     | >= 99.0                                    | 403       | 35.32%  | 274       | 24.01%  |
+| Mixed        | 1.0 < x < 99.0                           | 678       | 59.42%  | 827       | 72.48%  |
+| Clear        | <= 1.0                                  | 60        | 5.26%   | 40        | 3.51%   |
 | **Total**    |                                          | 1141      | 100%    | 1141      | 100%    |
 
 ---

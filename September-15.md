@@ -88,8 +88,15 @@ Workflow:
 - decided to use mean satellite viewing angles (mean over whole granule) from S2 Harmonized collection in GEE
 - Reasons: easy to access (pixel-wise access needs download of full s2 granules which are 1 GB per piece?), time limitations, offset to real location is at most +-200 m (SZA 50-85, AZI 160-180, CBH 1000-10000m) for a satellite viewing angle difference of +- 5 degrees (can be over 500m with +-10 degrees difference)
 
-#### Geostationary data 
+### Geostationary data 
 - take mean values of small ROI as estimates because 1. CBH is generally the same across wide areas (hundreds and thousands of km). 2. CWP can differ within a few km, but since there is a 7 min lag between observations, it would be no more accurate to take the exact cutout of the region when taking shadow into consideration. The mean value over the small ROI is good enough. 3. CP: same reason as for CWP. 
+
+#### Surface Albedo 
+- take blue sky surface albedo (i.e. a "realistic" albedo which takes into account the fraction of direct light)
+- Missing data in winter months because satellite takes only values with solar zenith angles of 70 or less
+
+
+<img width="900" height="400" alt="blue_sky_albedo_median_full_time_series" src="https://github.com/user-attachments/assets/de74e3d8-ead0-40e5-9c02-6a3c7925ed37" />
 
 
 ## Challenges/Questions 

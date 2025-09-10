@@ -98,6 +98,8 @@ Workflow:
 
 <img width="900" height="400" alt="blue_sky_albedo_median_full_time_series" src="https://github.com/user-attachments/assets/de74e3d8-ead0-40e5-9c02-6a3c7925ed37" />
 
+<img width="900" height="500" alt="monthly_mean_albedo_comparison" src="https://github.com/user-attachments/assets/aa30aaec-3f25-4ec9-bec0-35a44146e8d7" />
+
 
 ## Challenges/Questions 
 

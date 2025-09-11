@@ -90,6 +90,7 @@ Workflow:
 
 ### Geostationary data 
 - take mean values of small ROI as estimates because 1. CBH is generally the same across wide areas (hundreds and thousands of km). 2. CWP can differ within a few km, but since there is a 7 min lag between observations, it would be no more accurate to take the exact cutout of the region when taking shadow into consideration. The mean value over the small ROI is good enough. 3. CP: same reason as for CWP. 
+- decide against geostationary data download, because: only 1 TB of data download possible per day -> 21 * 2 orders (min 41 day waiting time). There is no other way to access the data for such long time periods. Use Sentinel-5 instead.
 
 #### Surface Albedo 
 - take blue sky surface albedo (i.e. a "realistic" albedo which takes into account the fraction of direct light)

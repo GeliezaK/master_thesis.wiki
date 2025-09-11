@@ -17,9 +17,9 @@ Workflow:
 |Parameter | Source |  Resolution | Batches | Status |
 |---------|-------|---------|----------|------------|
 |Cloud mask Large roi| Sentinel-2 | 5 days  | GEE one batch | to be downloaded |
-|Cloud phase small roi| Clara 3.0 | CM SAF WUI | one batch 2015-06-01-2025-05-31 | downloaded |
-|Cloud base height small roi| Clara 3.0 | 15 min | CM SAF Web user interface two batches 2015-06-01 until 2020-06-01, second batch 2020-06-02 until 2025-08-31 | batch 1 ordered, batch 2 to be ordered|
-|Cloud optical thickness/Cloud water path small roi | Clara-3.0 | 15 min | CM SAF Web user interface: one batch | downloaded |
+|Cloud phase small roi| Clara 3.0 | 2/day | one batch 2015-06-01-2025-05-31 | downloaded |
+|Cloud base height small roi| Clara 3.0 | 2/day | CM SAF Web user interface two batches 2015-06-01 until 2020-06-01, second batch 2020-06-02 until 2025-08-31 | batch 1 ordered, batch 2 to be ordered|
+|Cloud optical thickness/Cloud water path small roi | Clara-3.0 | 2/day | CM SAF Web user interface: one batch | downloaded |
 |Surface albedo Small roi | Clara 3.0 | pentad mean | CM SAF user interface: one batch | downloaded|
 
 ### Model outline: 

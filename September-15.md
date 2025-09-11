@@ -112,5 +112,6 @@ Workflow:
 - [x] test cloud shadow calculation with sample file
 - [x] download geostationary satellite data 
 - [ ] download full s2 dataset 
+- see [Trello](https://trello.com/b/06HSOUgo/masterarbeit) 
 
 # Meeting Notes

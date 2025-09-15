@@ -10,3 +10,4 @@
 - [August 4](./August-4)
 - [September 1](./September-1)
 - [September 15](./September-15)
+- [October 10](./October-10)

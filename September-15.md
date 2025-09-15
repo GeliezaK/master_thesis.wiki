@@ -116,3 +116,6 @@ Workflow:
 - see [Trello](https://trello.com/b/06HSOUgo/masterarbeit) 
 
 # Meeting Notes
+- Use cut off angle 5°, there will be complete darkness after that 
+- shadow area is far too large: I did not take into consideration the curvature of earth 
+- albedo in winter: either take value of april for winter months or just use one value for the whole year. Most values vary between 0.1 and 0.16, that's not a big difference and it does not matter much for this model. 

@@ -78,6 +78,9 @@
 
 <img width="600" height="500" alt="ghi_total_mixed_20170812T105619" src="https://github.com/user-attachments/assets/96ad7984-529f-4f0a-8e2c-7c726e4e09da" />
 
+<img width="600" height="500" alt="ghi_total_mixed_20171014T110959" src="https://github.com/user-attachments/assets/24682fc6-e167-4b5c-a2f8-76dd93e84b69" />
+
+
 - does it make sense for images like with very high cloud shadow percentage to calculate the clear pixels differently? The diffuse component might still be very high there?
 
 ## Challenges/Questions

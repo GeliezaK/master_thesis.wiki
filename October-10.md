@@ -7,6 +7,53 @@
 - for lookup table : take cth_median_small and cot_median small if availble. If NaN, take cth_median_large and cth_median_large
 - take cph_mean_small (if nan, take cth_mean_large): if < 1.5, set to "water", if >= 1.5, set to "ice". 
 
+### Cloud property information 
+
+| Column                   | NaN Count |
+|---------------------------|-----------|
+| date                      | 0         |
+| system:index              | 0         |
+| system:time_start_small   | 0         |
+| start_time_range_small    | 0         |
+| cloud_cover_small         | 0         |
+| system:time_start_large   | 0         |
+| start_time_range_large    | 0         |
+| cloud_cover_large         | 0         |
+| blue_sky_albedo_median    | 369       |
+| MEAN_AZIMUTH              | 26        |
+| MEAN_ZENITH               | 26        |
+| cot_min_large             | 5         |
+| cot_max_large             | 5         |
+| cot_mean_large            | 5         |
+| cot_median_large          | 5         |
+| cot_std_large             | 5         |
+| cot_min_small             | 163       |
+| cot_max_small             | 163       |
+| cot_mean_small            | 163       |
+| cot_median_small          | 163       |
+| cot_std_small             | 163       |
+| cth_min_large             | 5         |
+| cth_max_large             | 5         |
+| cth_mean_large            | 5         |
+| cth_median_large          | 5         |
+| cth_std_large             | 5         |
+| cth_min_small             | 163       |
+| cth_max_small             | 163       |
+| cth_mean_small            | 163       |
+| cth_median_small          | 163       |
+| cth_std_small             | 163       |
+| cph_min_large             | 5         |
+| cph_max_large             | 5         |
+| cph_mean_large            | 5         |
+| cph_median_large          | 5         |
+| cph_std_large             | 5         |
+| cph_min_small             | 163       |
+| cph_max_small             | 163       |
+| cph_mean_small            | 163       |
+| cph_median_small          | 163       |
+| cph_std_small             | 163       |
+
+
 ### Shadow displacement 
 - for given cloud top height values 
 

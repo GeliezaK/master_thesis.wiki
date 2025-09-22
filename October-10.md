@@ -59,6 +59,27 @@
 
 <img width="1000" height="600" alt="cloud_shadow_displacement_hist" src="https://github.com/user-attachments/assets/c3271b3d-e2e2-4c15-8530-2ad97fecb467" />
 
+### Sample images 
+
+<img width="600" height="500" alt="ghi_total_mixed_20180129T110309" src="https://github.com/user-attachments/assets/5c8f79c9-4bc3-46c4-a4d2-018607859e64" />
+
+<img width="600" height="500" alt="ghi_total_mixed_20171026T110131" src="https://github.com/user-attachments/assets/55333b2d-9492-4468-a4c8-e2b674cf7528" />
+
+<img width="600" height="500" alt="ghi_total_mixed_20170914T110639" src="https://github.com/user-attachments/assets/7474ab10-ab15-42ac-844d-e8d135629fa8" />
+
+<img width="600" height="500" alt="ghi_total_mixed_20170827T105651" src="https://github.com/user-attachments/assets/6e80142d-1861-4085-9432-a725d086d62d" />
+
+<img width="600" height="500" alt="ghi_total_mixed_20180628T105619" src="https://github.com/user-attachments/assets/40702d0d-ac42-408c-a2e4-300d7911c6c8" />
+
+<img width="600" height="500" alt="ghi_total_mixed_20171001T105829" src="https://github.com/user-attachments/assets/c051ea67-d6c5-4cd5-abc0-a76d62f5af20" />
+
+
+<img width="600" height="500" alt="ghi_total_mixed_20170822T105649" src="https://github.com/user-attachments/assets/6476c1fa-45b0-4390-ab23-ad9ba620dff9" />
+
+<img width="600" height="500" alt="ghi_total_mixed_20170812T105619" src="https://github.com/user-attachments/assets/96ad7984-529f-4f0a-8e2c-7c726e4e09da" />
+
+- does it make sense for images like with very high cloud shadow percentage to calculate the clear pixels differently? The diffuse component might still be very high there?
+
 ## Challenges/Questions
 
 ## Next Steps 

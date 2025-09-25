@@ -83,6 +83,13 @@
 
 - does it make sense for images like with very high cloud shadow percentage to calculate the clear pixels differently? The diffuse component might still be very high there?
 
+### Validation with ground stations 
+- year 2024 
+<img width="800" height="400" alt="lineplot_flesland_sim_obs_doy" src="https://github.com/user-attachments/assets/c251f43a-129b-4870-8c91-421a1073e628" />
+
+<img width="800" height="400" alt="lineplot_florida_sim_obs_doy" src="https://github.com/user-attachments/assets/e0847774-2f69-4213-89c5-83494c3c593d" />
+
+
 ## Challenges/Questions
 
 ## Next Steps 

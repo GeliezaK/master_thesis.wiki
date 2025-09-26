@@ -100,6 +100,11 @@ f = 1.05, a = 95 if ICS > 100 W /m
 4. Remove missing data (plot only where stations data not missing and model data not missing)
 ---> 58 simulated missing, 207 Florida observations missing, 340 Flesland observations missing
 
+| Station  | MBE      | MAE      | RMSE     | % within ±10% | Correlation coefficient |
+|----------|----------|----------|----------|---------------|------------------------|
+| Flesland | 12.338   | 71.984   | 110.367  | 29.708        |0.900|
+| Florida  | 73.160   | 104.915  | 152.747  | 14.367        |0.832|
+
 
 - Scatter plots alltime 
 - Flesland simulated vs. Flesland observed (station data)

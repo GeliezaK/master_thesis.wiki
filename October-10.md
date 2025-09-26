@@ -100,11 +100,34 @@
 - Flesland simulated vs. Florida simulated (note that 25% of days are overcast and model the same value for each pixel)
 <img width="600" height="600" alt="scatter_flesland_sim_florida_sim" src="https://github.com/user-attachments/assets/f68d364c-088a-47fb-b533-96f58cc9f47e" />
 
+|Year | **Flesland**|**Florida**|
+|------|----------|-------------|
+|2015   | <img width="800" height="400" alt="lineplot_flesland_sim_obs_doy_2015" src="https://github.com/user-attachments/assets/e1214333-ae6a-4263-8317-15fbf7490eb4" />  | 
+<img width="800" height="400" alt="lineplot_florida_sim_obs_doy_2015" src="https://github.com/user-attachments/assets/5fd7388e-eb7e-4481-a288-a70cd4eb079b" />|
+|2016   | <img width="800" height="400" alt="lineplot_flesland_sim_obs_doy_2016" src="https://github.com/user-attachments/assets/aae25b32-d7c3-484f-84fe-27b2f439dc26" />  | <img width="800" height="400" alt="lineplot_florida_sim_obs_doy_2016" src="https://github.com/user-attachments/assets/1e4724bd-22b0-4d8d-b174-2250ab691c5f" />|
+|2017   | <img width="800" height="400" alt="lineplot_flesland_sim_obs_doy_2017" src="https://github.com/user-attachments/assets/950eddb9-550d-4973-b158-e10a13846718" />  |<img width="800" height="400" alt="lineplot_florida_sim_obs_doy_2017" src="https://github.com/user-attachments/assets/c0f70fa2-a565-4bcc-9500-425e7f76f198" /> |
+|2018   |  <img width="800" height="400" alt="lineplot_flesland_sim_obs_doy_2018" src="https://github.com/user-attachments/assets/cf49bbd9-2354-4362-b02e-426aaded7555" /> | <img width="800" height="400" alt="lineplot_florida_sim_obs_doy_2018" src="https://github.com/user-attachments/assets/6128cf36-d800-4e9e-a46d-6e5181f639d2" />|
+|2019   | <img width="800" height="400" alt="lineplot_flesland_sim_obs_doy_2019" src="https://github.com/user-attachments/assets/8477530d-81bc-43e1-a651-0c81abacae9b" />  | <img width="800" height="400" alt="lineplot_florida_sim_obs_doy_2019" src="https://github.com/user-attachments/assets/cfc96547-79ee-40cd-a162-78fecbc357d8" />|
+|2020   |  <img width="800" height="400" alt="lineplot_flesland_sim_obs_doy_2020" src="https://github.com/user-attachments/assets/0f305fc5-8978-42c3-96a9-abbd3d183f9a" />  | 
+<img width="800" height="400" alt="lineplot_florida_sim_obs_doy_2020" src="https://github.com/user-attachments/assets/b733a4dd-5738-4448-85e1-9409651ae4d1" /> |
+|2021 | <img width="800" height="400" alt="lineplot_flesland_sim_obs_doy_2021" src="https://github.com/user-attachments/assets/bb3c4ca9-fd3b-47c6-af64-2af8e5a50e88" />|<img width="800" height="400" alt="lineplot_florida_sim_obs_doy_2021" src="https://github.com/user-attachments/assets/ccd2b988-2707-429f-a0f4-9a3ccf6c53f3" /> |
+|2022 |<img width="800" height="400" alt="lineplot_flesland_sim_obs_doy_2022" src="https://github.com/user-attachments/assets/2742180a-d4d9-4259-bd49-19837bfee86b" /> | <img width="800" height="400" alt="lineplot_florida_sim_obs_doy_2022" src="https://github.com/user-attachments/assets/72cb0881-e8c7-4c14-88a9-0a9e6db958d3" />|
+|2023 | 
+<img width="800" height="400" alt="lineplot_flesland_sim_obs_doy_2023" src="https://github.com/user-attachments/assets/753e3169-0862-48e2-b064-fea5b96ed9f7" />|<img width="800" height="400" alt="lineplot_florida_sim_obs_doy_2023" src="https://github.com/user-attachments/assets/0a55d865-c097-4e47-82aa-116b5711ea6d" /> |
+|2024|<img width="800" height="400" alt="lineplot_flesland_sim_obs_doy_2024" src="https://github.com/user-attachments/assets/c55ef3ee-7a7f-4bb7-a477-ca68c08029e2" /> | 
+<img width="800" height="400" alt="lineplot_florida_sim_obs_doy_2024" src="https://github.com/user-attachments/assets/665bc79e-3113-43bb-809e-36d321456b3f" />|
+|2025| <img width="800" height="400" alt="lineplot_flesland_sim_obs_doy_2025" src="https://github.com/user-attachments/assets/1398486c-ac54-462e-b8b1-2cc77425a282" />|
+<img width="800" height="400" alt="lineplot_florida_sim_obs_doy_2025" src="https://github.com/user-attachments/assets/aa187b26-b2ca-42e6-b30f-acf1a0c9c9aa" />
+ |
 
-- year 2024
-<img width="800" height="400" alt="lineplot_flesland_sim_obs_doy" src="https://github.com/user-attachments/assets/c251f43a-129b-4870-8c91-421a1073e628" />
 
-<img width="800" height="400" alt="lineplot_florida_sim_obs_doy" src="https://github.com/user-attachments/assets/e0847774-2f69-4213-89c5-83494c3c593d" />
+
+
+
+
+
+
+
 
 
 ## Challenges/Questions

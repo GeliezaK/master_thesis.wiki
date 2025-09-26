@@ -84,7 +84,24 @@
 - does it make sense for images like with very high cloud shadow percentage to calculate the clear pixels differently? The diffuse component might still be very high there?
 
 ### Validation with ground stations 
-- year 2024 
+
+- Scatter plots alltime 
+- Flesland simulated vs. Flesland observed (station data)
+
+<img width="600" height="600" alt="scatter_flesland_sim_flesland_obs" src="https://github.com/user-attachments/assets/ed432d00-ee5e-4f93-b69e-61cb790acf83" />
+
+- Florida simulated vs. Florida observed (station data)
+<img width="600" height="600" alt="scatter_florida_sim_florida_obs" src="https://github.com/user-attachments/assets/02c87ef5-972c-4f89-a85e-f48eb37463f4" />
+
+- Flesland observed vs. Florida observed (stations data) 
+
+<img width="600" height="600" alt="scatter_flesland_obs_florida_obs" src="https://github.com/user-attachments/assets/5537f4ec-d8aa-4d26-a523-3825be700c81" />
+
+- Flesland simulated vs. Florida simulated (note that 25% of days are overcast and model the same value for each pixel)
+<img width="600" height="600" alt="scatter_flesland_sim_florida_sim" src="https://github.com/user-attachments/assets/f68d364c-088a-47fb-b533-96f58cc9f47e" />
+
+
+- year 
 <img width="800" height="400" alt="lineplot_flesland_sim_obs_doy" src="https://github.com/user-attachments/assets/c251f43a-129b-4870-8c91-421a1073e628" />
 
 <img width="800" height="400" alt="lineplot_florida_sim_obs_doy" src="https://github.com/user-attachments/assets/e0847774-2f69-4213-89c5-83494c3c593d" />

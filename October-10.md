@@ -80,7 +80,7 @@
 
 <img width="600" height="500" alt="ghi_total_mixed_20171014T110959" src="https://github.com/user-attachments/assets/24682fc6-e167-4b5c-a2f8-76dd93e84b69" />
 
-
+- note that these images were created for "mixed" sky type with cloud coverage >1% and <99% (of the large roi). However on some days, there is no cloud present that casts a shadow over Bergen, so the Bergen roi effectively looks like a cut-out from a clear-day. Likewise, there are days with 100% cloud shadow over Bergen. 
 - does it make sense for images like with very high cloud shadow percentage to calculate the clear pixels differently? The diffuse component might still be very high there?
 
 ### Validation with ground stations 
@@ -101,7 +101,7 @@
 <img width="600" height="600" alt="scatter_flesland_sim_florida_sim" src="https://github.com/user-attachments/assets/f68d364c-088a-47fb-b533-96f58cc9f47e" />
 
 
-- year 
+- year 2024
 <img width="800" height="400" alt="lineplot_flesland_sim_obs_doy" src="https://github.com/user-attachments/assets/c251f43a-129b-4870-8c91-421a1073e628" />
 
 <img width="800" height="400" alt="lineplot_florida_sim_obs_doy" src="https://github.com/user-attachments/assets/e0847774-2f69-4213-89c5-83494c3c593d" />

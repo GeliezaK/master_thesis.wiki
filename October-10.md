@@ -113,3 +113,13 @@
 - see [Trello](https://trello.com/b/06HSOUgo/masterarbeit) 
  
 # Meeting Notes
+
+## Meeting with Lera: 
+- Defense online is discouraged - plan trip to Amsterdam for defense in person 
+- Defense: Know about methods used in thesis. Questions may be concerning other methods used in similar studies: What are the advantages of this method over other methods? What would change if I applied a different method? How do these methods work? 
+- re-read thesis 1-3 days before defense
+- spend 1 day a week writing on the thesis or 2 hours per day. Make constant writing progress. Share draft chapters with supervisors, calculate 1 week for feedback. Don't wait until December with asking for feedback, there will be exams and the holidays
+- Have half of thesis finished before November
+- Ask data owners in Florida about unreasonable data: >1000 G/Wm² or negative values: what is the issue? 
+- possible errors of the source: dust/dirt on sensors from urban surroundings --> sensor quality will decay over time. Check this. Shade of tree or surrounding buildings --> Check correlation with different times of day to see if there is a sudden drop in quality : this will be the shade of a building. 
+- remove outliers due to errors from data before correlation 

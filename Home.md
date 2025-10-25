@@ -11,3 +11,4 @@
 - [September 1](./September-1)
 - [September 15](./September-15)
 - [October 10](./October-10)
+- [October 27](./October-27)

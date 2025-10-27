@@ -9,8 +9,7 @@
 
 ### Open questions
 - Compare daily or monthly values? Monthly has 9 observations (from 9 years), daily 9*30 =270 observations, more statistical power? But model inputs are given at monthly resolution
-- I think generation of hourly values with Graham and Hollands (1990) approach is not necessary if I compare only daily or monthly means. 
-- How to add stochastic variability, e.g. draw for each pixel from Beta distribution with measured mean m and variance v? 
+- I think generation of hourly values with Graham and Hollands (1990) approach is not necessary if I compare only daily or monthly means. Instead use Graham et al (1988) for simulation of daily irradiance.
 - How to compare models: Mann-Whitney, Kolmogorov-Smirnov and/or compare statistics (mean, variance) with bootstrap-tests, permutation tests. What to test: distribution, mean, median, variance?
 
 # Meeting notes
